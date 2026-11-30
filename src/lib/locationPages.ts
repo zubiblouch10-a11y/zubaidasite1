@@ -690,6 +690,80 @@ export const locationPages: LocationPage[] = [
     "Winning here means building per-area signals, not one generic listing. A Google Business Profile with your name correctly set in English and Arabic, the right category, honest service areas for each emirate you cover, and a flow of genuine reviews from both local and expat customers. Businesses that operate across Dubai, Abu Dhabi and Sharjah need their website to carry the same structure — clear pages for each market, with the services and areas named the way people here actually search for them.",
     "This is Zubaida Digital's home ground: we work with UAE service businesses every day, building Google profiles and local SEO that turn searches into WhatsApp enquiries and calls. Profile optimization, bilingual local SEO, review strategy and social media support are all handled for you, with reporting you can actually read. Book a free consultation and we will review your current UAE presence emirate by emirate.",
   ],
+  extraSections: [
+    {
+      title: "Local SEO in Sharjah",
+      paragraphs: [
+        "Sharjah is its own local market, not a footnote on a Dubai page. Businesses in Al Majaz, Al Qasimia, Rolla and Al Nahda serve customers who search by area — and Google hands those searches to the businesses whose profiles and pages name Sharjah clearly.",
+      ],
+      link: {
+        lead: "We now run a dedicated page for the emirate — read more about our",
+        href: "/local-seo-sharjah",
+        anchor: "local SEO services in Sharjah",
+      },
+    },
+    {
+      title: "Local SEO in Abu Dhabi",
+      paragraphs: [
+        "Abu Dhabi is its own local market too. Businesses on Corniche Road, in Al Khalidiyah, Al Mushrif and Khalifa City — and out on Yas Island, Al Reem Island and Saadiyat Island — serve customers who search by area, and Google hands those searches to the businesses whose profiles and pages name Abu Dhabi clearly.",
+      ],
+      link: {
+        lead: "We now run a dedicated page for the capital — read more about our",
+        href: "/local-seo-abu-dhabi",
+        anchor: "local SEO services in Abu Dhabi",
+      },
+    },
+  ],
+  },
+  {
+    slug: "local-seo-sharjah",
+    flag: "🇦🇪",
+    city: "Sharjah",
+    region: "Sharjah, United Arab Emirates",
+    metaTitle: "Local SEO Expert in Sharjah | Zubaida Digital",
+    metaDescription:
+      "Local SEO expert in Sharjah — Zubaida Digital helps businesses in Al Majaz, Al Qasimia, Al Nahda, Rolla and across Sharjah rank in Google Maps and local search with Google Business Profile optimization.",
+    h1: "Local SEO Expert in Sharjah, United Arab Emirates",
+    intro:
+      "Sharjah is the UAE's third-largest emirate and its cultural capital — a dense market of family businesses, shops, clinics, salons, workshops and service companies across Al Majaz, Al Qasimia, Al Nahda, Rolla, Al Khan and Al Taawun, plus University City and the industrial areas of Al Saja'a. Its customers search on Google Maps first, compare ratings and photos, and then call or WhatsApp. Zubaida Digital already works with UAE transport, tourism and service businesses every day, and we bring that same hands-on local SEO to Sharjah: optimized Google Business Profiles, area-level keyword targeting and reviews that build real trust.",
+    highlights: [
+      "Google Business Profile setup & optimization for Sharjah businesses",
+      "Area targeting — Al Majaz, Al Qasimia, Al Nahda, Rolla, Al Khan & Al Taawun",
+      "Local SEO for shops, clinics, salons, trades and service businesses",
+      "Review and citation building that grows trust across the emirate",
+    ],
+  bodyTitle:
+    "Local SEO in Sharjah: One Emirate, Many Local Markets",
+  body: [
+    "Sharjah searches area by area. A customer in Al Majaz does not scroll through Dubai results to find a local service, and a homeowner in Al Qasimia picks from the businesses Google shows for Al Qasimia. Rolla's old souq traders, the cafés and clinics along Al Wahda Street, the family businesses of Al Nahda and the workshops of the industrial areas each serve their own few kilometres — and Google's Maps results follow the searcher, not the emirate.",
+    "The good news is that Sharjah is far less contested online than Dubai. Most local businesses here still rely on word of mouth and a Facebook or WhatsApp presence, so a complete Google Business Profile — the right category, services written with the areas you cover, genuine reviews that mention your area, real photos, correct hours — can reach the Maps 3-pack faster here than across the creek. Businesses near the Dubai border, in Al Nahda and Al Taawun, can also appear in Dubai searches when their service areas are set up properly, giving them two markets from one profile.",
+    "Zubaida Digital provides SEO services in Sharjah end to end: Google Business Profile setup and optimization, area-level local SEO on your website, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly, area by area, so you can see exactly where you are winning. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what your part of Sharjah will take to win.",
+  ],
+  },
+  {
+    slug: "local-seo-abu-dhabi",
+    flag: "🇦🇪",
+    city: "Abu Dhabi",
+    region: "Abu Dhabi, United Arab Emirates",
+    metaTitle: "Local SEO Expert in Abu Dhabi | Zubaida Digital",
+    metaDescription:
+      "Local SEO expert in Abu Dhabi — Zubaida Digital helps businesses on Corniche Road, in Al Khalidiyah, Khalifa City, Yas Island and across Abu Dhabi rank in Google Maps and local search with Google Business Profile optimization.",
+    h1: "Local SEO Expert in Abu Dhabi, United Arab Emirates",
+    intro:
+      "Abu Dhabi is the UAE's capital — a market of government offices, hotels, clinics, restaurants, salons and service businesses spread across Corniche Road, Al Khalidiyah, Al Mushrif and Khalifa City, and out across the island districts of Yas Island, Al Reem Island, Saadiyat Island and Mussafah. Its customers search on Google Maps first, compare ratings and photos, and then call or WhatsApp. Zubaida Digital already works with UAE transport, tourism and service businesses every day, and we bring that same hands-on local SEO to Abu Dhabi: optimized Google Business Profiles, area-level keyword targeting and reviews that build real trust.",
+    highlights: [
+      "Google Business Profile setup & optimization for Abu Dhabi businesses",
+      "Area targeting — Corniche Road, Al Khalidiyah, Al Mushrif, Khalifa City & Yas Island",
+      "Local SEO for hotels, clinics, restaurants, salons and service businesses",
+      "Review and citation building that grows trust across the capital",
+    ],
+  bodyTitle:
+    "Local SEO in Abu Dhabi: A Capital of Island Markets",
+  body: [
+    "Abu Dhabi searches area by area — and island by island. A customer on Al Reem Island does not scroll through mainland results to find a local service, and a family in Khalifa City picks from the businesses Google shows for Khalifa City. The hotels and restaurants along Corniche Road, the clinics of Al Khalidiyah and Al Mushrif, the leisure businesses of Yas Island and Saadiyat Island and the workshops of Mussafah each serve their own few kilometres — and Google's Maps results follow the searcher, not the emirate.",
+    "The good news is that Abu Dhabi is less contested online than Dubai in many categories. Government, tourism and hospitality dominate the headlines, but most everyday local businesses — clinics, salons, cafés, trades and service companies — still rely on word of mouth and a Facebook or WhatsApp presence. A complete Google Business Profile — the right category, services written with the areas you cover, genuine reviews that mention your area, real photos, correct hours — can reach the Maps 3-pack faster here than in Dubai, and the island districts each run their own local packs with their own winners.",
+    "Zubaida Digital provides SEO services in Abu Dhabi end to end: Google Business Profile setup and optimization, area-level local SEO on your website, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly, area by area, so you can see exactly where you are winning. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what your part of Abu Dhabi will take to win.",
+  ],
   },
   {
     slug: "local-seo-manchester",
@@ -1043,5 +1117,5 @@ export const locationChildren: Record<string, string[]> = {
   ],
   "local-seo-canada": ["local-seo-toronto", "local-seo-vancouver"],
   "local-seo-australia": ["local-seo-sydney"],
-  "local-seo-uae": ["local-seo-dubai"],
+  "local-seo-uae": ["local-seo-dubai", "local-seo-sharjah", "local-seo-abu-dhabi"],
 };

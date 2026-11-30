@@ -1133,6 +1133,60 @@ const faqs: Record<string, Faq[]> = {
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
   ],
+  "local-seo-sharjah": [
+    {
+      question: "Do you offer local SEO services in Sharjah?",
+      answer:
+        "Yes. Zubaida Digital works as a local SEO expert for businesses across Sharjah — including Al Majaz, Al Qasimia, Al Nahda, Rolla, Al Khan, Al Taawun, Bu Tina and University City. We optimize your Google Business Profile and local SEO so customers searching in your area find and contact you. Everything is done online, so getting started is simple wherever in the emirate you are based.",
+    },
+    {
+      question: "Can you optimize my Google Business Profile in Sharjah?",
+      answer:
+        "Yes. We set up, verify and fully optimize your listing — the right categories, services, photos and details — so your Sharjah business shows up in Google Maps and the local 3-pack when customers search for what you offer.",
+    },
+    {
+      question: "Is Sharjah a separate market from Dubai for local SEO?",
+      answer:
+        "Yes. Google ranks local results by how close your business is to the searcher, so someone searching in Al Majaz or Rolla sees Sharjah businesses first — Dubai listings rarely appear. Even if you also serve Dubai, your business needs its own Sharjah signals: a profile and pages that name the areas you cover.",
+    },
+    {
+      question: "Why is local SEO easier to win in Sharjah than in Dubai?",
+      answer:
+        "Because far fewer Sharjah businesses have optimized their Google presence. Most still rely on word of mouth, so a complete profile with the right category and a steady flow of genuine reviews can reach the Maps 3-pack faster here. Al Majaz and Al Qasimia are the most competitive parts; smaller pockets like Bu Tina and the industrial areas are lighter still.",
+    },
+    {
+      question: "How do I get started?",
+      answer:
+        "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
+    },
+  ],
+  "local-seo-abu-dhabi": [
+    {
+      question: "Do you offer local SEO services in Abu Dhabi?",
+      answer:
+        "Yes. Zubaida Digital works as a local SEO expert for businesses across Abu Dhabi — including Corniche Road, Al Khalidiyah, Al Mushrif, Khalifa City, Yas Island, Al Reem Island, Saadiyat Island and Mussafah. We optimize your Google Business Profile and local SEO so customers searching in your area find and contact you. Everything is done online, so getting started is simple wherever in the capital you are based.",
+    },
+    {
+      question: "Can you optimize my Google Business Profile in Abu Dhabi?",
+      answer:
+        "Yes. We set up, verify and fully optimize your listing — the right categories, services, photos and details — so your Abu Dhabi business shows up in Google Maps and the local 3-pack when customers search for what you offer.",
+    },
+    {
+      question: "Is Abu Dhabi a separate market from Dubai for local SEO?",
+      answer:
+        "Yes. Google ranks local results by how close your business is to the searcher, so someone searching in Khalifa City or on Al Reem Island sees Abu Dhabi businesses first — Dubai listings rarely appear. Even if you also serve Dubai, your business needs its own Abu Dhabi signals: a profile and pages that name the areas you cover.",
+    },
+    {
+      question: "Why is local SEO easier to win in Abu Dhabi than in Dubai?",
+      answer:
+        "Because in many categories far fewer Abu Dhabi businesses have optimized their Google presence. Government, tourism and hospitality take the headlines, but most local clinics, salons, cafés, trades and service companies still rely on word of mouth, so a complete profile with the right category and a steady flow of genuine reviews can reach the Maps 3-pack faster here. Corniche Road and Al Khalidiyah are the most competitive parts; the island districts and Mussafah are lighter still.",
+    },
+    {
+      question: "How do I get started?",
+      answer:
+        "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
+    },
+  ],
   "local-seo-manchester": [
     {
       question: "Do you offer local SEO services in Manchester?",
