@@ -1219,6 +1219,11 @@ const faqs: Record<string, Faq[]> = {
         "Demand in student areas like Fallowfield and Rusholme surges at term starts and drops in summer. We time review pushes and content around the academic calendar so your profile is at its strongest exactly when new students are searching.",
     },
     {
+      question: "Is Salford separate from Manchester for local SEO?",
+      answer:
+        "Yes. Salford runs its own Maps packs — a searcher in MediaCityUK, Salford Quays or Eccles sees Salford businesses first, and a city-centre Manchester listing will not automatically appear. If your business is based in Salford, your profile and website pages should lead with Salford; you can still pick up Manchester searches where distance and relevance allow.",
+    },
+    {
       question: "How do I get started?",
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
@@ -1254,6 +1259,11 @@ const faqs: Record<string, Faq[]> = {
       question: "I serve the whole West Midlands, not just Birmingham — can one profile cover that?",
       answer:
         "Yes, if it is set up correctly. Your profile's service areas can cover Birmingham, Solihull, Sutton Coldfield, West Bromwich, Dudley and Walsall, and your website should name those areas too, so Google connects you with searches across the West Midlands instead of a single postcode.",
+    },
+    {
+      question: "Searches like 'SEO West Midlands' are growing — should I target the region or just Birmingham?",
+      answer:
+        "Both, in the right order. Google ranks Maps results around the searcher's location, so the foundation is a complete profile for your actual base, with reviews and photos that prove it. Service areas and town-level website pages then extend that presence across the West Midlands. Region-wide wording on its own wins nothing — it is the town-by-town proof underneath it that Google rewards.",
     },
     {
       question: "How do I get started?",

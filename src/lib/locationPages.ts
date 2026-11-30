@@ -772,7 +772,7 @@ export const locationPages: LocationPage[] = [
     region: "Manchester, United Kingdom",
     metaTitle: "Local SEO Expert in Manchester | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Manchester — Zubaida Digital helps businesses in Manchester rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO expert in Manchester — Zubaida Digital helps businesses in Manchester, Salford, Stockport and Altrincham rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Manchester, United Kingdom",
     intro:
       "Manchester is the Northern Powerhouse — thousands of independent shops, clinics, salons, trades and professional services competing across the city center, Salford, Didsbury and Chorlton. Zubaida Digital already supports UK businesses in the motor trade and local services, and we bring that same hands-on local SEO to Manchester: optimized Google Business Profiles, borough-level keyword targeting and reviews that build real trust.",
@@ -808,6 +808,25 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Tameside",
       },
     },
+    {
+      title: "Local SEO in Salford: A Second Centre With Its Own Pack",
+      paragraphs: [
+        "Salford is not a Manchester suburb for search purposes — it is a second centre with its own Maps packs. MediaCityUK and Salford Quays pull in media and digital firms, hospitality and a fast-growing residential population, while Eccles, Swinton and Walkden run as traditional town markets of their own. A business physically in Salford competes first in Salford's results; a city-centre listing will not automatically appear for someone searching on the Quays.",
+        "That separation is an opportunity. Salford's packs are less crowded than the city centre's, and many Quays and Eccles businesses still run incomplete profiles — missing services, no recent photos, a handful of old reviews. A complete profile with the right category, services written for Salford searches and reviews arriving steadily can take a top-three position here while bigger brands are still fighting over Deansgate. If your address is in Salford, your SEO should say Salford — clearly, and first.",
+      ],
+    },
+    {
+      title: "Bury, Oldham and the Northern Boroughs: Greater Manchester's Quiet Wins",
+      paragraphs: [
+        "North of the centre, Greater Manchester changes character. Bury, Oldham and Rochdale are proud market towns with loyal customers who prefer a local business — and who search by town name. Online competition is a fraction of the city centre's: many established firms in these boroughs have barely touched their Google presence, which leaves their Maps packs open to any competitor willing to do the basics properly.",
+        "The basics, done completely, are usually enough to move first here: the right primary category, services named the way each town searches, opening hours that are never wrong, real photos, and reviews that keep coming and mention the town. Businesses covering both the northern boroughs and the centre should build the boroughs first — the authority and reviews earned in Bury or Oldham strengthen the whole profile, including its city-centre rankings.",
+      ],
+      link: {
+        lead: "Also serving customers in the Midlands? See how the same approach works on our",
+        href: "/local-seo-birmingham",
+        anchor: "local SEO services in Birmingham",
+      },
+    },
   ],
   },
   {
@@ -817,7 +836,7 @@ export const locationPages: LocationPage[] = [
     region: "Birmingham, United Kingdom",
     metaTitle: "Local SEO Expert in Birmingham | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Birmingham — Zubaida Digital helps businesses in Birmingham rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO expert in Birmingham — Zubaida Digital helps businesses in Birmingham and across the West Midlands rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Birmingham, United Kingdom",
     intro:
       "Birmingham is the UK's second city, with one of the country's biggest small-business communities — from the Jewellery Quarter and Digbeth to Edgbaston, Solihull and Sutton Coldfield. Zubaida Digital helps Birmingham businesses get chosen on Google with optimized Business Profiles, area-level local SEO and review strategies built for the West Midlands market.",
@@ -840,6 +859,25 @@ export const locationPages: LocationPage[] = [
       paragraphs: [
         "Sutton Coldfield is a market of its own. Businesses in Four Oaks, Mere Green, Boldmere and Wylde Green serve customers who search locally — and business owners there search locally too, which is why phrases like \"seo agency sutton coldfield\" and \"seo company sutton coldfield\" keep appearing. As an SEO company working in Sutton Coldfield, Zubaida Digital treats the town as its own local market: its own Maps pack, its own competitors and its own review landscape, not an afterthought on a Birmingham page.",
         "For a Sutton Coldfield business, that means a Google Business Profile pinned to the town, services and website pages that name Sutton Coldfield and the neighbourhoods you cover, and reviews that mention the area — the signals that win the town's 3-pack. Sutton Coldfield customers expect a professional standard, and a complete, well-reviewed profile is how a local business proves it before the first call. The same work also strengthens your visibility across north Birmingham and the wider West Midlands.",
+      ],
+    },
+    {
+      title: "SEO in the West Midlands: One Region, Dozens of Local Packs",
+      paragraphs: [
+        "Birmingham does not search in isolation. The West Midlands is one connected economy — a customer in Dudley hires a firm based in Walsall, a family in West Bromwich books a clinic in Edgbaston, and trades based in Wolverhampton work sites across the whole conurbation. That is why searches like \"seo west midlands\" keep growing: buyers think regionally, even though Google answers locally. Every town runs its own Maps pack, and your business is only eligible for the packs your profile and website properly claim.",
+        "Claiming the region is a setup job, not a volume job. One strong Google Business Profile with honest service areas — Birmingham, Solihull, West Bromwich, Dudley, Walsall, Wolverhampton — will outrank five thin duplicate listings, and duplicates risk suspension. Around that profile we build the supporting signals: consistent citations in UK and West Midlands directories, website pages that name the towns you serve, and reviews that mention where the work actually happened. Done properly, a Birmingham base becomes a West Midlands presence.",
+      ],
+      link: {
+        lead: "Trading in the North West as well? We run the same local SEO system there — read about our",
+        href: "/local-seo-manchester",
+        anchor: "local SEO services in Manchester",
+      },
+    },
+    {
+      title: "Reviews, Photos and Proof: What Birmingham Customers Check Before They Call",
+      paragraphs: [
+        "Open any competitive Birmingham search — a Jewellery Quarter jeweller, a Digbeth restaurant, an Edgbaston clinic — and the pattern is the same. Customers rarely click the first result on faith; they compare star ratings, how recent the reviews are, whether the owner replies, and whether the photos show a real business or stock images. In a city this size, that ten-second comparison is where most enquiries are won and lost, long before anyone visits a website.",
+        "So we treat proof as a system, not an afterthought. Reviews are requested at the moment a job finishes, when customers are happiest — steadily, every week, never bought and never in a suspicious burst. Every review gets an owner response. Photos are real: premises, team, finished work, updated as the business changes. Google Business Profile posts keep the listing visibly active. None of it is glamorous, but across the West Midlands it is the difference between a profile that sits below the pack and one that takes the calls.",
       ],
     },
   ],
