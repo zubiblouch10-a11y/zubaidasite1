@@ -225,6 +225,21 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We will review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "Does my Google profile need to be in Arabic for Saudi Arabia?",
+      answer:
+        "Yes — or at least properly bilingual. Most Saudi customers search in Arabic, and many switch between Arabic and English in the same session. We set up your business name, categories, services and posts to work in both languages, using the words customers in your city actually search with, not machine translation.",
+    },
+    {
+      question: "Is local SEO different in Riyadh compared with Jeddah?",
+      answer:
+        "Yes. Riyadh searches district by district, in a deliberate, comparison-led way, while Jeddah's market is leisure-led — evenings, weekends and photos matter more there. The Eastern Province around Khobar and Dammam is different again, with a large expat audience. We build each city's signals separately rather than using one Kingdom-wide template.",
+    },
+    {
+      question: "How do Saudi customers pick a business on Google Maps?",
+      answer:
+        "Mainly by rating, how recent the reviews are, and the photos — and listings are often screenshotted and shared over WhatsApp before anyone calls. That is why we treat review management as a growth channel: genuine reviews requested at the right moment, every review answered, and real photos kept up to date.",
+    },
   ],
   "local-seo-pakistan": [
     {
@@ -1307,6 +1322,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "Does the student market in Headingley affect local SEO?",
+      answer:
+        "Yes. Demand in Headingley follows the academic calendar — surges at term starts and around the summer letting changeover, quieter in the holidays. We time review pushes to the busy weeks and keep your hours and services accurate year-round, so your profile is at its strongest exactly when Headingley is spending.",
+    },
   ],
   "local-seo-glasgow": [
     {
@@ -1344,6 +1364,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "Do I need a Glasgow address to rank in Glasgow?",
+      answer:
+        "You need a genuine Glasgow base. Google ranks businesses most strongly around their real location, so a real shop, office or studio in the city works — but a borrowed or virtual address risks suspension and rarely ranks well. Businesses that visit customers, like trades and mobile services, can hide their address and rank by service area instead; we set that up correctly.",
+    },
   ],
   "local-seo-tameside": [
     {
@@ -1370,6 +1395,21 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I get started?",
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
+    },
+    {
+      question: "Which Tameside town should I target first?",
+      answer:
+        "Your own. Google ranks you most strongly around your real location, so the town your business is actually in — Denton, Hyde, Stalybridge or any other — is always the fastest pack to win. Ashton-under-Lyne is the borough's biggest and most competitive market; the smaller towns are usually quicker wins, and authority earned there carries across the borough.",
+    },
+    {
+      question: "Do my reviews need to mention my town?",
+      answer:
+        "It helps. Reviews that name the town and the service — a completed job in Hyde, a happy customer in Ashton-under-Lyne — reinforce exactly the searches you want to win. We build a simple system for asking customers at the right moment, so the reviews sound like your customers, not like a script.",
+    },
+    {
+      question: "I serve Manchester as well — do I need a second Google profile?",
+      answer:
+        "Only if you have a second real location. Google's rule is one profile per genuine address; a Tameside business can cover east Manchester through properly set service areas on its single profile. Never create a profile at an address you do not occupy — it risks suspension and usually ranks in neither market.",
     },
   ],
   "local-seo-new-york": [
