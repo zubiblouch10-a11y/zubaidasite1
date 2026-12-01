@@ -240,6 +240,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Mainly by rating, how recent the reviews are, and the photos — and listings are often screenshotted and shared over WhatsApp before anyone calls. That is why we treat review management as a growth channel: genuine reviews requested at the right moment, every review answered, and real photos kept up to date.",
     },
+    {
+      question: "What SEO services Saudi Arabia businesses need to rank on Google Maps?",
+      answer:
+        "Three things, done properly in both Arabic and English: a complete Google Business Profile with the right categories and services, a steady flow of genuine reviews that all get answered, and website pages that name the cities and districts you serve — Riyadh, Jeddah, Dammam or Khobar. Zubaida Digital handles all three online, with reporting in plain language.",
+    },
   ],
   "local-seo-pakistan": [
     {
@@ -1243,6 +1248,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "What does an SEO consultant Manchester businesses hire actually do each month?",
+      answer:
+        "The steady work that wins the Maps pack: keeping your Google Business Profile complete and accurate, adding fresh photos and posts, requesting and answering reviews, fixing citations, and strengthening the pages for the areas you serve — Salford, Didsbury, Stockport or wherever your customers are. You see all of it in a monthly report, and you deal with us directly on WhatsApp.",
+    },
   ],
   "local-seo-birmingham": [
     {
@@ -1284,6 +1294,11 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I get started?",
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
+    },
+    {
+      question: "Why hire an SEO consultant Birmingham businesses can deal with directly?",
+      answer:
+        "Because local SEO is ongoing work, not a one-off fix — profiles, reviews and citations need attention every month. With Zubaida Digital you deal directly with the consultant doing the work, not an account manager: your Google Business Profile, review flow and area pages are worked on monthly, and you get a clear report on what changed across Birmingham and the West Midlands, in plain language and honest timelines.",
     },
   ],
   "local-seo-leeds": [
@@ -1327,6 +1342,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Yes. Demand in Headingley follows the academic calendar — surges at term starts and around the summer letting changeover, quieter in the holidays. We time review pushes to the busy weeks and keep your hours and services accurate year-round, so your profile is at its strongest exactly when Headingley is spending.",
     },
+    {
+      question: "When should I hire an SEO consultant Leeds businesses can work with online?",
+      answer:
+        "When your competitors are sitting in the Maps 3-pack and you are not — or when your reviews have stalled and your profile has not been touched in months. Everything is handled online: profile optimization, citation building, a review system and area pages for the centre, Headingley, Horsforth and the outer towns, with plain-language reporting so you can see rankings, calls and enquiries moving.",
+    },
   ],
   "local-seo-glasgow": [
     {
@@ -1368,6 +1388,11 @@ const faqs: Record<string, Faq[]> = {
       question: "Do I need a Glasgow address to rank in Glasgow?",
       answer:
         "You need a genuine Glasgow base. Google ranks businesses most strongly around their real location, so a real shop, office or studio in the city works — but a borrowed or virtual address risks suspension and rarely ranks well. Businesses that visit customers, like trades and mobile services, can hide their address and rank by service area instead; we set that up correctly.",
+    },
+    {
+      question: "How do I choose an SEO consultant Glasgow businesses can rely on?",
+      answer:
+        "Look for three things: they talk about your neighbourhoods, not just Glasgow in general; they report on rankings, calls and reviews rather than making promises; and you can reach them directly. Zubaida Digital works online with direct WhatsApp contact, builds your presence neighbourhood by neighbourhood — West End, Southside, East End — and reports honestly on what is moving.",
     },
   ],
   "local-seo-tameside": [

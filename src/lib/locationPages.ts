@@ -71,9 +71,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇸🇦",
     city: "Saudi Arabia",
     region: "Riyadh, Jeddah & Dammam, Saudi Arabia",
-    metaTitle: "Local SEO Expert in Saudi Arabia (Riyadh, Jeddah) | Zubaida Digital",
+    metaTitle: "Local SEO Saudi Arabia | SEO Services Saudi Arabia | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Saudi Arabia — Zubaida Digital helps businesses in Riyadh, Jeddah, Dammam and Khobar rank in Google Maps and local search with Arabic-first Google Business Profile optimization.",
+      "Local SEO Saudi Arabia — Zubaida Digital helps businesses in Riyadh, Jeddah, Dammam and Khobar rank in Google Maps and local search with Arabic-first Google Business Profile optimization.",
     h1: "Local SEO Expert in Saudi Arabia",
     intro:
       "As Saudi Arabia's local business landscape grows alongside Vision 2030, standing out in local search matters more than ever. Zubaida Digital helps businesses in Riyadh, Jeddah, and Dammam optimize their Google Business Profile, build local SEO authority, and capture customers searching for their products and services nearby.",
@@ -84,7 +84,7 @@ export const locationPages: LocationPage[] = [
       "Social media & content marketing tailored to the Saudi audience",
     ],
   bodyTitle:
-    "Local SEO in Saudi Arabia: Riyadh, Jeddah and the Eastern Province",
+    "SEO Services Saudi Arabia: Riyadh, Jeddah and the Eastern Province",
   body: [
     "Saudi Arabia's Vision 2030 business boom has a search habit at its centre: customers find restaurants, clinics, salons and services on Google Maps first, and they choose by rating. In Riyadh's Al Olaya and Hittin districts, Jeddah's Al Hamra and Obhur neighbourhoods, and across Khobar and Dammam in the Eastern Province, a business that is not in the top Maps results effectively does not exist for a new customer.",
     "Search in the Kingdom is Arabic-first but bilingual in practice, so profiles and pages have to work in both languages: business name, categories, services and reviews. The fundamentals travel well — a complete Google Business Profile, accurate location data, strong recent photos and a steady stream of genuine reviews — but competition in most Saudi categories is still far lighter than in Western markets. Businesses that build their local presence now are buying an advantage that will be expensive to copy later.",
@@ -814,9 +814,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Manchester",
     region: "Manchester, United Kingdom",
-    metaTitle: "Local SEO Expert in Manchester | Zubaida Digital",
+    metaTitle: "Local SEO Manchester | SEO Services Manchester | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Manchester — Zubaida Digital helps businesses in Manchester, Salford, Stockport and Altrincham rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO Manchester — Zubaida Digital helps businesses in Manchester, Salford, Stockport and Altrincham rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Manchester, United Kingdom",
     intro:
       "Manchester is the Northern Powerhouse — thousands of independent shops, clinics, salons, trades and professional services competing across the city center, Salford, Didsbury and Chorlton. Zubaida Digital already supports UK businesses in the motor trade and local services, and we bring that same hands-on local SEO to Manchester: optimized Google Business Profiles, borough-level keyword targeting and reviews that build real trust.",
@@ -827,7 +827,7 @@ export const locationPages: LocationPage[] = [
       "UK experience with motor-trade and local service businesses",
     ],
   bodyTitle:
-    "Manchester Local SEO for a City That Searches on Its Phone",
+    "Local SEO Manchester: Built for a City That Searches on Its Phone",
   body: [
     "Manchester searches first and walks second. A young, mobile-first population — students, young professionals, MediaCity commuters — means most local buying starts with a \"near me\" search on a phone, and ends with a tap on one of the three Maps results. Northern Quarter independents, Spinningfields professional firms, Didsbury cafés and Chorlton salons are all fighting for the same three slots, suburb by suburb.",
     "The centre is competitive, but Greater Manchester is full of softer targets. Businesses in Sale, Altrincham, Stockport, Didsbury and Bury often face a fraction of the city-centre competition, and a complete profile with strong reviews can own its local pack while bigger rivals fight over the centre. The fundamentals decide it everywhere: accurate categories, services written for each area you cover, fresh photos, opening hours that are never wrong, and reviews arriving every week — not in one burst after a complaint.",
@@ -878,9 +878,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Birmingham",
     region: "Birmingham, United Kingdom",
-    metaTitle: "Local SEO Expert in Birmingham | Zubaida Digital",
+    metaTitle: "Local SEO Birmingham | SEO Services Birmingham | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Birmingham — Zubaida Digital helps businesses in Birmingham and across the West Midlands rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO Birmingham — Zubaida Digital helps businesses in Birmingham and across the West Midlands rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Birmingham, United Kingdom",
     intro:
       "Birmingham is the UK's second city, with one of the country's biggest small-business communities — from the Jewellery Quarter and Digbeth to Edgbaston, Solihull and Sutton Coldfield. Zubaida Digital helps Birmingham businesses get chosen on Google with optimized Business Profiles, area-level local SEO and review strategies built for the West Midlands market.",
@@ -891,7 +891,7 @@ export const locationPages: LocationPage[] = [
       "Review management that builds West Midlands trust",
     ],
   bodyTitle:
-    "Why Birmingham Businesses Win or Lose on Google Maps",
+    "Local SEO Birmingham: Why Businesses Win or Lose on Google Maps",
   body: [
     "Birmingham is the UK's second city, and its customers behave like it. Whether it is a tradesperson in Erdington, a clinic in Edgbaston, a restaurant in Digbeth or a retailer in Sutton Coldfield, the buying journey almost always starts the same way: a Google search, a look at the Maps 3-pack, and a call to one of the three businesses shown. If your business is not in that pack, you are invisible at the exact moment a customer is ready to spend — no matter how good your service is.",
     "What moves a Birmingham listing is not tricks, it is completeness and proof. The right primary category, services written with the areas you actually cover — Solihull, Sutton Coldfield, West Bromwich, Dudley, Walsall — a steady flow of genuine reviews that mention those areas, real photos, and the same name, address and phone number across the web. Businesses that serve the whole region also need to think beyond one postcode: searches like \"seo west midlands\" show that customers and clients alike look at the wider area, so your profile and website have to tell Google exactly where you work.",
@@ -931,9 +931,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Leeds",
     region: "Leeds, United Kingdom",
-    metaTitle: "Local SEO Expert in Leeds | Zubaida Digital",
+    metaTitle: "Local SEO Leeds | SEO Services Leeds | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Leeds — Zubaida Digital helps businesses in Leeds city centre, Headingley, Horsforth, Roundhay and across West Yorkshire rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO Leeds — Zubaida Digital helps businesses in Leeds city centre, Headingley, Horsforth, Roundhay and across West Yorkshire rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Leeds, United Kingdom",
     intro:
       "Leeds is Yorkshire's business engine — professional services, retailers, clinics and trades serving the city center, Headingley, Horsforth, Roundhay and beyond. Its customers compare Google profiles before they choose. Zubaida Digital helps Leeds businesses win that comparison with optimized Google Business Profiles, strong local SEO and genuine reviews.",
@@ -944,7 +944,7 @@ export const locationPages: LocationPage[] = [
       "Citation building and review management for Yorkshire businesses",
     ],
   bodyTitle:
-    "Leeds Local SEO: Win the Comparison Before the Call",
+    "Local SEO Leeds: Win the Comparison Before the Call",
   body: [
     "Leeds runs on comparison. It is Yorkshire's professional services capital, and whether the searcher is a homeowner in Roundhay, a student landlord in Headingley or an office manager in the city centre, they line up the Google Maps results side by side — rating, review count, photos, opening hours — and call the business that looks most trustworthy. Local SEO in Leeds is about winning that ten-second comparison, every time your category is searched.",
     "The signals that decide it are practical, not mysterious. A Google Business Profile with the right primary category and a full services list. Reviews that keep arriving — ten recent reviews beat fifty old ones. Consistent citations across UK directories. And website pages that speak to the areas you cover, from Horsforth and Chapel Allerton to Morley, Pudsey, Garforth and Wetherby, so Google connects your business to the whole Leeds market rather than one street. Clinics, law firms, trades, salons and retailers all compete on the same shelf: the 3-pack.",
@@ -989,9 +989,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Glasgow",
     region: "Glasgow, United Kingdom",
-    metaTitle: "Local SEO Expert in Glasgow | Zubaida Digital",
+    metaTitle: "Local SEO Glasgow | SEO Services Glasgow | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Glasgow — Zubaida Digital helps businesses in the West End, Southside, East End and across Scotland rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO Glasgow — Zubaida Digital helps businesses in the West End, Southside, East End and across Scotland rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Glasgow, United Kingdom",
     intro:
       "Glasgow is Scotland's largest city and one of its most competitive local markets — businesses across the City Centre, West End, Southside and East End all fighting for the same Google searches. Zubaida Digital helps Glasgow businesses stand out with optimized Google Business Profiles, neighbourhood-level local SEO and reviews that turn searchers into customers.",
@@ -1002,7 +1002,7 @@ export const locationPages: LocationPage[] = [
       "Review strategies built for a competitive Scottish market",
     ],
   bodyTitle:
-    "Local SEO in Glasgow: From the West End to the Southside",
+    "Local SEO Glasgow: From the West End to the Southside",
   body: [
     "Glasgow is Scotland's commercial engine, and its neighbourhoods search like separate towns. A café in Finnieston, a salon on Byres Road, a trades business in Shawlands and a clinic in the Merchant City are all chasing the same thing: the top of Google Maps when someone nearby searches. Glasgow customers compare ratings, photos and opening hours in seconds, and they overwhelmingly choose from the first three results they see.",
     "The good news is that Glasgow is not London. Competition for the Maps 3-pack is real but beatable, especially outside the city centre — in areas like Partick, Dennistoun, Bearsden and Milngavie, a complete, well-reviewed profile can climb quickly. The work that matters is consistent: correct categories, services named the way Glaswegians search for them, reviews arriving steadily rather than in one burst, and a website whose pages match the areas you serve. Searches for \"local seo scotland\" also show demand from businesses thinking Scotland-wide — Glasgow is where that demand is strongest.",
@@ -1042,12 +1042,12 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Tameside",
     region: "Tameside, Greater Manchester, United Kingdom",
-    metaTitle: "Local SEO Expert in Tameside | Zubaida Digital",
+    metaTitle: "SEO Tameside | SEO Consultant Tameside | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in Tameside — Zubaida Digital helps businesses in Ashton-under-Lyne, Denton, Hyde, Stalybridge and across Tameside rank in Google Maps and local search with Google Business Profile optimization.",
+      "SEO consultant Tameside businesses use for local SEO — Zubaida Digital helps businesses in Ashton-under-Lyne, Denton, Hyde, Stalybridge and across Tameside rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Tameside, Greater Manchester",
     intro:
-      "Tameside is Greater Manchester's eastern borough — a chain of proud market towns including Ashton-under-Lyne, Denton, Hyde, Stalybridge, Dukinfield, Audenshaw, Droylsden and Mossley, each with its own high street and its own customers. Those customers find shops, trades, clinics, salons and services on Google, and the businesses in the Maps 3-pack take the calls. Zubaida Digital works as an SEO consultant for Tameside businesses, optimizing Google Business Profiles and building the local SEO that puts your business in front of searchers in your own town — not just somewhere in Manchester.",
+      "Tameside is Greater Manchester's eastern borough — a chain of proud market towns including Ashton-under-Lyne, Denton, Hyde, Stalybridge, Dukinfield, Audenshaw, Droylsden and Mossley, each with its own high street and its own customers. Those customers find shops, trades, clinics, salons and services on Google, and the businesses in the Maps 3-pack take the calls. Zubaida Digital is the SEO consultant Tameside businesses work with — optimizing Google Business Profiles and building the local SEO that puts your business in front of searchers in your own town, not just somewhere in Manchester.",
     highlights: [
       "Google Business Profile setup & optimization for Tameside businesses",
       "Town-level targeting — Ashton-under-Lyne, Denton, Hyde, Stalybridge & more",
@@ -1055,7 +1055,7 @@ export const locationPages: LocationPage[] = [
       "Review and citation building that grows trust across Greater Manchester",
     ],
   bodyTitle:
-    "Local SEO in Tameside: Nine Towns, Nine Local Markets",
+    "SEO Tameside: Nine Towns, Nine Local Markets",
   body: [
     "Tameside searches town by town. A customer in Hyde does not scroll through Manchester city centre results to find a local service, and a homeowner in Stalybridge picks from the businesses Google shows for Stalybridge. Ashton-under-Lyne, the borough's biggest town and its retail centre, runs its own competitive market around the town centre and its shops, while Denton, Dukinfield, Audenshaw, Droylsden and Mossley each behave like the separate local markets they are. If your Google presence just says \"Manchester\", you are competing in the hardest market nearby and showing up properly in none of the towns you actually serve.",
     "The good news is that Tameside is far less contested online than central Manchester. Most local businesses here still rely on word of mouth and a Facebook page, so a complete Google Business Profile — the right category, services written with the towns you cover, genuine reviews that mention your town, real photos, correct hours — can reach the Maps 3-pack faster here than in the city centre. Businesses near the Manchester border, in Droylsden, Audenshaw and Denton, can also appear in east Manchester searches when their service areas are set up properly, giving them two markets from one profile.",
