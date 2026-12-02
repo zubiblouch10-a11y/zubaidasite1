@@ -1,0 +1,101 @@
+import Reveal from "./Reveal";
+
+// Ordered by real search demand (Google Search Console): the location
+// pages people actually search for, linked with the exact phrases they use.
+const topLocations = [
+  {
+    label: "Local SEO Birmingham",
+    href: "/local-seo-birmingham",
+    detail: "Jewellery Quarter · Digbeth · Edgbaston · Solihull",
+  },
+  {
+    label: "Local SEO Manchester",
+    href: "/local-seo-manchester",
+    detail: "City Centre · Salford · Didsbury · Stockport",
+  },
+  {
+    label: "Local SEO Glasgow",
+    href: "/local-seo-glasgow",
+    detail: "West End · Southside · City Centre · Scotland",
+  },
+  {
+    label: "Local SEO Leeds",
+    href: "/local-seo-leeds",
+    detail: "City Centre · Headingley · Horsforth · Roundhay",
+  },
+  {
+    label: "SEO Tameside",
+    href: "/local-seo-tameside",
+    detail: "Ashton-under-Lyne · Denton · Hyde · Stalybridge",
+  },
+  {
+    label: "SEO West Midlands",
+    href: "/local-seo-west-midlands",
+    detail: "Birmingham · Wolverhampton · Coventry · Dudley",
+  },
+  {
+    label: "SEO Agency Sutton Coldfield",
+    href: "/local-seo-sutton-coldfield",
+    detail: "Four Oaks · Mere Green · Boldmere · Wylde Green",
+  },
+  {
+    label: "Walsall SEO",
+    href: "/local-seo-walsall",
+    detail: "Bloxwich · Aldridge · Brownhills · Willenhall",
+  },
+  {
+    label: "Local SEO Saudi Arabia",
+    href: "/local-seo-saudi-arabia",
+    detail: "Riyadh · Jeddah · Dammam · Khobar",
+  },
+  {
+    label: "Local SEO UAE",
+    href: "/local-seo-uae",
+    detail: "Dubai · Abu Dhabi · Sharjah",
+  },
+];
+
+export default function TopLocations() {
+  return (
+    <section className="relative py-20 sm:py-24">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Reveal className="mx-auto max-w-2xl text-center">
+          <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-neon-blue)]">
+            Most Searched
+          </span>
+          <h2 className="font-display mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+            Local SEO Services Across the{" "}
+            <span className="text-gradient">UK &amp; Beyond</span>
+          </h2>
+          <p className="mt-4 text-text-muted">
+            These are the markets businesses ask us about most. Pick your town
+            or city for local SEO built around how your customers actually
+            search — Google Maps rankings, reviews and calls, handled end to
+            end.
+          </p>
+        </Reveal>
+
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          {topLocations.map((loc, i) => (
+            <Reveal key={loc.href} delay={(i % 5) * 80}>
+              <a
+                href={loc.href}
+                className="glass glow-border group flex h-full flex-col gap-2 rounded-2xl px-5 py-6 transition-transform duration-300 hover:-translate-y-1.5"
+              >
+                <span className="font-display text-base font-bold leading-snug group-hover:text-[var(--color-neon-blue)]">
+                  {loc.label}
+                </span>
+                <span className="text-xs leading-relaxed text-text-muted">
+                  {loc.detail}
+                </span>
+                <span className="mt-auto pt-2 text-xs font-semibold text-[var(--color-neon-green)]">
+                  View services →
+                </span>
+              </a>
+            </Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

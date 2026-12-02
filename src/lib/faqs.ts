@@ -245,6 +245,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Three things, done properly in both Arabic and English: a complete Google Business Profile with the right categories and services, a steady flow of genuine reviews that all get answered, and website pages that name the cities and districts you serve — Riyadh, Jeddah, Dammam or Khobar. Zubaida Digital handles all three online, with reporting in plain language.",
     },
+    {
+      question: "Are you SEO experts for Saudi Arabia (KSA)?",
+      answer:
+        "Yes. Zubaida Digital works as an SEO expert for businesses across KSA — Riyadh, Jeddah, Dammam and Khobar. We handle Google Business Profile optimization, bilingual Arabic/English local SEO and review management entirely online, and we report in plain language: rankings, calls and enquiries, not jargon. Message us on WhatsApp or book a free consultation and we will review your current presence in the Saudi market first.",
+    },
   ],
   "local-seo-pakistan": [
     {
@@ -1148,6 +1153,11 @@ const faqs: Record<string, Faq[]> = {
         "One profile can list service areas across all three emirates, but rankings are strongest near your base. Businesses with real operations in more than one emirate usually do better with a properly structured presence for each — we will tell you honestly which setup fits how you actually operate.",
     },
     {
+      question: "Do you offer local SEO in Sharjah and Abu Dhabi as well as Dubai?",
+      answer:
+        "Yes. Dubai is only one of the UAE's local markets. We run dedicated local SEO for Sharjah — Al Majaz, Al Qasimia, Al Nahda, Rolla — and for Abu Dhabi — Corniche Road, Khalifa City, Yas Island and the other island districts — as well as Dubai itself. Each emirate gets its own profiles and pages, because customers in Sharjah and Abu Dhabi search by their own areas and Google answers with businesses that name them.",
+    },
+    {
       question: "How do I get started?",
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
@@ -1435,6 +1445,132 @@ const faqs: Record<string, Faq[]> = {
       question: "I serve Manchester as well — do I need a second Google profile?",
       answer:
         "Only if you have a second real location. Google's rule is one profile per genuine address; a Tameside business can cover east Manchester through properly set service areas on its single profile. Never create a profile at an address you do not occupy — it risks suspension and usually ranks in neither market.",
+    },
+  ],
+  "local-seo-west-midlands": [
+    {
+      question: "Do you offer SEO services in the West Midlands?",
+      answer:
+        "Yes. Zubaida Digital provides SEO services across the West Midlands — Birmingham, Wolverhampton, Coventry, Dudley, Walsall, West Bromwich, Solihull and Sutton Coldfield. We optimize your Google Business Profile and build town-level local SEO so customers searching in your town find and contact you. Everything is done online, so getting started is simple wherever in the region you are based.",
+    },
+    {
+      question: "What does an SEO consultant in the West Midlands do?",
+      answer:
+        "An SEO consultant for the West Midlands builds the signals Google uses to rank local businesses town by town: a complete Google Business Profile with honest service areas, website pages that name the towns you serve, consistent citations in UK directories, and a steady flow of genuine reviews. Because every West Midlands town runs its own Maps 3-pack, the work is about claiming each of your towns properly — not one generic regional listing.",
+    },
+    {
+      question: "Which West Midlands towns do you cover?",
+      answer:
+        "Birmingham, Wolverhampton, Coventry, Dudley, Walsall, West Bromwich, Solihull, Sutton Coldfield and the towns between them. If your business serves several towns, we build the strongest one first — usually your home town, where competition is lightest and reviews are easiest to earn — and let that authority carry into the neighbouring packs.",
+    },
+    {
+      question: "Is one Google profile enough for the whole West Midlands?",
+      answer:
+        "Usually, yes — if your business genuinely operates from one base. One strong profile with properly set service areas can appear in several towns' results. What you must never do is create extra profiles at addresses you do not occupy: Google suspends those, and they usually rank in neither market. Businesses with real premises in more than one town can run a profile for each genuine location.",
+    },
+    {
+      question: "Can you optimize my Google Business Profile in the West Midlands?",
+      answer:
+        "Yes. We set up, verify and fully optimize your listing — the right primary category, a complete services list written for the towns you cover, accurate hours, real photos and posts — so your business can compete for the Google Maps 3-pack in each of your West Midlands towns.",
+    },
+    {
+      question: "How is SEO in the West Midlands different from Birmingham-only SEO?",
+      answer:
+        "Birmingham is the region's biggest and hardest market, but it is only one of its packs. A profile aimed purely at the city centre rarely appears in Dudley, Walsall or Wolverhampton searches. West Midlands SEO claims the region town by town: Birmingham as the hub where relevant, and honest town-level signals — pages, service areas and reviews — for everywhere else you work.",
+    },
+    {
+      question: "How long does SEO take to work in the West Midlands?",
+      answer:
+        "Profile improvements are live within days, and ranking gains build over the following weeks as Google re-evaluates your listing. The outer towns — Walsall, Dudley, West Bromwich — usually move first because competition is lighter; central Birmingham takes longer. We report rankings, calls and enquiries in plain language so you can see the movement town by town.",
+    },
+    {
+      question: "How do I get started?",
+      answer:
+        "Message us on WhatsApp at 0313 0071224 or book a free consultation. We'll review your current Google presence across the West Midlands and recommend which towns to win first.",
+    },
+  ],
+  "local-seo-sutton-coldfield": [
+    {
+      question: "Are you an SEO agency in Sutton Coldfield?",
+      answer:
+        "Yes. Zubaida Digital works as an SEO agency for businesses across Sutton Coldfield — Four Oaks, Mere Green, Boldmere, Wylde Green, Streetly and Walmley. We optimize your Google Business Profile and local SEO so customers searching in the town find and contact you. Everything is done online, so getting started is simple wherever in Sutton Coldfield you are based.",
+    },
+    {
+      question: "What does an SEO company in Sutton Coldfield do?",
+      answer:
+        "An SEO company working in Sutton Coldfield builds the local signals Google ranks on: a complete Google Business Profile pinned to your real location in the town, services and website pages that name Sutton Coldfield and the neighbourhoods you cover, consistent citations, and a steady flow of genuine reviews that mention the area. Sutton Coldfield runs its own Maps 3-pack, separate from central Birmingham's, and that is the pack the work targets.",
+    },
+    {
+      question: "Do you offer SEO in Sutton Coldfield for small businesses?",
+      answer:
+        "Yes — small and independent businesses are exactly who town-level SEO suits. Sutton Coldfield's packs are far less crowded than Birmingham city centre's, so a complete profile with strong reviews can put a small clinic, salon, shop or trade business in the top three without a city-centre budget.",
+    },
+    {
+      question: "Which parts of Sutton Coldfield do you cover?",
+      answer:
+        "All of them — Four Oaks, Mere Green, Boldmere, Wylde Green, Streetly, Walmley, Hill Hook and the town centre, plus the Sutton Park side of town. We write your services and pages for the neighbourhoods you actually serve, because customers in Four Oaks and customers in Boldmere are often searching different packs.",
+    },
+    {
+      question: "Is Sutton Coldfield a separate market from Birmingham for SEO?",
+      answer:
+        "Yes. Although Sutton Coldfield is administratively part of Birmingham, Google ranks by distance and local signals. Someone searching in Sutton Coldfield sees businesses whose profiles claim Sutton Coldfield; a listing aimed at the city centre competes in the region's hardest pack and usually appears in neither. The winning setup wins the town first, then lets that authority support Birmingham visibility.",
+    },
+    {
+      question: "Can you optimize my Google Business Profile in Sutton Coldfield?",
+      answer:
+        "Yes. We set up, verify and fully optimize your listing — the right category, services written for Sutton Coldfield searches, accurate hours, real photos and posts — so your business shows up in Google Maps and the local 3-pack when customers in the town search for what you offer.",
+    },
+    {
+      question: "How long does SEO take to work in Sutton Coldfield?",
+      answer:
+        "Profile improvements are live within days, and rankings build over the following weeks. Sutton Coldfield usually moves faster than central Birmingham because fewer businesses here have optimized their presence — but the town's customers expect a professional standard, so completeness and review quality matter more than speed. We report progress in plain language: rankings, calls and enquiries.",
+    },
+    {
+      question: "How do I get started?",
+      answer:
+        "Message us on WhatsApp at 0313 0071224 or book a free consultation. We'll review your current Google presence in Sutton Coldfield and recommend the next steps for your business and category.",
+    },
+  ],
+  "local-seo-walsall": [
+    {
+      question: "Do you offer Walsall SEO services?",
+      answer:
+        "Yes. Zubaida Digital provides Walsall SEO for businesses across the borough — Walsall town centre, Bloxwich, Aldridge, Brownhills, Willenhall, Darlaston and Pelsall. We optimize your Google Business Profile and build town-level local SEO so customers searching in your town find and contact you. Everything is done online, so getting started is simple wherever in Walsall you are based.",
+    },
+    {
+      question: "What does Walsall SEO include?",
+      answer:
+        "A complete Google Business Profile with the right category and a services list written for Walsall searches, website pages that name the towns and areas you serve, consistent citations in UK and Black Country directories, and a review system that keeps genuine reviews coming in and answered. Walsall runs its own Maps 3-pack for every trade and service — that pack is what the work targets.",
+    },
+    {
+      question: "Which areas around Walsall do you cover?",
+      answer:
+        "The whole borough and its borders: Bloxwich, Aldridge, Brownhills, Willenhall, Darlaston, Pelsall, Rushall and Streetly side, plus work that reaches into Wolverhampton, Wednesbury and Birmingham. We build your home town first — it is the fastest pack to win — and layer the neighbouring towns on through honest service areas and reviews.",
+    },
+    {
+      question: "Can you optimize my Google Business Profile in Walsall?",
+      answer:
+        "Yes. We set up, verify and fully optimize your listing — categories, services, photos, hours and posts — so your Walsall business shows up in Google Maps and the local 3-pack when customers search for what you offer in the town.",
+    },
+    {
+      question: "Is Walsall a separate market from Birmingham and Wolverhampton?",
+      answer:
+        "Yes. Google ranks local results by how close your business is to the searcher, so someone searching in Walsall sees Walsall businesses first. A Birmingham- or Wolverhampton-focused listing rarely appears. Your business needs its own Walsall signals — a profile and pages that name the town — even if you also serve the wider West Midlands.",
+    },
+    {
+      question: "Why is local SEO easier to win in Walsall?",
+      answer:
+        "Because far fewer Walsall businesses have optimized their Google presence. Many established firms in the town still rely on word of mouth with a half-finished profile, so the complete basics — right category, full services, steady genuine reviews, real photos — can reach the Maps 3-pack faster here than in Birmingham or Wolverhampton, and Walsall customers' loyalty helps you hold the position.",
+    },
+    {
+      question: "How long does SEO take to work in Walsall?",
+      answer:
+        "Profile improvements are live within days, and ranking gains build over the following weeks as Google re-evaluates your listing. Walsall's lighter competition means movement usually shows sooner than in the bigger West Midlands cities. We report rankings, calls and enquiries in plain language, town by town.",
+    },
+    {
+      question: "How do I get started?",
+      answer:
+        "Message us on WhatsApp at 0313 0071224 or book a free consultation. We'll review your current Google presence in Walsall and recommend the next steps for your town and category.",
     },
   ],
   "local-seo-new-york": [

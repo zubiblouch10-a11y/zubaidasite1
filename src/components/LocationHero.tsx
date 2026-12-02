@@ -60,10 +60,10 @@ export default function LocationHero({ location }: { location: LocationPage }) {
               Start Your Project on WhatsApp
             </a>
             <a
-              href="/#services"
+              href="/booking"
               className="glass group flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold text-text transition hover:border-[var(--color-neon-blue)] sm:text-base"
             >
-              Explore All Services
+              Book a Free Consultation
             </a>
           </div>
 

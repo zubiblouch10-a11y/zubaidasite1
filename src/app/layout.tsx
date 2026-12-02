@@ -17,7 +17,7 @@ const displayFont = Space_Grotesk({
 
 const title = "Zubaida Digital | Local SEO Expert & Digital Marketing Agency";
 const description =
-  "Local SEO expert Zubaida Digital helps businesses in Pakistan, Dubai & London rank on Google Maps with local SEO, GMB optimization & social media marketing.";
+  "Local SEO expert Zubaida Digital helps businesses in Birmingham, Manchester, Glasgow, Leeds and across the UK rank on Google Maps with local SEO & GMB optimization.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

@@ -65,10 +65,10 @@ export default function Hero() {
               Start Your Project on WhatsApp
             </a>
             <a
-              href="#services"
+              href="/booking"
               className="glass group flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold text-text transition hover:border-[var(--color-neon-blue)] sm:text-base"
             >
-              Explore Services
+              Book a Free Consultation
               <ArrowRightIcon className="h-4 w-4 transition group-hover:translate-x-1" />
             </a>
           </div>

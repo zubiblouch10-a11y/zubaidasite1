@@ -7,6 +7,7 @@ import Hero from "@/components/Hero";
 import Locations from "@/components/Locations";
 import Portfolio from "@/components/Portfolio";
 import Services from "@/components/Services";
+import TopLocations from "@/components/TopLocations";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 
 const Contact = dynamic(() => import("@/components/Contact"));
@@ -17,6 +18,7 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
+        <TopLocations />
         <Services />
         <Portfolio />
         <About />

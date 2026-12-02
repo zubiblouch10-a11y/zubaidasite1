@@ -904,6 +904,11 @@ export const locationPages: LocationPage[] = [
         "Sutton Coldfield is a market of its own. Businesses in Four Oaks, Mere Green, Boldmere and Wylde Green serve customers who search locally — and business owners there search locally too, which is why phrases like \"seo agency sutton coldfield\" and \"seo company sutton coldfield\" keep appearing. As an SEO company working in Sutton Coldfield, Zubaida Digital treats the town as its own local market: its own Maps pack, its own competitors and its own review landscape, not an afterthought on a Birmingham page.",
         "For a Sutton Coldfield business, that means a Google Business Profile pinned to the town, services and website pages that name Sutton Coldfield and the neighbourhoods you cover, and reviews that mention the area — the signals that win the town's 3-pack. Sutton Coldfield customers expect a professional standard, and a complete, well-reviewed profile is how a local business proves it before the first call. The same work also strengthens your visibility across north Birmingham and the wider West Midlands.",
       ],
+      link: {
+        lead: "We now run a dedicated page for the town — read more about our",
+        href: "/local-seo-sutton-coldfield",
+        anchor: "SEO services in Sutton Coldfield",
+      },
     },
     {
       title: "SEO in the West Midlands: One Region, Dozens of Local Packs",
@@ -923,6 +928,185 @@ export const locationPages: LocationPage[] = [
         "Open any competitive Birmingham search — a Jewellery Quarter jeweller, a Digbeth restaurant, an Edgbaston clinic — and the pattern is the same. Customers rarely click the first result on faith; they compare star ratings, how recent the reviews are, whether the owner replies, and whether the photos show a real business or stock images. In a city this size, that ten-second comparison is where most enquiries are won and lost, long before anyone visits a website.",
         "So we treat proof as a system, not an afterthought. Reviews are requested at the moment a job finishes, when customers are happiest — steadily, every week, never bought and never in a suspicious burst. Every review gets an owner response. Photos are real: premises, team, finished work, updated as the business changes. Google Business Profile posts keep the listing visibly active. None of it is glamorous, but across the West Midlands it is the difference between a profile that sits below the pack and one that takes the calls.",
       ],
+    },
+  ],
+  },
+  {
+    slug: "local-seo-west-midlands",
+    flag: "🇬🇧",
+    city: "West Midlands",
+    region: "West Midlands, United Kingdom",
+    metaTitle: "SEO West Midlands | SEO Services West Midlands | Zubaida Digital",
+    metaDescription:
+      "SEO West Midlands — Zubaida Digital helps businesses in Birmingham, Wolverhampton, Coventry, Dudley, Walsall and Sutton Coldfield rank in Google Maps and local search with Google Business Profile optimization.",
+    h1: "Local SEO Expert in the West Midlands, United Kingdom",
+    intro:
+      "The West Midlands is one connected economy — Birmingham at its centre, ringed by Wolverhampton, Coventry, Dudley, Walsall, West Bromwich, Solihull and Sutton Coldfield. Its customers think regionally but search locally, town by town. Zubaida Digital is the SEO consultant West Midlands businesses work with to win those searches: optimized Google Business Profiles, town-level local SEO and reviews that turn the region's searches into calls and enquiries.",
+    highlights: [
+      "Google Business Profile setup & optimization across the West Midlands",
+      "Town-level targeting — Birmingham, Wolverhampton, Coventry, Dudley & Walsall",
+      "Local SEO for trades, clinics, retailers and professional services",
+      "Review and citation building that grows trust across the region",
+    ],
+  bodyTitle:
+    "SEO West Midlands: One Region, Dozens of Local Packs",
+  body: [
+    "Nobody wins \"the West Midlands\" with one listing. Google answers regional searches with local results, and every town in the conurbation — Birmingham, Wolverhampton, Dudley, Walsall, West Bromwich — runs its own Maps 3-pack, while Coventry and Solihull run theirs just outside it. A business is only eligible for the packs its Google Business Profile and website properly claim, which is why SEO in the West Midlands is a setup job: one strong profile, honest service areas, and pages that name the towns you actually serve.",
+    "The region rewards that setup more than most. Outside central Birmingham, online competition is still surprisingly light — long-established firms across the Black Country and the outer towns often run on word of mouth with a half-finished Google profile. A complete profile with the right category, services written for each town, genuine reviews that mention where the work happened and consistent citations can take top-three positions town by town, and each town won makes the next one easier.",
+    "Zubaida Digital provides SEO services across the West Midlands end to end: Google Business Profile setup and optimization, town-level local SEO on your website, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly, town by town. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly which West Midlands towns you can win first.",
+  ],
+  extraSections: [
+    {
+      title: "Birmingham: The Region's Engine",
+      paragraphs: [
+        "Birmingham is where West Midlands search demand concentrates — the UK's second city, with the region's deepest markets in professional services, food, retail, clinics and trades. It is also the region's most competitive pack: the Jewellery Quarter, Digbeth, Edgbaston and the city centre all demand complete profiles and serious review counts. Most regional businesses start here, because authority earned in Birmingham carries outward into Solihull, Sutton Coldfield and the Black Country.",
+        "But Birmingham-first is not Birmingham-only. A profile built purely for the city centre rarely shows in Dudley or Walsall searches, however strong it is. The businesses that win the region treat Birmingham as the hub and build honest town-level signals around it — service areas, town pages and reviews that reflect where customers actually are.",
+      ],
+      link: {
+        lead: "See how the region's biggest market works on our",
+        href: "/local-seo-birmingham",
+        anchor: "local SEO services in Birmingham",
+      },
+    },
+    {
+      title: "The Black Country: Wolverhampton, Dudley and Walsall",
+      paragraphs: [
+        "West of Birmingham, the Black Country runs on its own loyalty. Wolverhampton is a city in its own right with its own packs; Dudley, Walsall, West Bromwich and Willenhall are proud towns whose customers prefer a local business and search by town name. A tradesperson in Walsall, a clinic in Dudley and a retailer in Wolverhampton are not competing with Birmingham — they are competing with the handful of businesses Google shows in their own town.",
+        "These are also the region's softest targets. Many established Black Country firms have barely touched their Google presence, so the complete basics — the right category, a full services list, steady genuine reviews, real photos — can move a business into the 3-pack and hold it there. For firms that work across the whole conurbation, the Black Country towns are usually the fastest first wins, and the reviews earned there strengthen the profile everywhere else.",
+      ],
+      link: {
+        lead: "Based in Walsall? Read about our dedicated",
+        href: "/local-seo-walsall",
+        anchor: "Walsall SEO services",
+      },
+    },
+    {
+      title: "Coventry, Solihull and Sutton Coldfield: The Region's Other Engines",
+      paragraphs: [
+        "The West Midlands is not one blob around Birmingham. Coventry is a separate city with its own university-driven, fast-growing market and its own Maps packs. Solihull runs a prosperous town market of its own, and Sutton Coldfield — technically part of Birmingham — searches, shops and hires as a town in its own right, with its own pack and its own expectations. Treating any of them as a line on a Birmingham page leaves their searches to competitors who treat them properly.",
+        "Our approach is the same in each: a profile pinned to the real location, services and pages that name the town and its neighbourhoods, and reviews that mention the area. Whether your market is Coventry's city centre, Solihull's high street or Sutton Coldfield's Four Oaks and Mere Green, the town gets its own signals — because that is how its customers search.",
+      ],
+      link: {
+        lead: "In Sutton Coldfield? See our dedicated page for",
+        href: "/local-seo-sutton-coldfield",
+        anchor: "SEO services in Sutton Coldfield",
+      },
+    },
+  ],
+  },
+  {
+    slug: "local-seo-sutton-coldfield",
+    flag: "🇬🇧",
+    city: "Sutton Coldfield",
+    region: "Sutton Coldfield, Birmingham, United Kingdom",
+    metaTitle: "SEO Agency Sutton Coldfield | SEO Company Sutton Coldfield | Zubaida Digital",
+    metaDescription:
+      "SEO agency Sutton Coldfield — Zubaida Digital helps businesses in Four Oaks, Mere Green, Boldmere and Wylde Green rank in Google Maps and local search with Google Business Profile optimization.",
+    h1: "Local SEO Expert in Sutton Coldfield, United Kingdom",
+    intro:
+      "Sutton Coldfield is Birmingham's royal town — an affluent market of independent shops, clinics, salons, professional firms and trades across Four Oaks, Mere Green, Boldmere, Wylde Green and Streetly. Its customers search locally and expect a professional standard. Zubaida Digital is the SEO agency Sutton Coldfield businesses work with: we optimize Google Business Profiles and build the local SEO that puts your business in the town's Maps 3-pack, not lost inside generic Birmingham results.",
+    highlights: [
+      "Google Business Profile setup & optimization for Sutton Coldfield businesses",
+      "Neighbourhood targeting — Four Oaks, Mere Green, Boldmere, Wylde Green & Streetly",
+      "Local SEO for clinics, salons, professional services, retailers and trades",
+      "Review management that matches Sutton Coldfield's professional standard",
+    ],
+  bodyTitle:
+    "SEO Sutton Coldfield: A Town That Searches for Itself",
+  body: [
+    "Sutton Coldfield may sit inside Birmingham's boundary, but nobody here searches \"Birmingham\" for a local service. A homeowner in Four Oaks, a patient looking for a clinic near Mere Green, a family booking a restaurant in Boldmere — they search in Sutton Coldfield, and Google answers with Sutton Coldfield businesses. That is why phrases like \"seo agency sutton coldfield\" and \"seo company sutton coldfield\" keep appearing in search data: the town's business owners look for help locally too, and they expect the same local precision from an SEO company that their own customers expect from them.",
+    "Winning the town's pack is about claiming it properly. A Google Business Profile pinned to your real Sutton Coldfield location, services written with the neighbourhoods you cover — Four Oaks, Mere Green, Boldmere, Wylde Green, Streetly, Walmley — genuine reviews that mention the area, and website pages that name the town rather than hiding inside a Birmingham address. Sutton Park brings visitors and leisure searches into the mix as well, which rewards businesses whose hours and photos stay current year-round.",
+    "Zubaida Digital provides SEO in Sutton Coldfield end to end: Google Business Profile setup and optimization, town-level local SEO, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what Sutton Coldfield will take to win.",
+  ],
+  extraSections: [
+    {
+      title: "Four Oaks, Mere Green and Boldmere: Sutton's Neighbourhood Markets",
+      paragraphs: [
+        "Sutton Coldfield is really several neighbourhood markets sharing one name. Four Oaks and Mere Green carry the town's premium end — clinics, salons, professional services and independents serving customers who compare carefully and pay for quality. Boldmere runs a lively high-street market of cafés, shops and everyday services, while Wylde Green, Walmley and Streetly each search as themselves. A profile that only says \"Sutton Coldfield\" in general is competing in all of these at half strength.",
+        "Neighbourhood precision is the fix: services written for the areas you actually cover, reviews that mention where the work happened, and photos of real premises on streets customers recognise. In a town where reputation travels fast and customers stay loyal for years, a complete, well-reviewed profile does more than win searches — it becomes the default recommendation.",
+      ],
+    },
+    {
+      title: "Part of Birmingham, Ranked on Its Own",
+      paragraphs: [
+        "Because Sutton Coldfield is administratively part of Birmingham, many town businesses make the same mistake: they market themselves as Birmingham businesses and wonder why local customers never see them. Google ranks by distance and local signals, not council boundaries. A Sutton Coldfield searcher sees the businesses whose profiles claim Sutton Coldfield; a listing aimed at the city centre competes in the hardest pack in the region and appears in neither.",
+        "The winning setup claims both, honestly: Sutton Coldfield as the home market, with services and pages that name the town first, and Birmingham as the wider market your service areas genuinely cover. Win the town — where competition is lighter and loyalty is stronger — and let that authority support your Birmingham visibility, not the other way round.",
+      ],
+      link: {
+        lead: "Also targeting the city? See how the same system works on our",
+        href: "/local-seo-birmingham",
+        anchor: "local SEO services in Birmingham",
+      },
+    },
+    {
+      title: "Why Sutton Coldfield Businesses Look for a Local SEO Company",
+      paragraphs: [
+        "Search data for the town tells a clear story: alongside customer searches, Sutton Coldfield's own business owners are searching for SEO help — \"seo agency sutton coldfield\", \"seo company sutton coldfield\", \"sutton coldfield seo company\". They are looking for what their customers look for: a provider who understands the town as its own market, not a generic agency that will add their name to a Birmingham template.",
+        "That is exactly the work we do. One strong profile, town-level pages, honest service areas and a review system that keeps proof coming — reported clearly, handled entirely online, and built around Sutton Coldfield first. If you have been searching for an SEO company in Sutton Coldfield, start with a free WhatsApp consultation: we will audit your current presence and show you the fastest wins in your own town before anyone talks about Birmingham.",
+      ],
+      link: {
+        lead: "Serving the wider region too? Read about our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO services across the West Midlands",
+      },
+    },
+  ],
+  },
+  {
+    slug: "local-seo-walsall",
+    flag: "🇬🇧",
+    city: "Walsall",
+    region: "Walsall, West Midlands, United Kingdom",
+    metaTitle: "Walsall SEO | SEO Services Walsall | Zubaida Digital",
+    metaDescription:
+      "Walsall SEO — Zubaida Digital helps businesses in Walsall, Bloxwich, Aldridge, Brownhills and Willenhall rank in Google Maps and local search with Google Business Profile optimization.",
+    h1: "Local SEO Expert in Walsall, United Kingdom",
+    intro:
+      "Walsall is a proud Black Country market town — a centre of shops, trades, clinics and services for Walsall itself plus Bloxwich, Aldridge, Brownhills, Willenhall and Darlaston. Its customers search by town and choose from the Google Maps 3-pack. Zubaida Digital provides Walsall SEO that gets your business into that pack: optimized Google Business Profiles, town-level local SEO and reviews that build real local trust.",
+    highlights: [
+      "Google Business Profile setup & optimization for Walsall businesses",
+      "Area targeting — Bloxwich, Aldridge, Brownhills, Willenhall & Darlaston",
+      "Local SEO for trades, shops, clinics, salons and service businesses",
+      "Review and citation building that grows trust across the Black Country",
+    ],
+  bodyTitle:
+    "Walsall SEO: A Market Town With Its Own Pack",
+  body: [
+    "Walsall searches for itself. A homeowner in Bloxwich, a shopper near the Saddlers Centre, a family in Aldridge looking for a clinic — none of them scroll through Birmingham results to find a local business, and Google does not expect them to. Walsall runs its own Maps 3-pack for every trade and service, and the businesses in it take the calls. If your Google presence only mentions Birmingham or the West Midlands in general, you are invisible in the town you actually serve.",
+    "The opportunity is that Walsall's packs are still wide open. This is a town built on making and mending — leather goods, metalwork, small manufacturers and the trades that support them — and many of its established businesses have never finished setting up their Google presence. A complete Google Business Profile, the right category, services written for Walsall searches, and a steady flow of genuine reviews can reach the top three faster here than almost anywhere else in the West Midlands — and customers won in Walsall tend to stay, and to recommend.",
+    "Zubaida Digital provides SEO services in Walsall end to end: Google Business Profile setup and optimization, town-level local SEO on your website, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what Walsall will take to win.",
+  ],
+  extraSections: [
+    {
+      title: "Bloxwich, Aldridge and Brownhills: Walsall Beyond the Centre",
+      paragraphs: [
+        "The borough of Walsall is bigger than its town centre. Bloxwich runs its own high-street market to the north, Aldridge is a village market of its own with loyal, higher-spending customers, and Brownhills, Pelsall, Willenhall and Darlaston each search as themselves. A Walsall-centre listing does not automatically appear for a searcher in Aldridge — Google shows the businesses whose signals point at Aldridge.",
+        "For businesses covering the borough, the approach is layered: one strong profile at your real base, services and pages that name each town you genuinely serve, and reviews that reflect work done across the borough. The outer towns are usually the fastest wins — competition is lightest there — and authority earned in Bloxwich or Aldridge strengthens your position in Walsall centre itself.",
+      ],
+    },
+    {
+      title: "Walsall and the Wider West Midlands",
+      paragraphs: [
+        "Walsall sits minutes from Wolverhampton, Wednesbury and Birmingham, and plenty of Walsall businesses earn as much across those borders as they do at home. Google can show one profile in several towns' packs, but only when the setup is honest: your real Walsall base on the profile, service areas naming the towns you actually cover, and reviews that reflect work done in each place. A borrowed Birmingham address risks suspension and usually ranks in neither market.",
+        "The order matters: dominate Walsall first, where competition is light and reviews are easiest to earn, then let that authority carry you into Wolverhampton and West Midlands-wide searches. Businesses that try to claim the whole region before winning their own town usually win neither.",
+      ],
+      link: {
+        lead: "Working across the region? Read about our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO services across the West Midlands",
+      },
+    },
+    {
+      title: "Reviews and Proof: What Walsall Customers Check",
+      paragraphs: [
+        "Walsall is a word-of-mouth town, and Google reviews are where that word of mouth now lives. Before calling a tradesperson, booking a salon or choosing a clinic, customers here check the rating, how recent the reviews are and whether they mention real jobs in real streets. A business with twelve recent, answered reviews beats a bigger rival with sixty stale ones, because recency reads as a business that is busy and cared for right now.",
+        "We build that as a system: reviews requested the moment a job finishes, every review answered, real photos of premises and finished work, and profile posts that keep the listing visibly active. None of it is complicated — in a market like Walsall, simply doing it consistently is the advantage, because almost nobody else is.",
+      ],
+      link: {
+        lead: "Comparing the region's markets? See how the biggest one works on our",
+        href: "/local-seo-birmingham",
+        anchor: "local SEO services in Birmingham",
+      },
     },
   ],
   },
@@ -1279,6 +1463,14 @@ export const locationChildren: Record<string, string[]> = {
     "local-seo-leeds",
     "local-seo-glasgow",
     "local-seo-tameside",
+    "local-seo-west-midlands",
+    "local-seo-sutton-coldfield",
+    "local-seo-walsall",
+  ],
+  "local-seo-west-midlands": [
+    "local-seo-birmingham",
+    "local-seo-sutton-coldfield",
+    "local-seo-walsall",
   ],
   "local-seo-usa": [
     "local-seo-new-york",
