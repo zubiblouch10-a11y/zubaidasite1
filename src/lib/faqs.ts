@@ -1407,6 +1407,11 @@ const faqs: Record<string, Faq[]> = {
   ],
   "local-seo-tameside": [
     {
+      question: "Where can I find SEO services in Tameside?",
+      answer:
+        "Zubaida Digital provides SEO services in Tameside for small and local businesses — Google Business Profile optimization, local SEO, review building and town-level pages for Ashton-under-Lyne, Denton, Hyde, Stalybridge and the rest of the borough. Message us on WhatsApp at +92 313 0071224 or book a free consultation and we will tell you honestly what your business needs first.",
+    },
+    {
       question: "Do you offer local SEO services in Tameside?",
       answer:
         "Yes. Zubaida Digital works as a local SEO expert for businesses across Tameside — including Ashton-under-Lyne, Denton, Hyde, Stalybridge, Dukinfield, Audenshaw, Droylsden and Mossley. We optimize your Google Business Profile and local SEO so customers searching in your town find and contact you. Everything is done online, so getting started is simple wherever in the borough you are based.",

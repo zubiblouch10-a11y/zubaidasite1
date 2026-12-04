@@ -1,7 +1,8 @@
 import Reveal from "./Reveal";
 
-// Ordered by real search demand (Google Search Console): the location
-// pages people actually search for, linked with the exact phrases they use.
+// Ordered by real search demand (Google Search Console, last 7 days
+// 26 Nov–2 Dec 2026): the location pages people actually search for,
+// linked with the exact phrases they use.
 const topLocations = [
   {
     label: "Local SEO Birmingham",
@@ -12,6 +13,16 @@ const topLocations = [
     label: "Local SEO Manchester",
     href: "/local-seo-manchester",
     detail: "City Centre · Salford · Didsbury · Stockport",
+  },
+  {
+    label: "SEO West Midlands",
+    href: "/local-seo-west-midlands",
+    detail: "Birmingham · Wolverhampton · Coventry · Dudley",
+  },
+  {
+    label: "Local SEO Saudi Arabia",
+    href: "/local-seo-saudi-arabia",
+    detail: "Riyadh · Jeddah · Dammam · Khobar",
   },
   {
     label: "Local SEO Glasgow",
@@ -29,29 +40,19 @@ const topLocations = [
     detail: "Ashton-under-Lyne · Denton · Hyde · Stalybridge",
   },
   {
-    label: "SEO West Midlands",
-    href: "/local-seo-west-midlands",
-    detail: "Birmingham · Wolverhampton · Coventry · Dudley",
-  },
-  {
     label: "SEO Agency Sutton Coldfield",
     href: "/local-seo-sutton-coldfield",
     detail: "Four Oaks · Mere Green · Boldmere · Wylde Green",
   },
   {
-    label: "Walsall SEO",
-    href: "/local-seo-walsall",
-    detail: "Bloxwich · Aldridge · Brownhills · Willenhall",
-  },
-  {
-    label: "Local SEO Saudi Arabia",
-    href: "/local-seo-saudi-arabia",
-    detail: "Riyadh · Jeddah · Dammam · Khobar",
-  },
-  {
     label: "Local SEO UAE",
     href: "/local-seo-uae",
     detail: "Dubai · Abu Dhabi · Sharjah",
+  },
+  {
+    label: "Walsall SEO",
+    href: "/local-seo-walsall",
+    detail: "Bloxwich · Aldridge · Brownhills · Willenhall",
   },
 ];
 
