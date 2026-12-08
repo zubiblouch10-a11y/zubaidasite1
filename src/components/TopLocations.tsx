@@ -1,8 +1,10 @@
 import Reveal from "./Reveal";
 
-// Ordered by real search demand (Google Search Console, last 7 days
-// 26 Nov–2 Dec 2026): the location pages people actually search for,
-// linked with the exact phrases they use.
+// Ordered by real search demand (Google Search Console, last 28 days
+// to 7 Dec 2026) and the owner's priority markets: UK cities first,
+// then Dubai / UAE / Sharjah, then Saudi Arabia. Pakistan pages are
+// deliberately NOT featured here (owner order 2026-12-07) — they stay
+// in the full locations grid below.
 const topLocations = [
   {
     label: "Local SEO Birmingham",
@@ -15,9 +17,9 @@ const topLocations = [
     detail: "City Centre · Salford · Didsbury · Stockport",
   },
   {
-    label: "SEO West Midlands",
-    href: "/local-seo-west-midlands",
-    detail: "Birmingham · Wolverhampton · Coventry · Dudley",
+    label: "Local SEO Glasgow",
+    href: "/local-seo-glasgow",
+    detail: "West End · Southside · City Centre · Scotland",
   },
   {
     label: "Local SEO Saudi Arabia",
@@ -25,24 +27,24 @@ const topLocations = [
     detail: "Riyadh · Jeddah · Dammam · Khobar",
   },
   {
-    label: "Local SEO Glasgow",
-    href: "/local-seo-glasgow",
-    detail: "West End · Southside · City Centre · Scotland",
-  },
-  {
     label: "Local SEO Leeds",
     href: "/local-seo-leeds",
     detail: "City Centre · Headingley · Horsforth · Roundhay",
   },
   {
-    label: "SEO Tameside",
-    href: "/local-seo-tameside",
-    detail: "Ashton-under-Lyne · Denton · Hyde · Stalybridge",
+    label: "SEO West Midlands",
+    href: "/local-seo-west-midlands",
+    detail: "Birmingham · Wolverhampton · Coventry · Dudley",
   },
   {
-    label: "SEO Agency Sutton Coldfield",
-    href: "/local-seo-sutton-coldfield",
-    detail: "Four Oaks · Mere Green · Boldmere · Wylde Green",
+    label: "Walsall SEO",
+    href: "/local-seo-walsall",
+    detail: "Bloxwich · Aldridge · Brownhills · Willenhall",
+  },
+  {
+    label: "Local SEO Dubai",
+    href: "/local-seo-dubai",
+    detail: "Deira · Bur Dubai · Downtown Dubai · Dubai Marina · JLT",
   },
   {
     label: "Local SEO UAE",
@@ -50,9 +52,9 @@ const topLocations = [
     detail: "Dubai · Abu Dhabi · Sharjah",
   },
   {
-    label: "Walsall SEO",
-    href: "/local-seo-walsall",
-    detail: "Bloxwich · Aldridge · Brownhills · Willenhall",
+    label: "Local SEO Sharjah",
+    href: "/local-seo-sharjah",
+    detail: "Al Majaz · Al Qasimia · Al Nahda · Rolla",
   },
 ];
 
