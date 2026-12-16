@@ -36,6 +36,10 @@ export default function ServiceHero({ service }: { service: ServicePageData }) {
             {service.intro}
           </p>
 
+          <p className="glass mt-6 max-w-xl rounded-2xl px-5 py-4 text-sm leading-relaxed text-text-muted">
+            {service.aiSummary}
+          </p>
+
           <ul className="mt-6 flex flex-col gap-2.5">
             {service.highlights.map((point) => (
               <li key={point} className="flex items-start gap-2 text-sm text-text-muted">

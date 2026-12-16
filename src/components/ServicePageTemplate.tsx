@@ -24,6 +24,19 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
         <ServiceHero service={service} />
         <FaqSection slug={service.slug} />
         <RelatedLinks heading="Related Services" links={related} />
+        <RelatedLinks
+          heading="Local SEO in Our Top Markets"
+          links={[
+            { label: "Local SEO Birmingham", href: "/local-seo-birmingham" },
+            { label: "Local SEO Manchester", href: "/local-seo-manchester" },
+            { label: "Local SEO Glasgow", href: "/local-seo-glasgow" },
+            { label: "Local SEO Leeds", href: "/local-seo-leeds" },
+            { label: "Local SEO London", href: "/local-seo-london" },
+            { label: "Local SEO Dubai", href: "/local-seo-dubai" },
+            { label: "Local SEO UAE", href: "/local-seo-uae" },
+            { label: "Local SEO Saudi Arabia", href: "/local-seo-saudi-arabia" },
+          ]}
+        />
         <Locations />
         <Contact />
       </main>

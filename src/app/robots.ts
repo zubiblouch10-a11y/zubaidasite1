@@ -1,13 +1,35 @@
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/site";
 
+// AI search crawlers are explicitly allowed so the agency can be cited by
+// ChatGPT, Claude, Perplexity and Google AI Overviews. /admin stays private.
+const aiBots = [
+  "GPTBot",
+  "ChatGPT-User",
+  "OAI-SearchBot",
+  "ClaudeBot",
+  "Claude-User",
+  "PerplexityBot",
+  "Perplexity-User",
+  "Google-Extended",
+  "Applebot-Extended",
+  "CCBot",
+];
+
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: "*",
-      allow: "/",
-      disallow: ["/admin", "/admin/"],
-    },
+    rules: [
+      {
+        userAgent: "*",
+        allow: "/",
+        disallow: ["/admin", "/admin/"],
+      },
+      ...aiBots.map((userAgent) => ({
+        userAgent,
+        allow: "/",
+        disallow: ["/admin", "/admin/"],
+      })),
+    ],
     sitemap: `${siteUrl}/sitemap.xml`,
   };
 }

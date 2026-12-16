@@ -36,11 +36,12 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-base leading-relaxed text-text-muted sm:text-lg">
-            Zubaida Digital is a local SEO expert agency and digital
-            marketing specialist helping businesses win the Google Maps 3-pack,
-            rank higher in local search, and generate qualified leads across
-            the UK, USA, Canada, Australia, New Zealand, UAE, Saudi Arabia
-            &amp; Pakistan — and in major cities worldwide.
+            Zubaida Digital is a local SEO and digital marketing agency
+            helping businesses in the UK, UAE, Saudi Arabia, USA, Canada and
+            Pakistan win the Google Maps 3-pack, rank higher in local search
+            and generate qualified leads through Google Business Profile
+            optimization, local SEO and social media marketing. WhatsApp
+            +92 313 0071224 for a free consultation.
           </p>
 
           <ul className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-x-6">

@@ -4,6 +4,7 @@ import FaqSection from "@/components/FaqSection";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import HomeFaqStructuredData from "@/components/HomeFaqStructuredData";
 import Locations from "@/components/Locations";
 import Portfolio from "@/components/Portfolio";
 import Services from "@/components/Services";
@@ -15,6 +16,7 @@ const Contact = dynamic(() => import("@/components/Contact"));
 export default function Home() {
   return (
     <>
+      <HomeFaqStructuredData />
       <Header />
       <main className="flex-1">
         <Hero />

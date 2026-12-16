@@ -1,8 +1,6 @@
-import { getFaqs } from "@/lib/faqs";
 import { serviceAreas, services, site, socialLinks } from "@/lib/site";
 
 export default function StructuredData() {
-  const homeFaqs = getFaqs("home");
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -15,13 +13,22 @@ export default function StructuredData() {
         url: site.url,
         image: site.logo,
         logo: site.logo,
-        telephone: site.phoneHref.replace("tel:", ""),
+        telephone: [
+          site.phoneHref.replace("tel:", ""),
+          site.phoneHref2.replace("tel:", ""),
+        ],
+        contactPoint: {
+          "@type": "ContactPoint",
+          telephone: site.phoneHref.replace("tel:", ""),
+          contactType: "customer service",
+          availableLanguage: ["en", "ur"],
+        },
         foundingDate: site.foundingDate,
         priceRange: "$$",
         sameAs: socialLinks.map((s) => s.href),
         areaServed: serviceAreas.map((area) => ({
-          "@type": "Country",
-          name: area.detail,
+          "@type": "Place",
+          name: area.country,
         })),
         makesOffer: services.map((service) => ({
           "@type": "Offer",
@@ -42,19 +49,6 @@ export default function StructuredData() {
         publisher: { "@id": `${site.url}/#business` },
         inLanguage: "en",
       },
-      ...(homeFaqs.length > 0
-        ? [
-            {
-              "@type": "FAQPage",
-              "@id": `${site.url}/#faq`,
-              mainEntity: homeFaqs.map((faq) => ({
-                "@type": "Question",
-                name: faq.question,
-                acceptedAnswer: { "@type": "Answer", text: faq.answer },
-              })),
-            },
-          ]
-        : []),
     ],
   };
 

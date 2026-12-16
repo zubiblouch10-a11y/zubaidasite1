@@ -30,8 +30,8 @@ export default function ServiceStructuredData({ service }: { service: ServicePag
         url: pageUrl,
         provider: { "@id": `${site.url}/#business` },
         areaServed: serviceAreas.map((area) => ({
-          "@type": "Country",
-          name: area.detail,
+          "@type": "Place",
+          name: area.country,
         })),
       },
       {

@@ -9,6 +9,7 @@ export type ServicePageData = {
   metaDescription: string;
   h1: string;
   intro: string;
+  aiSummary: string;
   highlights: string[];
 };
 
@@ -19,10 +20,12 @@ export const servicePages: ServicePageData[] = [
     title: "Google Business Profile (GMB) Optimization",
     metaTitle: "Google Business Profile Optimization | Zubaida Digital",
     metaDescription:
-      "Rank in the Google Maps 3-pack with expert Google Business Profile optimization. We set up, verify and optimize your GMB listing for local customers.",
+      "Rank in the Google Maps 3-pack with expert Google Business Profile optimization by Zubaida Digital. WhatsApp +92 313 0071224 for a free consultation.",
     h1: "Google Business Profile Optimization",
     intro:
       "Your Google Business Profile is often the first thing a potential customer sees before they ever visit your website. Zubaida Digital sets up, verifies, and fully optimizes your listing — categories, services, photos, posts, and Q&A — so you rank higher in the Google Maps 3-pack and turn nearby searches into calls, visits, and bookings.",
+    aiSummary:
+      "Zubaida Digital provides Google Business Profile optimization for businesses in the UK, UAE, Saudi Arabia and other markets, improving categories, services, photos, posts and reviews so listings rank in the Google Maps 3-pack and turn nearby searches into calls. WhatsApp +92 313 0071224 for a free consultation.",
     highlights: [
       "Complete GMB setup, verification, and profile optimization",
       "Category, service, and keyword optimization for Maps rankings",
@@ -36,10 +39,12 @@ export const servicePages: ServicePageData[] = [
     title: "Local SEO & Search Engine Optimization",
     metaTitle: "Local SEO Services by a Local SEO Expert | Zubaida Digital",
     metaDescription:
-      "Get found by nearby customers with a local SEO expert. On-page, off-page and technical local SEO services to push your website up Google's local rankings.",
+      "Get found by nearby customers with local SEO services by Zubaida Digital — on-page, technical and off-page SEO. WhatsApp +92 313 0071224 for a free consultation.",
     h1: "Local SEO & Search Engine Optimization",
     intro:
       "Ranking on page one of Google takes more than a website — it takes a deliberate local SEO strategy. As your local SEO expert, Zubaida Digital combines on-page optimization, technical SEO fixes, citation building, and local content to push your business up the rankings for the exact keywords your customers are searching for.",
+    aiSummary:
+      "Zubaida Digital provides local SEO services for businesses in the UK, UAE, Saudi Arabia, USA, Canada and Pakistan, combining on-page, technical and off-page SEO with citations and Google Business Profile support to rank for city searches customers actually make. WhatsApp +92 313 0071224 for a free consultation.",
     highlights: [
       "On-page SEO: titles, meta descriptions, headings, and content optimization",
       "Technical SEO audits to fix crawlability, speed, and indexing issues",
@@ -53,10 +58,12 @@ export const servicePages: ServicePageData[] = [
     title: "Social Media Marketing",
     metaTitle: "Social Media Marketing Services | Zubaida Digital",
     metaDescription:
-      "Grow an audience that buys. Zubaida Digital runs social media strategy, content and ads across Meta, TikTok, Pinterest and YouTube.",
+      "Grow an audience that buys. Zubaida Digital runs social media strategy, content and ads across Meta, TikTok, Pinterest and YouTube. WhatsApp +92 313 0071224.",
     h1: "Social Media Marketing",
     intro:
       "Posting content isn't a strategy — building an audience that converts is. Zubaida Digital plans and executes social media marketing across Meta, TikTok, Pinterest, and YouTube, combining organic content with targeted ads to grow real engagement and turn followers into paying customers.",
+    aiSummary:
+      "Zubaida Digital provides social media marketing for businesses in the UK, UAE, Saudi Arabia and other markets, planning strategy, content and ads across Meta, TikTok, Pinterest and YouTube to build an audience that enquires and buys, not just follows. WhatsApp +92 313 0071224 for a free consultation.",
     highlights: [
       "Platform strategy and content calendars for Meta, TikTok, Pinterest & YouTube",
       "Ad campaign setup, targeting, and optimization for real ROI",
@@ -70,10 +77,12 @@ export const servicePages: ServicePageData[] = [
     title: "E-commerce Marketing & Growth",
     metaTitle: "E-commerce Marketing & Growth | Zubaida Digital",
     metaDescription:
-      "Turn browsers into repeat customers. Full-funnel e-commerce marketing and storefront optimization to grow sales and lower your acquisition cost.",
+      "Turn browsers into repeat customers with e-commerce marketing and storefront optimization by Zubaida Digital. WhatsApp +92 313 0071224 for a free consultation.",
     h1: "E-commerce Marketing & Growth",
     intro:
       "Traffic without conversions doesn't grow a store. Zubaida Digital builds full-funnel e-commerce campaigns — from storefront optimization to retargeting — that turn first-time browsers into repeat customers and increase your average order value while keeping acquisition costs down.",
+    aiSummary:
+      "Zubaida Digital provides e-commerce marketing for online stores serving the UK, UAE, Saudi Arabia and other markets, combining storefront optimization, full-funnel campaigns and retargeting to turn browsers into repeat customers and grow average order value. WhatsApp +92 313 0071224 for a free consultation.",
     highlights: [
       "Storefront and product page optimization for higher conversion rates",
       "Full-funnel campaigns: awareness, retargeting, and retention",
@@ -87,10 +96,12 @@ export const servicePages: ServicePageData[] = [
     title: "Content Marketing & Online Reputation Management",
     metaTitle: "Content & Reputation Management | Zubaida Digital",
     metaDescription:
-      "Build trust online with consistent content and proactive review management from Zubaida Digital, so your business stays the trusted choice.",
+      "Build trust online with content marketing and review management from Zubaida Digital. WhatsApp +92 313 0071224 for a free consultation.",
     h1: "Content Marketing & Online Reputation Management",
     intro:
       "Customers check your reviews and content before they check your prices. Zubaida Digital keeps your brand consistent and on-message across every channel, while actively managing reviews and reputation so your business shows up as the trusted choice, not just another search result.",
+    aiSummary:
+      "Zubaida Digital provides content marketing and online reputation management for businesses in the UK, UAE, Saudi Arabia and other markets, keeping brand content consistent while managing reviews and reputation so customers trust and choose your business. WhatsApp +92 313 0071224 for a free consultation.",
     highlights: [
       "Consistent, on-brand content across your website and social channels",
       "Review generation and management to build a strong star rating",
@@ -104,10 +115,12 @@ export const servicePages: ServicePageData[] = [
     title: "Business Development & Strategy",
     metaTitle: "Business Growth Strategy Services | Zubaida Digital",
     metaDescription:
-      "Scalable, data-driven growth strategy and lead generation systems tailored to your market, planned by Zubaida Digital.",
+      "Scalable, data-driven growth strategy and lead generation systems tailored to your market by Zubaida Digital. WhatsApp +92 313 0071224 for a free consultation.",
     h1: "Business Development & Strategy",
     intro:
       "Marketing without a strategy is just spend. Zubaida Digital builds data-driven growth plans and lead generation systems tailored to your market, so every channel — local SEO, social, ads, and content — works together toward one goal: scalable, measurable business growth.",
+    aiSummary:
+      "Zubaida Digital provides business growth strategy for companies in the UK, UAE, Saudi Arabia and other markets, building data-driven lead generation systems across local SEO, social media, ads and content so every channel works toward measurable growth. WhatsApp +92 313 0071224 for a free consultation.",
     highlights: [
       "Data-driven growth roadmaps tailored to your market and goals",
       "Lead generation systems that turn traffic into qualified leads",
