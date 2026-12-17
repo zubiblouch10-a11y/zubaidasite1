@@ -11,6 +11,13 @@ export type ServicePageData = {
   intro: string;
   aiSummary: string;
   highlights: string[];
+  extraSections?: ServiceExtraSection[];
+};
+
+export type ServiceExtraSection = {
+  title: string;
+  paragraphs: string[];
+  link?: { lead: string; href: string; anchor: string };
 };
 
 export const servicePages: ServicePageData[] = [
@@ -32,11 +39,25 @@ export const servicePages: ServicePageData[] = [
       "Photo, post, and Q&A management to build trust and clicks",
       "Ongoing monitoring to protect your ranking from suspensions and edits",
     ],
+  extraSections: [
+    {
+      title: "Google Business Profile Optimization Cost and Checklist",
+      paragraphs: [
+        "The cost of Google Business Profile optimization depends on your market and the current state of your listing — a single-location business in a quiet town needs far less work than a multi-area firm in London or Dubai. That is why we quote after a free review instead of publishing one-size prices.",
+        "Our checklist covers primary and secondary categories, services with real coverage areas, hours and attributes, a keyword-aware description, real photos, regular posts, Q&A, review generation and responses, and consistent business details across directories. Message us on WhatsApp at +92 313 0071224 and we will run through your profile against the checklist free.",
+      ],
+      link: {
+        lead: "See how profiles fit the wider programme on our",
+        href: "/local-seo-services",
+        anchor: "local SEO services page",
+      },
+    },
+  ],
   },
   {
     slug: "local-seo-services",
     icon: "search",
-    title: "Local SEO & Search Engine Optimization",
+    title: "Local SEO Services UK",
     metaTitle: "Local SEO Services by a Local SEO Expert | Zubaida Digital",
     metaDescription:
       "Get found by nearby customers with local SEO services by Zubaida Digital — on-page, technical and off-page SEO. WhatsApp +92 313 0071224 for a free consultation.",
@@ -51,11 +72,25 @@ export const servicePages: ServicePageData[] = [
       "Local citation building and NAP consistency across directories",
       "Keyword research targeted at your city, service, and customer intent",
     ],
+  extraSections: [
+    {
+      title: "Local SEO Services UK: Agency Programme or Freelance SEO Consultant",
+      paragraphs: [
+        "Our local SEO services cover the UK town by town — London boroughs, Birmingham and the West Midlands, Manchester and Tameside, Glasgow, Leeds and smaller towns where competition is still light. Each market gets the same fundamentals: Google Business Profile optimization, area pages, citations, reviews and reporting that shows movement market by market.",
+        "Prefer a freelance SEO consultant arrangement? We also audit and direct in-house implementation, with direct WhatsApp access at +92 313 0071224. Either way, you get an honest view of which markets to win first — no ranking guarantees, no lock-in pitch.",
+      ],
+      link: {
+        lead: "See our biggest regional programme on our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO West Midlands page",
+      },
+    },
+  ],
   },
   {
     slug: "social-media-marketing",
     icon: "share",
-    title: "Social Media Marketing",
+    title: "Social Media Marketing Agency UK",
     metaTitle: "Social Media Marketing Services | Zubaida Digital",
     metaDescription:
       "Grow an audience that buys. Zubaida Digital runs social media strategy, content and ads across Meta, TikTok, Pinterest and YouTube. WhatsApp +92 313 0071224.",
@@ -70,6 +105,20 @@ export const servicePages: ServicePageData[] = [
       "On-brand content creation that builds trust and recognition",
       "Community management and engagement to grow a loyal audience",
     ],
+  extraSections: [
+    {
+      title: "Social Media Agency for Small Businesses in London, Manchester and Beyond",
+      paragraphs: [
+        "As a social media agency for small businesses, we size the work to your budget and market: content calendars, on-brand posts and targeted ads across Meta, TikTok, Pinterest and YouTube. London and Manchester are priority markets, and social runs alongside local SEO so your Google and social presence reinforce each other.",
+        "Start with a free consultation on WhatsApp at +92 313 0071224 — tell us your city and customers, and we will suggest the platform mix that fits.",
+      ],
+      link: {
+        lead: "Pair social with our",
+        href: "/local-seo-manchester",
+        anchor: "local SEO services in Manchester",
+      },
+    },
+  ],
   },
   {
     slug: "ecommerce-marketing",
@@ -89,6 +138,20 @@ export const servicePages: ServicePageData[] = [
       "Email and abandoned-cart flows to recover lost sales",
       "Performance tracking focused on sales growth and lower CAC",
     ],
+  extraSections: [
+    {
+      title: "E-commerce Marketing for UK, UAE and USA Stores",
+      paragraphs: [
+        "We support online stores selling into the UK, UAE, USA and other markets with storefront optimization, full-funnel campaigns and retargeting — plus local SEO where a physical presence matters.",
+        "Message us on WhatsApp at +92 313 0071224 for a free review of your store's traffic and conversion.",
+      ],
+      link: {
+        lead: "See our market coverage on our",
+        href: "/local-seo-usa",
+        anchor: "local SEO USA page",
+      },
+    },
+  ],
   },
   {
     slug: "content-marketing-reputation-management",
@@ -108,6 +171,20 @@ export const servicePages: ServicePageData[] = [
       "Reputation monitoring and response strategy for negative feedback",
       "Trust-building content: case studies, testimonials, and FAQs",
     ],
+  extraSections: [
+    {
+      title: "Reviews and Reputation: The Proof Local Customers Check",
+      paragraphs: [
+        "Before calling, customers compare star ratings, review recency and owner responses. We build a steady, genuine review flow and trustworthy content so your business is the obvious choice in its local pack.",
+        "Start free on WhatsApp at +92 313 0071224.",
+      ],
+      link: {
+        lead: "See how reputation fits into our",
+        href: "/local-seo-birmingham",
+        anchor: "local SEO Birmingham programme",
+      },
+    },
+  ],
   },
   {
     slug: "business-growth-strategy",
@@ -127,6 +204,20 @@ export const servicePages: ServicePageData[] = [
       "Channel strategy that aligns SEO, social, and ads around one plan",
       "Ongoing reporting and strategy adjustments based on real performance",
     ],
+  extraSections: [
+    {
+      title: "Growth Strategy Across UK, UAE and USA Markets",
+      paragraphs: [
+        "We align local SEO, social, ads and content around measurable goals — leads, bookings and sales — for businesses in the UK, UAE, USA and beyond, with reporting that shows what each channel produced.",
+        "Book a free consultation on WhatsApp at +92 313 0071224.",
+      ],
+      link: {
+        lead: "Start with our",
+        href: "/local-seo-uk",
+        anchor: "local SEO UK page",
+      },
+    },
+  ],
   },
 ];
 

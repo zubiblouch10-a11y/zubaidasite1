@@ -47,6 +47,20 @@ export const locationPages: LocationPage[] = [
     "The fundamentals travel well across the whole UK: the right Google Business Profile category, services written with your real coverage areas, genuine reviews that keep coming, accurate hours, and the same business details everywhere Google looks. What changes by market is the effort required — London boroughs and the big city centres take months of consistent work, while many smaller towns still have light competition where a complete profile can reach the pack quickly.",
     "Zubaida Digital runs UK local SEO as one clear programme: profiles optimized city by city, local pages for the areas you serve, citations and review strategy, all handled online with monthly reporting that shows movement market by market. Start with a free consultation on WhatsApp — tell us your towns and cities, and we will tell you honestly what each one will take to win.",
   ],
+  extraSections: [
+    {
+      title: "SEO Agency UK and Freelance SEO Consultant Support",
+      paragraphs: [
+        "UK businesses usually choose between an SEO agency and a freelance SEO consultant. Zubaida Digital gives you both: a small agency team running your local SEO programme — profiles, pages, citations, reviews, reporting — with the direct WhatsApp access and honest pricing conversations you would expect from a freelancer. No lock-in pitch, no ranking guarantees we cannot keep.",
+        "Start with a free consultation on WhatsApp at +92 313 0071224: tell us your towns and services, and we will map which markets to win first.",
+      ],
+      link: {
+        lead: "See the biggest regional opportunity on our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO West Midlands page",
+      },
+    },
+  ],
   },
   {
     slug: "local-seo-birmingham",
@@ -103,6 +117,30 @@ export const locationPages: LocationPage[] = [
         "Open any competitive Birmingham search — a Jewellery Quarter jeweller, a Digbeth restaurant, an Edgbaston clinic — and the pattern is the same. Customers rarely click the first result on faith; they compare star ratings, how recent the reviews are, whether the owner replies, and whether the photos show a real business or stock images. In a city this size, that ten-second comparison is where most enquiries are won and lost, long before anyone visits a website.",
         "So we treat proof as a system, not an afterthought. Reviews are requested at the moment a job finishes, when customers are happiest — steadily, every week, never bought and never in a suspicious burst. Every review gets an owner response. Photos are real: premises, team, finished work, updated as the business changes. Google Business Profile posts keep the listing visibly active. None of it is glamorous, but across the West Midlands it is the difference between a profile that sits below the pack and one that takes the calls.",
       ],
+    },
+    {
+      title: "SEO West Midlands: Choosing an SEO Company or Consultant",
+      paragraphs: [
+        "Searches for \"seo west midlands\", \"seo company west midlands\" and \"seo consultant west midlands\" come from businesses that trade across the whole conurbation, not one postcode. That is exactly how we run local SEO Birmingham campaigns: one strong Google Business Profile with honest service areas, website pages for the towns you cover, and reviews that name those towns, so Google can match you to searches in Birmingham, Wolverhampton, Walsall, Dudley, Solihull and Sutton Coldfield alike.",
+        "Whether you want an SEO company to run everything or an SEO consultant to audit and direct your in-house effort, the starting point is the same: a free review of your current Google presence. Message us on WhatsApp at +92 313 0071224 with your towns and services, and we will tell you honestly which West Midlands markets are winnable first and what each will take.",
+      ],
+      link: {
+        lead: "See how we cover the whole region on our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO West Midlands page",
+      },
+    },
+    {
+      title: "Local SEO Birmingham for Nearby Towns: Walsall, Wolverhampton, Tamworth",
+      paragraphs: [
+        "Birmingham businesses rarely stop at the city boundary. Trades, clinics and service firms based in the city take work in Walsall, Wolverhampton, West Bromwich, Dudley, Solihull, Sutton Coldfield and Tamworth — and customers in each of those towns search locally, in their own Maps pack. Local SEO Birmingham work that ignores the ring of towns around the city leaves those enquiries to competitors who claimed them.",
+        "We build that wider footprint properly: service areas set honestly on your profile, town-level pages and citations where they earn their place, and a review flow that mentions where jobs actually happened. No duplicate listings, no fake addresses — just the signals Google uses to decide which business belongs in each town's results.",
+      ],
+      link: {
+        lead: "Trading towards the Black Country? Start with our",
+        href: "/local-seo-walsall",
+        anchor: "local SEO services in Walsall",
+      },
     },
   ],
   },
@@ -168,6 +206,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Birmingham",
       },
     },
+    {
+      title: "Local SEO Services Manchester: Agency Support Without Agency Overhead",
+      paragraphs: [
+        "Businesses searching \"local seo manchester\", \"local seo services manchester\" or \"seo agency manchester\" usually want one thing: more calls from nearby customers. Our Manchester local SEO is built around that outcome — Google Business Profile optimization, borough and town pages for Salford, Stockport, Didsbury, Chorlton and Altrincham, citations and a review system that keeps proof coming in.",
+        "You get agency-level work with direct communication: message us on WhatsApp at +92 313 0071224, tell us your areas and services, and we will review your current Google presence free before you commit to anything.",
+      ],
+      link: {
+        lead: "Serving the boroughs east of the city too? See our",
+        href: "/local-seo-tameside",
+        anchor: "SEO consultant services in Tameside",
+      },
+    },
   ],
   },
   {
@@ -219,6 +269,18 @@ export const locationPages: LocationPage[] = [
         lead: "For the full picture of how we work across the country, see our",
         href: "/local-seo-uk",
         anchor: "local SEO services across the UK",
+      },
+    },
+    {
+      title: "SEO Agency Glasgow: Being Found for \"Near Me\" Searches",
+      paragraphs: [
+        "Glasgow customers search \"near me\" constantly — near me in the West End, the Southside, Shawlands, Dennistoun or the city centre. An SEO agency in Glasgow earns those clicks by making your Google Business Profile complete and local: right categories, services with real coverage areas, fresh photos, steady reviews and posts that keep the listing active.",
+        "Zubaida Digital runs that programme for Glasgow businesses end to end, with reporting that shows movement area by area. Start free on WhatsApp at +92 313 0071224 — tell us your neighbourhoods and we will tell you what your market will take.",
+      ],
+      link: {
+        lead: "See our Scotland-wide context on our",
+        href: "/local-seo-uk",
+        anchor: "local SEO UK page",
       },
     },
   ],
@@ -277,6 +339,18 @@ export const locationPages: LocationPage[] = [
         lead: "Comparing markets? See how the same comparison game plays out on our",
         href: "/local-seo-birmingham",
         anchor: "local SEO services in Birmingham",
+      },
+    },
+    {
+      title: "Local SEO Leeds Services for City and Suburb Searches",
+      paragraphs: [
+        "Leeds customers search by neighbourhood as much as by city — Headingley, Horsforth, Roundhay, Chapel Allerton, Morley and Pudsey all produce their own local results. Our local SEO Leeds services cover both levels: a Google Business Profile optimized for the city, website pages for the suburbs you serve, and reviews that mention real areas so Google trusts your coverage.",
+        "Message us on WhatsApp at +92 313 0071224 for a free review of your Leeds presence and an honest plan for the areas you want to win.",
+      ],
+      link: {
+        lead: "Compare our approach in the North West on our",
+        href: "/local-seo-manchester",
+        anchor: "local SEO Manchester page",
       },
     },
   ],
@@ -338,6 +412,30 @@ export const locationPages: LocationPage[] = [
       ],
       link: {
         lead: "In Sutton Coldfield? See our dedicated page for",
+        href: "/local-seo-sutton-coldfield",
+        anchor: "SEO services in Sutton Coldfield",
+      },
+    },
+    {
+      title: "SEO Company and SEO Consultant for the West Midlands",
+      paragraphs: [
+        "If you are comparing an SEO company in the West Midlands with a freelance SEO consultant, the real question is who will do the local work properly: Google Business Profile categories and services, town-level pages, citations, reviews and monthly reporting that shows movement town by town. Zubaida Digital works as both — a small agency team that runs the whole programme, with direct WhatsApp access instead of a ticket queue.",
+        "Our SEO West Midlands programme starts with the markets where you can win fastest — often the smaller towns around Birmingham rather than the city centre itself — then builds towards the hardest packs. Message us on WhatsApp at +92 313 0071224 for a free consultation and an honest view of your towns.",
+      ],
+      link: {
+        lead: "Start with the region's biggest market on our",
+        href: "/local-seo-birmingham",
+        anchor: "local SEO Birmingham page",
+      },
+    },
+    {
+      title: "West Midlands Towns We Target: Walsall, Wolverhampton, Sutton Coldfield, Tamworth",
+      paragraphs: [
+        "The West Midlands is dozens of local markets wearing one name. Walsall, Wolverhampton, Dudley, West Bromwich, Coventry, Solihull, Sutton Coldfield and Tamworth each run their own Google Maps pack, and a business is only eligible for the packs its profile and website properly claim. Searches like \"seo west midlands\" show buyers think regionally, but Google still answers town by town.",
+        "We claim those towns one by one: honest service areas, pages that name the places you serve, consistent directory listings and reviews that mention real job locations. That is how a single base becomes a regional presence without duplicate listings or suspension risk.",
+      ],
+      link: {
+        lead: "See the town-by-town approach on our",
         href: "/local-seo-sutton-coldfield",
         anchor: "SEO services in Sutton Coldfield",
       },
@@ -453,6 +551,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Manchester",
       },
     },
+    {
+      title: "SEO Consultant Tameside and Digital Marketing Consultant Support",
+      paragraphs: [
+        "Tameside businesses increasingly search for an \"seo consultant tameside\" or \"digital marketing consultant tameside\" rather than a big Manchester agency — and for good reason. Ashton-under-Lyne, Hyde, Stalybridge, Denton, Droylsden and Mossley are their own local markets, with their own Maps packs and review landscapes. A consultant who treats Tameside as a Manchester suburb misses how customers here actually search.",
+        "Zubaida Digital works as your SEO and digital marketing consultant for Tameside: profile optimization, town pages, reviews, social content and clear monthly reporting, all handled online. Start with a free consultation on WhatsApp at +92 313 0071224 — we will show you where you stand in each Tameside town and what to fix first.",
+      ],
+      link: {
+        lead: "Also trading into the city? Pair this with our",
+        href: "/local-seo-manchester",
+        anchor: "local SEO services in Manchester",
+      },
+    },
   ],
   },
   {
@@ -537,6 +647,20 @@ export const locationPages: LocationPage[] = [
     "What wins a borough is precision: a Google Business Profile pinned to the right area, services written the way locals search for them, genuine reviews that mention the neighbourhood, and website pages that speak to the boroughs you actually serve — Westminster and the West End behave nothing like Croydon, Ealing or Richmond. Businesses that cover several boroughs need that coverage stated properly in their profile's service areas and on their site, or Google shows them in none of them.",
     "Zubaida Digital builds London local SEO borough by borough: profile setup and optimization, area-level pages, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly, so you can see which boroughs are moving. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what your part of London will take to win.",
   ],
+  extraSections: [
+    {
+      title: "SEO Agency London: Borough-Level Local SEO",
+      paragraphs: [
+        "London is not one market but dozens — boroughs and neighbourhoods each with their own Maps pack and competitors. Businesses searching for an SEO agency in London need that borough-level approach: profiles pinned to real locations, pages for the areas served, and reviews that prove local work. That is how we run local SEO in London, starting with the boroughs where you can win fastest.",
+        "Message us on WhatsApp at +92 313 0071224 for a free review of your London presence.",
+      ],
+      link: {
+        lead: "See our nationwide approach on our",
+        href: "/local-seo-uk",
+        anchor: "local SEO UK page",
+      },
+    },
+  ],
   },
   {
     slug: "local-seo-uae",
@@ -596,6 +720,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Saudi Arabia",
       },
     },
+    {
+      title: "Digital Marketing Agency UAE: Dubai, Abu Dhabi and Sharjah",
+      paragraphs: [
+        "Searches for \"local seo uae\" and \"digital marketing agency uae\" come from businesses that trade across emirates — a Dubai base serving Abu Dhabi clients, a Sharjah firm winning Dubai work. Google still answers emirate by emirate and area by area, so a UAE-wide presence has to be built market by market: honest service areas, emirate pages, consistent listings and reviews that name where work happened.",
+        "Zubaida Digital runs that programme across Dubai, Abu Dhabi and Sharjah, combining local SEO with social media marketing where it helps. Start with a free consultation on WhatsApp at +92 313 0071224.",
+      ],
+      link: {
+        lead: "Start with the biggest market on our",
+        href: "/local-seo-dubai",
+        anchor: "local SEO Dubai page",
+      },
+    },
   ],
   },
   {
@@ -615,6 +751,20 @@ export const locationPages: LocationPage[] = [
       "Social media marketing to build brand presence across the Gulf",
       "E-commerce and lead-generation support for growing UAE brands",
     ],
+  extraSections: [
+    {
+      title: "SEO Agency in Dubai: Local SEO Services and SEO Expert Support",
+      paragraphs: [
+        "Dubai is one of the most competitive local search markets in the region — Deira, Bur Dubai, Downtown, Business Bay, JLT and Dubai Marina each behave like separate markets. Businesses comparing an SEO agency in Dubai should look past promises and ask what will actually be done: Google Business Profile optimization, area-level pages, citations, reviews and reporting. That is the programme our SEO expert team runs for Dubai businesses, in English and with WhatsApp-first communication.",
+        "Local SEO services in Dubai start with a free review of your current Google presence. Message us on WhatsApp at +92 313 0071224 with your areas and services, and we will tell you honestly which Dubai markets are winnable first.",
+      ],
+      link: {
+        lead: "Trading across the Emirates? See our",
+        href: "/local-seo-uae",
+        anchor: "local SEO UAE page",
+      },
+    },
+  ],
   },
   {
     slug: "local-seo-sharjah",
@@ -640,6 +790,20 @@ export const locationPages: LocationPage[] = [
     "The good news is that Sharjah is far less contested online than Dubai. Most local businesses here still rely on word of mouth and a Facebook or WhatsApp presence, so a complete Google Business Profile — the right category, services written with the areas you cover, genuine reviews that mention your area, real photos, correct hours — can reach the Maps 3-pack faster here than across the creek. Businesses near the Dubai border, in Al Nahda and Al Taawun, can also appear in Dubai searches when their service areas are set up properly, giving them two markets from one profile.",
     "Zubaida Digital provides SEO services in Sharjah end to end: Google Business Profile setup and optimization, area-level local SEO on your website, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly, area by area, so you can see exactly where you are winning. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what your part of Sharjah will take to win.",
   ],
+  extraSections: [
+    {
+      title: "Digital Marketing Agency Sharjah: Local SEO That Fits the Emirate",
+      paragraphs: [
+        "Sharjah businesses often sit in Dubai's shadow on Google, but Sharjah customers search Sharjah — Al Majaz, Al Qasimia, Al Nahda, Rolla and Muweilah each produce their own local results. As a digital marketing agency working in Sharjah, we build profiles and pages for those areas first, then connect them to a wider UAE presence where you trade across emirates.",
+        "Start free on WhatsApp at +92 313 0071224 — tell us your areas and services and we will review your current presence honestly.",
+      ],
+      link: {
+        lead: "See the emirate-wide programme on our",
+        href: "/local-seo-uae",
+        anchor: "local SEO UAE page",
+      },
+    },
+  ],
   },
   {
     slug: "local-seo-abu-dhabi",
@@ -664,6 +828,20 @@ export const locationPages: LocationPage[] = [
     "Abu Dhabi searches area by area — and island by island. A customer on Al Reem Island does not scroll through mainland results to find a local service, and a family in Khalifa City picks from the businesses Google shows for Khalifa City. The hotels and restaurants along Corniche Road, the clinics of Al Khalidiyah and Al Mushrif, the leisure businesses of Yas Island and Saadiyat Island and the workshops of Mussafah each serve their own few kilometres — and Google's Maps results follow the searcher, not the emirate.",
     "The good news is that Abu Dhabi is less contested online than Dubai in many categories. Government, tourism and hospitality dominate the headlines, but most everyday local businesses — clinics, salons, cafés, trades and service companies — still rely on word of mouth and a Facebook or WhatsApp presence. A complete Google Business Profile — the right category, services written with the areas you cover, genuine reviews that mention your area, real photos, correct hours — can reach the Maps 3-pack faster here than in Dubai, and the island districts each run their own local packs with their own winners.",
     "Zubaida Digital provides SEO services in Abu Dhabi end to end: Google Business Profile setup and optimization, area-level local SEO on your website, citation building and a review strategy that keeps local proof coming in. Everything is handled online and reported clearly, area by area, so you can see exactly where you are winning. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what your part of Abu Dhabi will take to win.",
+  ],
+  extraSections: [
+    {
+      title: "Local SEO Abu Dhabi for Capital-Wide Searches",
+      paragraphs: [
+        "Abu Dhabi customers search by district — Corniche, Khalifa City, Mussafah, Al Reem Island, Baniyas — and the businesses that win those searches have profiles and pages that name the districts they serve. Our local SEO Abu Dhabi work covers profile optimization, district-level content, citations and reviews, coordinated with your Dubai or Sharjah presence if you trade across emirates.",
+        "Message us on WhatsApp at +92 313 0071224 for a free review of your Abu Dhabi Google presence.",
+      ],
+      link: {
+        lead: "Pair it with our",
+        href: "/local-seo-sharjah",
+        anchor: "local SEO Sharjah page",
+      },
+    },
   ],
   },
   {

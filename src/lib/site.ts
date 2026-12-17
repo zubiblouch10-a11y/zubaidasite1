@@ -58,7 +58,7 @@ export const services: Service[] = [
   {
     id: "local-seo",
     slug: "local-seo-services",
-    title: "Local SEO & Search Engine Optimization",
+    title: "Local SEO Services UK",
     description:
       "On-page, off-page and technical SEO built to push your website up Google's rankings for the keywords that convert.",
     metric: "Higher Organic Traffic",
@@ -67,7 +67,7 @@ export const services: Service[] = [
   {
     id: "social",
     slug: "social-media-marketing",
-    title: "Social Media Marketing",
+    title: "Social Media Marketing Agency UK",
     description:
       "Strategy, content and ads across Meta, TikTok, Pinterest and YouTube to build an audience that actually buys.",
     metric: "Meta · TikTok · Pinterest · YouTube",

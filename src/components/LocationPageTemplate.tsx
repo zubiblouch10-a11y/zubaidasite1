@@ -17,9 +17,29 @@ import {
 const Contact = dynamic(() => import("./Contact"));
 
 export default function LocationPageTemplate({ location }: { location: LocationPage }) {
+  const keywordAnchors: Record<string, string> = {
+    "local-seo-birmingham": "Local SEO Birmingham",
+    "local-seo-west-midlands": "SEO West Midlands",
+    "local-seo-manchester": "Local SEO Services Manchester",
+    "local-seo-tameside": "SEO Consultant Tameside",
+    "local-seo-glasgow": "SEO Agency Glasgow",
+    "local-seo-leeds": "Local SEO Leeds",
+    "local-seo-london": "SEO Agency London",
+    "local-seo-walsall": "Local SEO Walsall",
+    "local-seo-sutton-coldfield": "SEO Services Sutton Coldfield",
+    "local-seo-dubai": "SEO Agency in Dubai",
+    "local-seo-uae": "Digital Marketing Agency UAE",
+    "local-seo-abu-dhabi": "Local SEO Abu Dhabi",
+    "local-seo-sharjah": "Digital Marketing Agency Sharjah",
+    "local-seo-uk": "SEO Agency UK",
+    "local-seo-usa": "Local SEO USA",
+  };
   const related = locationPages
     .filter((l) => l.slug !== location.slug)
-    .map((l) => ({ label: `${l.flag} Local SEO in ${l.city}`, href: `/${l.slug}` }));
+    .map((l) => ({
+      label: keywordAnchors[l.slug] ?? `${l.flag} Local SEO in ${l.city}`,
+      href: `/${l.slug}`,
+    }));
 
   const childSlugs = locationChildren[location.slug] ?? [];
   const children = childSlugs

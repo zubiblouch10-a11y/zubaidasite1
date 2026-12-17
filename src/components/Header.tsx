@@ -9,7 +9,7 @@ import ThemeToggle from "./ThemeToggle";
 const submenus: Record<string, { label: string; href: string }[]> = {
   Services: services.map((s) => ({ label: s.title, href: `/${s.slug}` })),
   Locations: serviceAreas.map((a) => ({
-    label: `${a.flag} ${a.country}`,
+    label: `${a.flag} Local SEO ${a.country.replace(", UK","").replace(", UAE","")}`,
     href: `/${a.slug}`,
   })),
 };

@@ -43,7 +43,7 @@ export default function Locations() {
                   <span className="text-4xl transition-transform duration-300 group-hover:scale-110">
                     {area.flag}
                   </span>
-                  <p className="font-display text-base font-bold">{area.country}</p>
+                  <p className="font-display text-base font-bold">Local SEO {area.country}</p>
                   <p className="text-xs text-text-muted">{area.detail}</p>
                   <span className="mt-1 inline-flex items-center gap-1.5 rounded-full border border-border px-3 py-1 text-[10px] font-medium text-[var(--color-neon-green)]">
                     <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-neon-green)]" />

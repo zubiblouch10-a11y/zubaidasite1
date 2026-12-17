@@ -52,6 +52,16 @@ const topLocations = [
     detail: "Dubai · Abu Dhabi · Sharjah",
   },
   {
+    label: "SEO Consultant Tameside",
+    href: "/local-seo-tameside",
+    detail: "Ashton-under-Lyne · Hyde · Stalybridge · Denton",
+  },
+  {
+    label: "Local SEO Abu Dhabi",
+    href: "/local-seo-abu-dhabi",
+    detail: "Corniche · Khalifa City · Mussafah · Al Reem Island",
+  },
+  {
     label: "Local SEO Sharjah",
     href: "/local-seo-sharjah",
     detail: "Al Majaz · Al Qasimia · Al Nahda · Rolla",
@@ -92,7 +102,7 @@ export default function TopLocations() {
                   {loc.detail}
                 </span>
                 <span className="mt-auto pt-2 text-xs font-semibold text-[var(--color-neon-green)]">
-                  View services →
+                  Explore {loc.label} →
                 </span>
               </a>
             </Reveal>

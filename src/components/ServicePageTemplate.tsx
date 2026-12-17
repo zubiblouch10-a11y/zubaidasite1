@@ -22,6 +22,34 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
       <Header />
       <main className="flex-1">
         <ServiceHero service={service} />
+        {service.extraSections?.map((section) => (
+          <section key={section.title} className="relative py-16 sm:py-20">
+            <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
+              <h2 className="font-display text-2xl font-bold tracking-tight sm:text-3xl">
+                {section.title}
+              </h2>
+              <div className="mt-6 flex flex-col gap-5">
+                {section.paragraphs.map((para) => (
+                  <p key={para.slice(0, 40)} className="text-base leading-relaxed text-text-muted">
+                    {para}
+                  </p>
+                ))}
+                {section.link && (
+                  <p className="text-base leading-relaxed text-text-muted">
+                    {section.link.lead}{" "}
+                    <a
+                      href={section.link.href}
+                      className="font-medium text-[var(--color-neon-blue)] underline-offset-4 hover:underline"
+                    >
+                      {section.link.anchor}
+                    </a>
+                    .
+                  </p>
+                )}
+              </div>
+            </div>
+          </section>
+        ))}
         <FaqSection slug={service.slug} />
         <RelatedLinks heading="Related Services" links={related} />
         <RelatedLinks
@@ -35,6 +63,14 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
             { label: "Local SEO Dubai", href: "/local-seo-dubai" },
             { label: "Local SEO UAE", href: "/local-seo-uae" },
             { label: "Local SEO Saudi Arabia", href: "/local-seo-saudi-arabia" },
+            { label: "SEO West Midlands", href: "/local-seo-west-midlands" },
+            { label: "SEO Consultant Tameside", href: "/local-seo-tameside" },
+            { label: "Local SEO Walsall", href: "/local-seo-walsall" },
+            { label: "SEO Services Sutton Coldfield", href: "/local-seo-sutton-coldfield" },
+            { label: "Local SEO Sharjah", href: "/local-seo-sharjah" },
+            { label: "Local SEO Abu Dhabi", href: "/local-seo-abu-dhabi" },
+            { label: "Local SEO UK", href: "/local-seo-uk" },
+            { label: "Local SEO USA", href: "/local-seo-usa" },
           ]}
         />
         <Locations />

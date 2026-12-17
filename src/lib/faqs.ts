@@ -49,6 +49,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Rankings depend on your competition, category, and location, so we don't promise fixed timelines. Most profile improvements are live within days, and ranking gains build over the following weeks as Google re-evaluates your listing.",
     },
+    {
+      question: "How much does Google Business Profile optimization cost?",
+      answer:
+        "It depends on your market and the state of your profile. Message us on WhatsApp at +92 313 0071224 for a free review and a clear quote — no obligation.",
+    },
+    {
+      question: "What is on a Google Business Profile optimization checklist?",
+      answer:
+        "Correct primary and secondary categories, services with real coverage areas, accurate hours and attributes, a keyword-aware description, real photos, regular posts, Q&A, review generation and responses, and consistent name, address and phone details across the web. We work through the full checklist for you.",
+    },
   ],
   "local-seo-services": [
     {
@@ -66,6 +76,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Yes. We work with small local businesses as well as growing brands, and tailor the plan to your market, budget, and goals.",
     },
+    {
+      question: "Do you offer local SEO services across the UK?",
+      answer:
+        "Yes — London, Birmingham, Manchester, Glasgow, Leeds, the West Midlands, Tameside and towns nationwide, all handled online with monthly reporting.",
+    },
+    {
+      question: "Can I hire you as a freelance SEO consultant in the UK?",
+      answer:
+        "Yes. Alongside full agency programmes, we work consultant-style: audit, keyword and market plan, and direction for your in-house implementation, with direct WhatsApp access.",
+    },
   ],
   "social-media-marketing": [
     {
@@ -82,6 +102,16 @@ const faqs: Record<string, Faq[]> = {
       question: "How do you measure social media results?",
       answer:
         "We track reach, engagement, leads, and sales attributed to each channel, and adjust the strategy monthly based on what is actually performing.",
+    },
+    {
+      question: "Do you work with small businesses as a social media agency?",
+      answer:
+        "Yes — small businesses are our core clients. We plan content and ads sized to your budget and market, in London, Manchester and across the UK, UAE and beyond.",
+    },
+    {
+      question: "Do you offer social media marketing in London and Manchester?",
+      answer:
+        "Yes, both are priority markets for us, alongside local SEO so your social and Google presence reinforce each other.",
     },
   ],
   "ecommerce-marketing": [
@@ -133,6 +163,11 @@ const faqs: Record<string, Faq[]> = {
       question: "Who is business development and strategy for?",
       answer:
         "Local businesses, online stores, and service providers who already spend on marketing, or plan to, and want every channel working toward one clear goal.",
+    },
+    {
+      question: "How much does a web design agency charge?",
+      answer:
+        "Web design prices depend on pages, features and whether booking, e-commerce or local SEO landing pages are included. As a digital marketing agency we build websites that are ready to rank locally from day one — message us on WhatsApp at +92 313 0071224 for a free consultation and a clear quote for London, Manchester or wherever you trade.",
     },
   ],
   "local-seo-london": [
@@ -197,6 +232,11 @@ const faqs: Record<string, Faq[]> = {
       question: "Can you help a new business in Dubai get its first customers from Google?",
       answer:
         "Yes. We set up your Google Business Profile correctly from day one, build your local SEO foundation, and promote your services so nearby customers can find and contact you.",
+    },
+    {
+      question: "How do I choose an SEO agency in Dubai?",
+      answer:
+        "Ask what will be done each month — profile work, area pages, citations, reviews, reporting — and avoid anyone guaranteeing a #1 ranking. We start with a free review and a clear plan on WhatsApp at +92 313 0071224.",
     },
   ],
   "local-seo-saudi-arabia": [
@@ -1162,6 +1202,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "Can one programme cover Dubai, Abu Dhabi and Sharjah?",
+      answer:
+        "Yes, built emirate by emirate with honest service areas and pages for each market, rather than duplicate listings that risk suspension.",
+    },
   ],
   "local-seo-sharjah": [
     {
@@ -1263,6 +1308,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "The steady work that wins the Maps pack: keeping your Google Business Profile complete and accurate, adding fresh photos and posts, requesting and answering reviews, fixing citations, and strengthening the pages for the areas you serve — Salford, Didsbury, Stockport or wherever your customers are. You see all of it in a monthly report, and you deal with us directly on WhatsApp.",
     },
+    {
+      question: "What do your local SEO services in Manchester include?",
+      answer:
+        "Google Business Profile optimization, borough and town pages, citation building, review management and monthly reporting — aimed at calls from Manchester, Salford, Stockport and the areas you serve.",
+    },
   ],
   "local-seo-birmingham": [
     {
@@ -1309,6 +1359,16 @@ const faqs: Record<string, Faq[]> = {
       question: "Why hire an SEO consultant Birmingham businesses can deal with directly?",
       answer:
         "Because local SEO is ongoing work, not a one-off fix — profiles, reviews and citations need attention every month. With Zubaida Digital you deal directly with the consultant doing the work, not an account manager: your Google Business Profile, review flow and area pages are worked on monthly, and you get a clear report on what changed across Birmingham and the West Midlands, in plain language and honest timelines.",
+    },
+    {
+      question: "How much does local SEO in Birmingham cost?",
+      answer:
+        "It depends on your market, competition and how much work your Google presence needs. Message us on WhatsApp at +92 313 0071224 for a free review and a clear quote before you commit — we do not publish one-size prices because Birmingham city centre and a smaller West Midlands town are very different markets.",
+    },
+    {
+      question: "Do you work as an SEO consultant in the West Midlands?",
+      answer:
+        "Yes. We run full local SEO programmes as an agency, and we also work consultant-style: audit, plan and direction for businesses that want to implement with their own team.",
     },
   ],
   "local-seo-leeds": [
@@ -1404,6 +1464,11 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Look for three things: they talk about your neighbourhoods, not just Glasgow in general; they report on rankings, calls and reviews rather than making promises; and you can reach them directly. Zubaida Digital works online with direct WhatsApp contact, builds your presence neighbourhood by neighbourhood — West End, Southside, East End — and reports honestly on what is moving.",
     },
+    {
+      question: "How do I rank for \"near me\" searches in Glasgow?",
+      answer:
+        "A complete Google Business Profile with the right categories, services naming your areas, fresh photos and steady genuine reviews. Proximity matters, but completeness and proof decide between nearby competitors.",
+    },
   ],
   "local-seo-tameside": [
     {
@@ -1450,6 +1515,11 @@ const faqs: Record<string, Faq[]> = {
       question: "I serve Manchester as well — do I need a second Google profile?",
       answer:
         "Only if you have a second real location. Google's rule is one profile per genuine address; a Tameside business can cover east Manchester through properly set service areas on its single profile. Never create a profile at an address you do not occupy — it risks suspension and usually ranks in neither market.",
+    },
+    {
+      question: "What does an SEO consultant in Tameside actually do?",
+      answer:
+        "Audit your Google presence town by town — Ashton, Hyde, Stalybridge, Denton and beyond — then fix the profile, pages, citations and reviews that decide who appears in each local pack, with clear monthly reporting.",
     },
   ],
   "local-seo-west-midlands": [

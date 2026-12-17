@@ -67,7 +67,7 @@ export default function Footer() {
                     href={`/${area.slug}`}
                     className="text-sm text-text-muted transition hover:text-[var(--color-neon-blue)]"
                   >
-                    {area.flag} {area.country}
+                    {area.flag} Local SEO {area.country.replace(", UK","").replace(", UAE","")}
                   </a>
                 </li>
               ))}
