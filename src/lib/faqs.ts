@@ -59,6 +59,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Correct primary and secondary categories, services with real coverage areas, accurate hours and attributes, a keyword-aware description, real photos, regular posts, Q&A, review generation and responses, and consistent name, address and phone details across the web. We work through the full checklist for you.",
     },
+    {
+      question: "What drives google business profile optimization cost?",
+      answer:
+        "Your market's competition and your profile's current state. We quote clearly after a free review, before you commit.",
+    },
+    {
+      question: "Can you just audit my profile against the checklist?",
+      answer:
+        "Yes — a free review first, then you choose managed fixes or consultant direction for your team.",
+    },
   ],
   "local-seo-services": [
     {
@@ -85,6 +95,16 @@ const faqs: Record<string, Faq[]> = {
       question: "Can I hire you as a freelance SEO consultant in the UK?",
       answer:
         "Yes. Alongside full agency programmes, we work consultant-style: audit, keyword and market plan, and direction for your in-house implementation, with direct WhatsApp access.",
+    },
+    {
+      question: "Freelance seo consultant uk or agency — which fits?",
+      answer:
+        "A consultant directs; an agency runs the work. We offer both models with direct WhatsApp access either way.",
+    },
+    {
+      question: "What do local seo services uk packages include?",
+      answer:
+        "Profile optimization, local pages, citations, review systems and monthly reporting, scoped to your markets.",
     },
   ],
   "social-media-marketing": [
@@ -113,6 +133,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Yes, both are priority markets for us, alongside local SEO so your social and Google presence reinforce each other.",
     },
+    {
+      question: "What should a social media agency for small businesses deliver?",
+      answer:
+        "Consistent, service-led content, review highlights and area relevance — measured by enquiries, not just likes.",
+    },
+    {
+      question: "Do you work with London and Manchester businesses?",
+      answer:
+        "Yes, fully online, alongside clients across the UK, UAE and other markets.",
+    },
   ],
   "ecommerce-marketing": [
     {
@@ -130,6 +160,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "By improving conversion rates on your store, tightening ad targeting, and retaining customers through email and retargeting, so each sale costs less to win.",
     },
+    {
+      question: "What does an ecommerce growth agency actually do?",
+      answer:
+        "Improves how products are found and chosen: listings, search visibility, content and reputation, reported clearly.",
+    },
+    {
+      question: "Do you promise sales growth?",
+      answer:
+        "No honest agency can guarantee revenue. We promise clear work, clear reporting and no invented numbers.",
+    },
   ],
   "content-marketing-reputation-management": [
     {
@@ -146,6 +186,16 @@ const faqs: Record<string, Faq[]> = {
       question: "What kind of content do you create?",
       answer:
         "Website copy, blog and service content, case studies, testimonials, FAQs, and social posts — all written to build trust and support your search visibility.",
+    },
+    {
+      question: "What content marketing services help local businesses most?",
+      answer:
+        "Service and area pages answering real searches, FAQs, and review-led proof — content Google and customers both trust.",
+    },
+    {
+      question: "Can you help with reviews without buying them?",
+      answer:
+        "Yes — genuine review systems only. Bought reviews risk your profile and your reputation.",
     },
   ],
   "business-growth-strategy": [
@@ -168,6 +218,16 @@ const faqs: Record<string, Faq[]> = {
       question: "How much does a web design agency charge?",
       answer:
         "Web design prices depend on pages, features and whether booking, e-commerce or local SEO landing pages are included. As a digital marketing agency we build websites that are ready to rank locally from day one — message us on WhatsApp at +92 313 0071224 for a free consultation and a clear quote for London, Manchester or wherever you trade.",
+    },
+    {
+      question: "Agency or consultant for growth strategy?",
+      answer:
+        "We offer both: direction for your team, or managed execution, with direct WhatsApp access either way.",
+    },
+    {
+      question: "How do you decide which market to target first?",
+      answer:
+        "By real search demand, competition and where you already win work — evidence first, then effort.",
     },
   ],
   "local-seo-london": [
@@ -206,6 +266,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Yes. Everything is done online, so we support businesses across the UK, not only in London.",
     },
+    {
+      question: "Can a small firm win local seo expert london level visibility?",
+      answer:
+        "Borough by borough, yes — that is how London results actually work. We start where you trade and where competition is beatable.",
+    },
+    {
+      question: "Why do borough searches like seo wandsworth matter?",
+      answer:
+        "Customers search near themselves. Services, photos and reviews naming your boroughs help Google place you in those results.",
+    },
   ],
   "local-seo-dubai": [
     {
@@ -237,6 +307,16 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I choose an SEO agency in Dubai?",
       answer:
         "Ask what will be done each month — profile work, area pages, citations, reviews, reporting — and avoid anyone guaranteeing a #1 ranking. We start with a free review and a clear plan on WhatsApp at +92 313 0071224.",
+    },
+    {
+      question: "How do I choose dubai local seo experts?",
+      answer:
+        "Look for profile-first work, district-level targeting, genuine review systems and clear reporting — and no ranking guarantees nobody can keep.",
+    },
+    {
+      question: "Does local seo in dubai work district by district?",
+      answer:
+        "Yes. Google answers around the searcher, so services, photos and reviews naming your districts help you appear where customers actually are.",
     },
   ],
   "local-seo-saudi-arabia": [
@@ -289,6 +369,16 @@ const faqs: Record<string, Faq[]> = {
       question: "Are you SEO experts for Saudi Arabia (KSA)?",
       answer:
         "Yes. Zubaida Digital works as an SEO expert for businesses across KSA — Riyadh, Jeddah, Dammam and Khobar. We handle Google Business Profile optimization, bilingual Arabic/English local SEO and review management entirely online, and we report in plain language: rankings, calls and enquiries, not jargon. Message us on WhatsApp or book a free consultation and we will review your current presence in the Saudi market first.",
+    },
+    {
+      question: "Why does local seo riyadh need district targeting?",
+      answer:
+        "Riyadh is too big for one pack. Services, photos and reviews naming your districts help Google place you where searchers are.",
+    },
+    {
+      question: "Arabic or English for Saudi local SEO?",
+      answer:
+        "Both, properly — matched to how customers in each city actually search, not machine-translated afterthoughts.",
     },
   ],
   "local-seo-pakistan": [
@@ -427,6 +517,16 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I get started from the USA?",
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
+    },
+    {
+      question: "How does local seo usa work across many cities?",
+      answer:
+        "One strong profile per real location, city pages where demand justifies them, and reviews naming where work happened.",
+    },
+    {
+      question: "Can an online team handle US local SEO?",
+      answer:
+        "Yes — profiles, pages, citations and reporting are all online work, with WhatsApp access and monthly movement reports.",
     },
   ],
   "local-seo-karachi": [
@@ -1096,6 +1196,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "What matters most for local seo germany visibility?",
+      answer:
+        "Accuracy and proof: correct categories and hours, consistent details, real photos and a steady flow of genuine reviews.",
+    },
+    {
+      question: "Can you work with German businesses fully online?",
+      answer:
+        "Yes — profile, pages, citations and reporting are online work, with direct WhatsApp access throughout.",
+    },
   ],
   "local-seo-netherlands": [
     {
@@ -1207,6 +1317,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Yes, built emirate by emirate with honest service areas and pages for each market, rather than duplicate listings that risk suspension.",
     },
+    {
+      question: "Can one profile cover local seo uae searches everywhere?",
+      answer:
+        "One profile per real location, with honest service areas. Duplicate listings risk suspension; separate locations get separate profiles.",
+    },
+    {
+      question: "Consultant or provider for UAE local SEO?",
+      answer:
+        "A consultant directs your team; a provider runs the work. We offer both and recommend after reviewing your current presence.",
+    },
   ],
   "local-seo-sharjah": [
     {
@@ -1261,6 +1381,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp or book a free consultation. We'll review your current Google presence and recommend the next steps for your city and category.",
     },
+    {
+      question: "What does an seo expert in abu dhabi actually do first?",
+      answer:
+        "Audit the profile: categories, services, areas, photos, reviews and consistency — then fix in the order that moves visibility fastest.",
+    },
+    {
+      question: "Which Abu Dhabi areas should I target?",
+      answer:
+        "Where you already win work and where your customers search. We map areas with you rather than claiming the whole emirate thinly.",
+    },
   ],
   "local-seo-manchester": [
     {
@@ -1312,6 +1442,16 @@ const faqs: Record<string, Faq[]> = {
       question: "What do your local SEO services in Manchester include?",
       answer:
         "Google Business Profile optimization, borough and town pages, citation building, review management and monthly reporting — aimed at calls from Manchester, Salford, Stockport and the areas you serve.",
+    },
+    {
+      question: "What should local seo services manchester include?",
+      answer:
+        "Google Business Profile optimization, area-level pages, citations, review generation and monthly reporting — tied to the towns and neighbourhoods you actually serve.",
+    },
+    {
+      question: "Can a Manchester firm also win seo tameside searches?",
+      answer:
+        "Yes, with honest service areas and town-level signals. Tameside has its own local pack, so we treat it as its own market rather than an afterthought.",
     },
   ],
   "local-seo-birmingham": [
@@ -1370,6 +1510,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Yes. We run full local SEO programmes as an agency, and we also work consultant-style: audit, plan and direction for businesses that want to implement with their own team.",
     },
+    {
+      question: "How do I choose help for local seo birmingham searches?",
+      answer:
+        "Compare proof, not promises: a complete Google Business Profile, genuine recent reviews, town-level pages and clear monthly reporting. We start with a free review of your current presence and tell you honestly what your market will take.",
+    },
+    {
+      question: "Can one profile support seo west midlands visibility too?",
+      answer:
+        "Yes — honest service areas, consistent citations and reviews naming the towns you serve let one strong profile support searches across Birmingham, Sutton Coldfield, Walsall and Wolverhampton.",
+    },
   ],
   "local-seo-leeds": [
     {
@@ -1416,6 +1566,16 @@ const faqs: Record<string, Faq[]> = {
       question: "When should I hire an SEO consultant Leeds businesses can work with online?",
       answer:
         "When your competitors are sitting in the Maps 3-pack and you are not — or when your reviews have stalled and your profile has not been touched in months. Everything is handled online: profile optimization, citation building, a review system and area pages for the centre, Headingley, Horsforth and the outer towns, with plain-language reporting so you can see rankings, calls and enquiries moving.",
+    },
+    {
+      question: "What do seo services leeds packages usually include?",
+      answer:
+        "Profile optimization, local pages, citations and review management, reported monthly. We tailor scope to your market instead of selling a fixed bundle.",
+    },
+    {
+      question: "Consultant or agency for Leeds local SEO?",
+      answer:
+        "A consultant suits firms with in-house help; a managed service suits owners who want it handled. We offer both and recommend honestly after a free review.",
     },
   ],
   "local-seo-glasgow": [
@@ -1469,6 +1629,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "A complete Google Business Profile with the right categories, services naming your areas, fresh photos and steady genuine reviews. Proximity matters, but completeness and proof decide between nearby competitors.",
     },
+    {
+      question: "How do near me seo glasgow searches get decided?",
+      answer:
+        "Proximity, relevance and prominence: your real location, categories and services that match the search, and reviews and citations that prove you. We strengthen the parts you control.",
+    },
+    {
+      question: "Are Bearsden and Milngavie worth targeting separately?",
+      answer:
+        "Often yes — suburb packs usually have lighter competition than the city centre, so a complete profile can win enquiries there while city visibility builds.",
+    },
   ],
   "local-seo-tameside": [
     {
@@ -1521,6 +1691,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Audit your Google presence town by town — Ashton, Hyde, Stalybridge, Denton and beyond — then fix the profile, pages, citations and reviews that decide who appears in each local pack, with clear monthly reporting.",
     },
+    {
+      question: "Why hire an seo consultant tameside businesses can reach directly?",
+      answer:
+        "You get audit, direction and honest reporting without agency layers — and managed help if you would rather hand the work over.",
+    },
+    {
+      question: "Which Tameside towns should I target first?",
+      answer:
+        "The towns where you already win work and where competition is lightest. We map that with you before building pages or citations.",
+    },
   ],
   "local-seo-west-midlands": [
     {
@@ -1562,6 +1742,16 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I get started?",
       answer:
         "Message us on WhatsApp at 0313 0071224 or book a free consultation. We'll review your current Google presence across the West Midlands and recommend which towns to win first.",
+    },
+    {
+      question: "SEO company or seo consultant west midlands — which do I need?",
+      answer:
+        "If nobody in-house can do the work, a managed service fits. If you have staff but need direction, a consultant-style audit and plan is enough. We offer both and will say which suits you after a free review.",
+    },
+    {
+      question: "Do town searches like seo tamworth need separate pages?",
+      answer:
+        "Where a town brings real enquiries, a dedicated page and honest service areas help Google connect you to that town. We prioritise towns by demand, not by volume of pages.",
     },
   ],
   "local-seo-sutton-coldfield": [
@@ -1605,6 +1795,16 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp at 0313 0071224 or book a free consultation. We'll review your current Google presence in Sutton Coldfield and recommend the next steps for your business and category.",
     },
+    {
+      question: "Is Sutton Coldfield separate from Birmingham in local search?",
+      answer:
+        "Yes — Google answers around the searcher, so the town has its own pack. A profile pinned to Sutton Coldfield with local proof competes there directly.",
+    },
+    {
+      question: "What does an seo agency sutton coldfield engagement include?",
+      answer:
+        "Profile optimization, town-level pages, citations and review management, with monthly reporting on movement in the town's results.",
+    },
   ],
   "local-seo-walsall": [
     {
@@ -1646,6 +1846,16 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I get started?",
       answer:
         "Message us on WhatsApp at 0313 0071224 or book a free consultation. We'll review your current Google presence in Walsall and recommend the next steps for your town and category.",
+    },
+    {
+      question: "What should walsall seo services include?",
+      answer:
+        "Google Business Profile optimization, local pages, citations, reviews and reporting — scoped to the towns you serve.",
+    },
+    {
+      question: "Can Walsall businesses also appear in Birmingham results?",
+      answer:
+        "Where you genuinely serve Birmingham customers, service areas and reviews naming that work help Google connect you there too.",
     },
   ],
   "local-seo-new-york": [

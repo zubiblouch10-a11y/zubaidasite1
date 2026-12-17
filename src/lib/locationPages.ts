@@ -142,6 +142,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Walsall",
       },
     },
+    {
+      title: "Searches We Help With in Birmingham",
+      paragraphs: [
+        "Business owners here search for **local seo birmingham** help when their Maps listing sits below competitors, and firms trading across the conurbation look for an **seo company west midlands** wide rather than one postcode. Our work answers both: a complete profile for your Birmingham base, with service areas and reviews that also support **seo west midlands** visibility.",
+        "Nearby-town searches matter too — **sutton coldfield seo** and **walsall seo** enquiries often go to Birmingham-based firms that claimed those towns properly. We build that footprint honestly, without duplicate listings, and report movement town by town. Message us on WhatsApp at +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "See the regional programme on our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO West Midlands page",
+      },
+    },
   ],
   },
   {
@@ -218,6 +230,18 @@ export const locationPages: LocationPage[] = [
         anchor: "SEO consultant services in Tameside",
       },
     },
+    {
+      title: "Searches We Help With in Manchester",
+      paragraphs: [
+        "Owners searching **local seo manchester** usually want the Maps pack for their trade or clinic, while growing firms compare **local seo services manchester** packages and a **local seo agency manchester** partner. We run the full programme — profile, pages, citations, reviews — with reporting you can actually read.",
+        "Greater Manchester searches spill into neighbouring towns: **seo tameside** and **seo consultant tameside** enquiries, **seo salford** work and neighbourhood searches such as **seo withington** all run their own local results. We claim each area honestly from your real base. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Trading across the Pennines too? See our",
+        href: "/local-seo-leeds",
+        anchor: "Local SEO Leeds page",
+      },
+    },
   ],
   },
   {
@@ -281,6 +305,18 @@ export const locationPages: LocationPage[] = [
         lead: "See our Scotland-wide context on our",
         href: "/local-seo-uk",
         anchor: "local SEO UK page",
+      },
+    },
+    {
+      title: "Searches We Help With in Glasgow",
+      paragraphs: [
+        "Searches for **local seo glasgow** and **near me seo glasgow** come from businesses that live or die by the Maps pack — trades, clinics, salons and food businesses across the city. We complete the profile, services and review flow that decide those results.",
+        "City searches connect to wider ones: **local seo scotland** for firms covering more than Glasgow, and suburb searches such as **seo bearsden** and **seo milngavie** where competition is lighter and a complete profile can move sooner. WhatsApp +92 313 0071224 for a free review of your listing.",
+      ],
+      link: {
+        lead: "Covering England as well? Start with our",
+        href: "/local-seo-uk",
+        anchor: "SEO Agency UK page",
       },
     },
   ],
@@ -351,6 +387,18 @@ export const locationPages: LocationPage[] = [
         lead: "Compare our approach in the North West on our",
         href: "/local-seo-manchester",
         anchor: "local SEO Manchester page",
+      },
+    },
+    {
+      title: "Searches We Help With in Leeds",
+      paragraphs: [
+        "Businesses searching **local seo leeds** want to be in the Maps pack when customers compare trades, clinics and services across the city. We build the profile completeness, area pages and review proof those results reward.",
+        "Firms comparing **seo services leeds** or an **seo consultant leeds** should ask what is actually included: categories, services, citations, reviews and reporting — not vague promises. We quote after a free review, so you know the scope before you commit. WhatsApp +92 313 0071224 to start.",
+      ],
+      link: {
+        lead: "Working across the North? See our",
+        href: "/local-seo-manchester",
+        anchor: "Local SEO Services Manchester page",
       },
     },
   ],
@@ -440,6 +488,18 @@ export const locationPages: LocationPage[] = [
         anchor: "SEO services in Sutton Coldfield",
       },
     },
+    {
+      title: "Searches We Help With Across the West Midlands",
+      paragraphs: [
+        "Regional searches such as **seo west midlands** and **seo company west midlands** come from firms whose customers are spread across Birmingham, Wolverhampton, Walsall, Dudley and Solihull. We structure profiles and pages so Google can match you to each town's local results instead of only your home postcode.",
+        "Many owners also compare an **seo consultant west midlands** style engagement — audit and direction — with a fully managed service; a **west midlands seo consultant** approach works well when you have in-house help. Town searches like **seo walsall**, **seo wolverhampton** and **seo tamworth** are handled as their own local markets within the same programme. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Start with the city at the centre of the region on our",
+        href: "/local-seo-birmingham",
+        anchor: "Local SEO Birmingham page",
+      },
+    },
   ],
   },
   {
@@ -496,6 +556,18 @@ export const locationPages: LocationPage[] = [
         lead: "Comparing the region's markets? See how the biggest one works on our",
         href: "/local-seo-birmingham",
         anchor: "local SEO services in Birmingham",
+      },
+    },
+    {
+      title: "Searches We Help With in Walsall",
+      paragraphs: [
+        "Owners searching **seo walsall**, **walsall seo** or **walsall seo services** want the same thing their customers want: to be found first locally. We complete the profile, services and review flow that decide Walsall's Maps results.",
+        "Walsall firms often trade into Bloxwich, Aldridge, Willenhall and towards Birmingham, so honest service areas and town-level proof extend your reach without duplicate listings. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Covering the wider region? See our",
+        href: "/local-seo-west-midlands",
+        anchor: "SEO West Midlands page",
       },
     },
   ],
@@ -563,6 +635,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Manchester",
       },
     },
+    {
+      title: "Searches We Help With in Tameside",
+      paragraphs: [
+        "Tameside owners searching **seo tameside** or for an **seo consultant tameside** are usually comparing who can get them into the local pack across Ashton-under-Lyne, Hyde, Stalybridge, Denton and Droylsden. Each town runs its own results, so we build signals town by town from your real base.",
+        "A **digital marketing consultant tameside** brief often mixes Maps visibility with social and content; we keep the order right — profile and reviews first, because that is where ready-to-buy customers decide. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Based towards the city? See our",
+        href: "/local-seo-manchester",
+        anchor: "Local SEO Services Manchester page",
+      },
+    },
   ],
   },
   {
@@ -621,6 +705,18 @@ export const locationPages: LocationPage[] = [
         anchor: "SEO services across the West Midlands",
       },
     },
+    {
+      title: "Searches We Help With in Sutton Coldfield",
+      paragraphs: [
+        "Searches like **seo sutton coldfield**, **seo company sutton coldfield** and **seo agency sutton coldfield** show owners here shop locally for help — and their customers do the same. We treat Sutton Coldfield as its own market: its own pack, competitors and review landscape.",
+        "Neighbourhood proof matters in Four Oaks, Mere Green, Boldmere and Wylde Green: services and reviews that name where work happened. That same completeness also supports wider Birmingham visibility. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Trading across the city too? See our",
+        href: "/local-seo-birmingham",
+        anchor: "Local SEO Birmingham page",
+      },
+    },
   ],
   },
   {
@@ -658,6 +754,18 @@ export const locationPages: LocationPage[] = [
         lead: "See our nationwide approach on our",
         href: "/local-seo-uk",
         anchor: "local SEO UK page",
+      },
+    },
+    {
+      title: "Searches We Help With in London",
+      paragraphs: [
+        "London searches are borough searches: owners look for a **local seo expert london** wide, while customers search by area — which is why phrases like **seo expert ealing** and **seo wandsworth** appear. We build borough-level signals from your real base instead of claiming the whole capital thinly.",
+        "Competition here is the fiercest in the UK, so completeness and proof decide: categories, services naming your boroughs, steady genuine reviews and consistent details everywhere. WhatsApp +92 313 0071224 for a free, honest review of what your borough will take.",
+      ],
+      link: {
+        lead: "Covering other UK cities too? See our",
+        href: "/local-seo-uk",
+        anchor: "SEO Agency UK page",
       },
     },
   ],
@@ -732,6 +840,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO Dubai page",
       },
     },
+    {
+      title: "Searches We Help With Across the UAE",
+      paragraphs: [
+        "Searches for **local seo uae** come from firms trading across Dubai, Abu Dhabi, Sharjah and the northern Emirates. We structure one strong profile per real location, with service areas and pages that let Google match you emirate by emirate.",
+        "Owners also compare an **seo consultant dubai** or **seo provider dubai** engagement with managed help, and capital searches such as **local seo abu dhabi** need their own signals. We handle each market separately inside one programme. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Start with the biggest market on our",
+        href: "/local-seo-dubai",
+        anchor: "SEO Agency in Dubai page",
+      },
+    },
   ],
   },
   {
@@ -762,6 +882,18 @@ export const locationPages: LocationPage[] = [
         lead: "Trading across the Emirates? See our",
         href: "/local-seo-uae",
         anchor: "local SEO UAE page",
+      },
+    },
+    {
+      title: "Searches We Help With in Dubai",
+      paragraphs: [
+        "Dubai firms searching **local seo in dubai** or comparing **dubai local seo experts** need profiles that win in a city of districts — Marina, JLT, Business Bay, Deira and beyond each run their own local results. We build district-level signals from your real base.",
+        "An **seo expert dubai** brief should still start with fundamentals: categories, services, photos, reviews and consistent details, before any wider campaign. That is where ready-to-buy customers decide. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Trading across the Emirates? See our",
+        href: "/local-seo-uae",
+        anchor: "Digital Marketing Agency UAE page",
       },
     },
   ],
@@ -842,6 +974,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO Sharjah page",
       },
     },
+    {
+      title: "Searches We Help With in Abu Dhabi",
+      paragraphs: [
+        "Searches for an **seo expert in abu dhabi** and **local seo abu dhabi** help come from firms competing across Corniche, Khalifa City, Mussafah and Al Reem Island — each area with its own local results. We build the profile completeness and review proof those packs reward.",
+        "Capital-city customers compare carefully, so recent reviews, real photos and accurate hours matter as much as categories. We set that system up and report movement monthly. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Trading in Dubai too? See our",
+        href: "/local-seo-dubai",
+        anchor: "SEO Agency in Dubai page",
+      },
+    },
   ],
   },
   {
@@ -900,6 +1044,18 @@ export const locationPages: LocationPage[] = [
         anchor: "local SEO services in Dubai",
       },
     },
+    {
+      title: "Searches We Help With in Saudi Arabia",
+      paragraphs: [
+        "Searches for **local seo saudi arabia** and **seo services saudi arabia** help are growing with the Kingdom's business boom, and Riyadh searches such as **local seo riyadh** run district by district. We build bilingual profile signals for each city you serve.",
+        "Jeddah and the Eastern Province search differently from the capital, so we treat Riyadh, Jeddah, Dammam and Khobar as separate markets inside one programme — Arabic-first, with English where your customers use it. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Trading across the Gulf? See our",
+        href: "/local-seo-uae",
+        anchor: "Digital Marketing Agency UAE page",
+      },
+    },
   ],
   },
   {
@@ -919,6 +1075,20 @@ export const locationPages: LocationPage[] = [
       "Citation building on major US directories and review management",
       "Social media & e-commerce growth support for American brands",
     ],
+  extraSections: [
+    {
+      title: "Searches We Help With Across the USA",
+      paragraphs: [
+        "US owners searching **local seo usa** help or a **local seo expert usa** partner usually need city-level wins, not national slogans: Google answers around the searcher, so each city and neighbourhood runs its own pack. We build profiles and pages market by market.",
+        "From New York and Los Angeles to Chicago and Houston, the fundamentals travel: complete profiles, genuine reviews, consistent citations and clear reporting. Everything is handled online across time zones. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Start with the biggest market on our",
+        href: "/local-seo-new-york",
+        anchor: "Local SEO New York page",
+      },
+    },
+  ],
   },
   {
     slug: "local-seo-new-york",
@@ -1119,6 +1289,20 @@ export const locationPages: LocationPage[] = [
     "German customers search in German, on Google.de, and they check the details before they call. A search like a service plus a city — Berlin, Munich, Hamburg, Frankfurt, Cologne — leads straight to the Maps 3-pack, and the businesses shown there are the ones with complete profiles, accurate hours and a steady record of reviews. A listing that is half-finished or written for the wrong language simply does not get considered.",
     "That language point is where many businesses lose: your Google Business Profile, your services and your website's local pages need the German terms your customers actually type, matched to the districts and cities you serve. German local directories and consistent business details across the web reinforce the same signal. None of this is complicated, but it has to be done thoroughly — German customers notice gaps, and so does Google's ranking.",
     "Zubaida Digital builds German local SEO end to end: profile setup and optimization structured around German search terms, local pages for your cities, citations and a review strategy that builds trust over time. Everything is handled online and reported clearly. Start with a free consultation on WhatsApp — we will review your current Google presence and tell you honestly what your market will take to win.",
+  ],
+  extraSections: [
+    {
+      title: "Searches We Help With in Germany",
+      paragraphs: [
+        "Searches for **local seo germany** and **seo services germany** help come from firms whose customers compare carefully before calling. Complete profiles, accurate details and genuine recent reviews carry extra weight in German local results.",
+        "We build city-level signals for the areas you serve, keep business details consistent across directories, and report movement clearly each month — all handled online. WhatsApp +92 313 0071224 for a free review.",
+      ],
+      link: {
+        lead: "Covering other European markets? See our",
+        href: "/local-seo-uk",
+        anchor: "SEO Agency UK page",
+      },
+    },
   ],
   },
   {

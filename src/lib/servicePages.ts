@@ -52,6 +52,18 @@ export const servicePages: ServicePageData[] = [
         anchor: "local SEO services page",
       },
     },
+    {
+      title: "Searches We Help With: Profile Optimization",
+      paragraphs: [
+        "Owners searching **google business profile optimization** usually ask about **google business profile optimization cost** and follow a **google my business optimization checklist**. We work through that checklist for you — categories, services, areas, photos, posts, Q&A and reviews — and quote after a free review.",
+        "The goal behind **how to get my business on top of google search** is the Maps pack, and completeness plus genuine proof is what earns it. WhatsApp +92 313 0071224 and we will review your profile free.",
+      ],
+      link: {
+        lead: "See how profiles fit the wider programme on our",
+        href: "/local-seo-services",
+        anchor: "Local SEO Services UK page",
+      },
+    },
   ],
   },
   {
@@ -83,6 +95,18 @@ export const servicePages: ServicePageData[] = [
         lead: "See our biggest regional programme on our",
         href: "/local-seo-west-midlands",
         anchor: "SEO West Midlands page",
+      },
+    },
+    {
+      title: "Searches We Help With: Local SEO Services",
+      paragraphs: [
+        "Owners comparing **local seo services uk** providers or a **freelance seo consultant uk** want the same outcome: to be found when nearby customers search. Our programme covers profile, pages, citations and reviews, reported monthly in plain language.",
+        "Whether you need managed **local seo services** or consultant direction for your team, we start with a free review and honest scope — no ranking guarantees, no lock-in pitch. WhatsApp +92 313 0071224 to start.",
+      ],
+      link: {
+        lead: "See the profile work at the centre of it on our",
+        href: "/google-business-profile-optimization",
+        anchor: "Google Business Profile Optimization page",
       },
     },
   ],
@@ -118,6 +142,18 @@ export const servicePages: ServicePageData[] = [
         anchor: "local SEO services in Manchester",
       },
     },
+    {
+      title: "Searches We Help With: Social Media Marketing",
+      paragraphs: [
+        "Firms comparing a **social media marketing agency uk** or a **social media agency for small businesses** need content that supports local trust, not vanity metrics. We plan posts around your services, areas and reviews so social proof reinforces your Google presence.",
+        "City searches such as **social media marketing agency london** and **social media agency manchester** reflect the same local intent. We run everything online with clear monthly reporting. WhatsApp +92 313 0071224 for a free consultation.",
+      ],
+      link: {
+        lead: "Pair it with local visibility on our",
+        href: "/local-seo-services",
+        anchor: "Local SEO Services UK page",
+      },
+    },
   ],
   },
   {
@@ -149,6 +185,18 @@ export const servicePages: ServicePageData[] = [
         lead: "See our market coverage on our",
         href: "/local-seo-usa",
         anchor: "local SEO USA page",
+      },
+    },
+    {
+      title: "Searches We Help With: Ecommerce Marketing",
+      paragraphs: [
+        "Store owners comparing an **ecommerce marketing agency** or **ecommerce growth agency** need product visibility that converts: search-optimised listings, local presence where relevant, and content that answers buyer questions.",
+        "We keep the programme measurable — what changed, what it produced — without invented results or guaranteed revenue claims. WhatsApp +92 313 0071224 for a free review of your store's presence.",
+      ],
+      link: {
+        lead: "Selling locally as well? See our",
+        href: "/local-seo-services",
+        anchor: "Local SEO Services UK page",
       },
     },
   ],
@@ -184,6 +232,18 @@ export const servicePages: ServicePageData[] = [
         anchor: "local SEO Birmingham programme",
       },
     },
+    {
+      title: "Searches We Help With: Content and Reputation",
+      paragraphs: [
+        "Businesses searching **content marketing services** or a **content creation agency** usually need pages and posts that answer real customer searches — the same questions your buyers type into Google. We write around those searches, area by area and service by service.",
+        "Reputation work runs alongside: genuine reviews requested at the right moment, every review answered, and proof kept current. WhatsApp +92 313 0071224 for a free consultation.",
+      ],
+      link: {
+        lead: "See how content supports local rankings on our",
+        href: "/local-seo-services",
+        anchor: "Local SEO Services UK page",
+      },
+    },
   ],
   },
   {
@@ -215,6 +275,18 @@ export const servicePages: ServicePageData[] = [
         lead: "Start with our",
         href: "/local-seo-uk",
         anchor: "local SEO UK page",
+      },
+    },
+    {
+      title: "Searches We Help With: Growth Strategy",
+      paragraphs: [
+        "Owners comparing **digital marketing services uk** or **digital marketing agency dubai** options often need order before tactics: which market, which service, which channel first. We map that from your real search demand instead of selling every service at once.",
+        "The plan stays honest — what is winnable, what it takes, what we will report — with no guaranteed rankings or revenue claims. WhatsApp +92 313 0071224 for a free consultation.",
+      ],
+      link: {
+        lead: "Start with local demand on our",
+        href: "/local-seo-services",
+        anchor: "Local SEO Services UK page",
       },
     },
   ],

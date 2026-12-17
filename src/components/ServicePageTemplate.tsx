@@ -9,6 +9,13 @@ import ServiceStructuredData from "./ServiceStructuredData";
 import WhatsAppFloat from "./WhatsAppFloat";
 import { servicePages, type ServicePageData } from "@/lib/servicePages";
 
+function renderBold(text: string) {
+  return text.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? <strong key={i}>{part}</strong> : part
+  );
+}
+
+
 const Contact = dynamic(() => import("./Contact"));
 
 export default function ServicePageTemplate({ service }: { service: ServicePageData }) {
@@ -31,7 +38,7 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
               <div className="mt-6 flex flex-col gap-5">
                 {section.paragraphs.map((para) => (
                   <p key={para.slice(0, 40)} className="text-base leading-relaxed text-text-muted">
-                    {para}
+                    {renderBold(para)}
                   </p>
                 ))}
                 {section.link && (

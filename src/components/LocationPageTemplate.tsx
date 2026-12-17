@@ -14,6 +14,13 @@ import {
   type LocationPage,
 } from "@/lib/locationPages";
 
+function renderBold(text: string) {
+  return text.split(/\*\*(.+?)\*\*/g).map((part, i) =>
+    i % 2 === 1 ? <strong key={i}>{part}</strong> : part
+  );
+}
+
+
 const Contact = dynamic(() => import("./Contact"));
 
 export default function LocationPageTemplate({ location }: { location: LocationPage }) {
@@ -64,7 +71,7 @@ export default function LocationPageTemplate({ location }: { location: LocationP
               <div className="mt-6 flex flex-col gap-5">
                 {location.body.map((para) => (
                   <p key={para.slice(0, 40)} className="text-base leading-relaxed text-text-muted">
-                    {para}
+                    {renderBold(para)}
                   </p>
                 ))}
               </div>
@@ -80,7 +87,7 @@ export default function LocationPageTemplate({ location }: { location: LocationP
               <div className="mt-6 flex flex-col gap-5">
                 {section.paragraphs.map((para) => (
                   <p key={para.slice(0, 40)} className="text-base leading-relaxed text-text-muted">
-                    {para}
+                    {renderBold(para)}
                   </p>
                 ))}
                 {section.link && (
