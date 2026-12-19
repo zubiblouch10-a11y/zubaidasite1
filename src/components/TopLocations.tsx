@@ -108,6 +108,16 @@ export default function TopLocations() {
             </Reveal>
           ))}
         </div>
+        <p className="mx-auto mt-10 max-w-3xl text-center text-sm leading-relaxed text-text-muted">
+          Searching for an SEO consultant near you? Start with{" "}
+          <a href="/local-seo-birmingham" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">local SEO Birmingham</a>
+          , our{" "}
+          <a href="/local-seo-west-midlands" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO West Midlands</a>{" "}
+          programme, or an{" "}
+          <a href="/local-seo-tameside" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO consultant Tameside</a>{" "}
+          plan — each built around Google Maps, reviews and the searches your
+          customers actually make.
+        </p>
       </div>
     </section>
   );

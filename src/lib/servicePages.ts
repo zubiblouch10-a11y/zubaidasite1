@@ -70,9 +70,9 @@ export const servicePages: ServicePageData[] = [
     slug: "local-seo-services",
     icon: "search",
     title: "Local SEO Services UK",
-    metaTitle: "Local SEO Services by a Local SEO Expert | Zubaida Digital",
+    metaTitle: "SEO Consultant Near You — Local SEO Services UK & UAE",
     metaDescription:
-      "Get found by nearby customers with local SEO services by Zubaida Digital — on-page, technical and off-page SEO. WhatsApp +92 313 0071224 for a free consultation.",
+      "Best SEO expert for local businesses in the UK & UAE — local SEO, Google Maps ranking & reviews. WhatsApp +92 313 0071224 for a free consultation.",
     h1: "Local SEO & Search Engine Optimization",
     intro:
       "Ranking on page one of Google takes more than a website — it takes a deliberate local SEO strategy. As your local SEO expert, Zubaida Digital combines on-page optimization, technical SEO fixes, citation building, and local content to push your business up the rankings for the exact keywords your customers are searching for.",

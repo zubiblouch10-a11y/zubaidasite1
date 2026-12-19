@@ -32,6 +32,21 @@ const faqs: Record<string, Faq[]> = {
       answer:
         "Message us on WhatsApp at 0313 0071224 or book a free consultation on our booking page. We will look at your current Google presence and tell you exactly what to fix first.",
     },
+    {
+      question: "Who is the best SEO consultant for a local business?",
+      answer:
+        "The best SEO consultant for a local business is one who works on Google Maps ranking, reviews and city searches — not just blog traffic. Zubaida Digital specialises in exactly that for UK and UAE businesses, with a free review first and no ranking guarantees. WhatsApp +92 313 0071224 to start.",
+    },
+    {
+      question: "How do I find an SEO consultant near me?",
+      answer:
+        "Search for your city plus SEO, then check whether the consultant shows local work, reviews and a clear process. We work online with businesses across the UK and UAE — Birmingham, the West Midlands, Tameside, London, Dubai and beyond — so near you means your market, handled town by town.",
+    },
+    {
+      question: "What does the best SEO expert do differently?",
+      answer:
+        "A good SEO expert fixes the fundamentals in order: Google Business Profile, service and area pages, citations, reviews and internal linking, then reports real movement. No stuffing, no fake reviews, nothing Google could penalise.",
+    },
   ],
   "google-business-profile-optimization": [
     {
@@ -105,6 +120,16 @@ const faqs: Record<string, Faq[]> = {
       question: "What do local seo services uk packages include?",
       answer:
         "Profile optimization, local pages, citations, review systems and monthly reporting, scoped to your markets.",
+    },
+    {
+      question: "Who is the best SEO expert near me for local ranking?",
+      answer:
+        "Look for an SEO expert who can show Maps and city-search work in markets like yours. We run local programmes across the UK and UAE — Birmingham, West Midlands, Tameside, London and Dubai included — starting with a free review on WhatsApp +92 313 0071224.",
+    },
+    {
+      question: "How much does an SEO consultant near me cost?",
+      answer:
+        "It depends on your market and competition. We quote clearly after a free review of your Google presence, before you commit — no lock-in pitch and no ranking guarantees.",
     },
   ],
   "social-media-marketing": [
