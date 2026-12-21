@@ -104,6 +104,20 @@ export default function Footer() {
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-border pt-6 text-xs text-text-muted sm:flex-row">
           <p>&copy; {new Date().getFullYear()} Zubaida Digital. All rights reserved.</p>
+          <p className="flex items-center gap-4">
+            <a
+              href="/privacy-policy"
+              className="transition hover:text-[var(--color-neon-blue)]"
+            >
+              Privacy Policy
+            </a>
+            <a
+              href="/terms"
+              className="transition hover:text-[var(--color-neon-blue)]"
+            >
+              Terms
+            </a>
+          </p>
           <p>Open since {site.openingDate}</p>
         </div>
       </div>

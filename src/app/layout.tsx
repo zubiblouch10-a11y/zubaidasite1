@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
+import CookieBanner from "@/components/CookieBanner";
 import SiteBackground from "@/components/SiteBackground";
 import StructuredData from "@/components/StructuredData";
 import { ogImage, site, siteUrl } from "@/lib/site";
@@ -100,6 +101,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <StructuredData />
         <SiteBackground />
         {children}
+        <CookieBanner />
       </body>
     </html>
   );
