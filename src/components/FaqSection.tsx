@@ -25,7 +25,20 @@ export default function FaqSection({ slug }: { slug: string }) {
                   +
                 </span>
               </summary>
-              <p className="mt-3 text-sm leading-relaxed text-text-muted">{faq.answer}</p>
+              <p className="mt-3 text-sm leading-relaxed text-text-muted">
+                {faq.answer}
+                {faq.link ? (
+                  <>
+                    {" "}
+                    <a
+                      href={faq.link.href}
+                      className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline"
+                    >
+                      {faq.link.label}
+                    </a>
+                  </>
+                ) : null}
+              </p>
             </details>
           ))}
         </div>

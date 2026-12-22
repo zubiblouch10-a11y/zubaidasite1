@@ -1,4 +1,8 @@
-export type Faq = { question: string; answer: string };
+export type Faq = {
+  question: string;
+  answer: string;
+  link?: { href: string; label: string };
+};
 
 const faqs: Record<string, Faq[]> = {
   home: [
@@ -46,6 +50,36 @@ const faqs: Record<string, Faq[]> = {
       question: "What does the best SEO expert do differently?",
       answer:
         "A good SEO expert fixes the fundamentals in order: Google Business Profile, service and area pages, citations, reviews and internal linking, then reports real movement. No stuffing, no fake reviews, nothing Google could penalise.",
+    },
+    {
+      question: "How do I choose an SEO company in the West Midlands?",
+      answer:
+        "Look for a clear process, honest reporting and no ranking guarantees: a proper audit first, then Google Business Profile, service and town pages, citations and reviews worked in order. We start with a free review so you can judge the plan before committing.",
+      link: { href: "/local-seo-west-midlands", label: "SEO company in the West Midlands" },
+    },
+    {
+      question: "What do local SEO services in Manchester include?",
+      answer:
+        "They should cover your Google Business Profile, Manchester service and area pages, local citations, review generation and internal linking, with reporting on calls and enquiries rather than vanity traffic. The exact scope depends on your category and competition, which we assess in a free review.",
+      link: { href: "/local-seo-manchester", label: "local SEO services in Manchester" },
+    },
+    {
+      question: "How does my business show up for near me SEO searches in Glasgow?",
+      answer:
+        "Near me results are driven by proximity, relevance and prominence: a complete Google Business Profile in the right category, Glasgow-focused pages, consistent listings and genuine reviews. We build those signals neighbourhood by neighbourhood so nearby customers find you first.",
+      link: { href: "/local-seo-glasgow", label: "SEO agency in Glasgow for near me searches" },
+    },
+    {
+      question: "Is there an SEO company for Sutton Coldfield businesses?",
+      answer:
+        "Yes — Sutton Coldfield is competitive enough to deserve its own local plan rather than being folded into Birmingham. We optimise your profile, town pages and citations specifically for Sutton Coldfield searches, then expand into neighbouring areas once the home town is strong.",
+      link: { href: "/local-seo-sutton-coldfield", label: "SEO company in Sutton Coldfield" },
+    },
+    {
+      question: "What does a digital marketing consultant in Tameside do?",
+      answer:
+        "A consultant audits your Google presence, maps the Tameside searches worth winning, and directs the fixes — profile, pages, citations, reviews and content — whether we run the work or your team does. You get a clear order of priorities and honest progress reporting, with no guaranteed positions.",
+      link: { href: "/local-seo-tameside", label: "digital marketing consultant in Tameside" },
     },
   ],
   "google-business-profile-optimization": [
