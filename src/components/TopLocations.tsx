@@ -12,12 +12,12 @@ const topLocations = [
     detail: "Jewellery Quarter · Digbeth · Edgbaston · Solihull",
   },
   {
-    label: "Local SEO Manchester",
+    label: "Local SEO Services Manchester",
     href: "/local-seo-manchester",
     detail: "City Centre · Salford · Didsbury · Stockport",
   },
   {
-    label: "Local SEO Glasgow",
+    label: "SEO Agency Glasgow",
     href: "/local-seo-glasgow",
     detail: "West End · Southside · City Centre · Scotland",
   },
@@ -32,7 +32,7 @@ const topLocations = [
     detail: "City Centre · Headingley · Horsforth · Roundhay",
   },
   {
-    label: "SEO West Midlands",
+    label: "SEO Company West Midlands",
     href: "/local-seo-west-midlands",
     detail: "Birmingham · Wolverhampton · Coventry · Dudley",
   },
@@ -109,12 +109,16 @@ export default function TopLocations() {
           ))}
         </div>
         <p className="mx-auto mt-10 max-w-3xl text-center text-sm leading-relaxed text-text-muted">
-          Searching for an SEO consultant near you? Start with{" "}
-          <a href="/local-seo-birmingham" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">local SEO Birmingham</a>
+          Searching for an SEO consultant near you? Start with our{" "}
+          <a href="/local-seo-west-midlands" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO company in the West Midlands</a>
+          ,{" "}
+          <a href="/local-seo-manchester" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">local SEO services in Manchester</a>
+          , an{" "}
+          <a href="/local-seo-glasgow" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO agency in Glasgow</a>
           , our{" "}
-          <a href="/local-seo-west-midlands" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO West Midlands</a>{" "}
-          programme, or an{" "}
-          <a href="/local-seo-tameside" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO consultant Tameside</a>{" "}
+          <a href="/local-seo-sutton-coldfield" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO company in Sutton Coldfield</a>{" "}
+          or a{" "}
+          <a href="/local-seo-tameside" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">digital marketing consultant in Tameside</a>{" "}
           plan — each built around Google Maps, reviews and the searches your
           customers actually make.
         </p>

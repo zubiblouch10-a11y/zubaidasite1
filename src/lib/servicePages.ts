@@ -94,7 +94,7 @@ export const servicePages: ServicePageData[] = [
       link: {
         lead: "See our biggest regional programme on our",
         href: "/local-seo-west-midlands",
-        anchor: "SEO West Midlands page",
+        anchor: "SEO company in the West Midlands",
       },
     },
     {

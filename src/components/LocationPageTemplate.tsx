@@ -26,14 +26,14 @@ const Contact = dynamic(() => import("./Contact"));
 export default function LocationPageTemplate({ location }: { location: LocationPage }) {
   const keywordAnchors: Record<string, string> = {
     "local-seo-birmingham": "Local SEO Birmingham",
-    "local-seo-west-midlands": "SEO West Midlands",
+    "local-seo-west-midlands": "SEO Company West Midlands",
     "local-seo-manchester": "Local SEO Services Manchester",
     "local-seo-tameside": "SEO Consultant Tameside",
     "local-seo-glasgow": "SEO Agency Glasgow",
     "local-seo-leeds": "Local SEO Leeds",
     "local-seo-london": "SEO Agency London",
     "local-seo-walsall": "Local SEO Walsall",
-    "local-seo-sutton-coldfield": "SEO Services Sutton Coldfield",
+    "local-seo-sutton-coldfield": "SEO Company Sutton Coldfield",
     "local-seo-dubai": "SEO Agency in Dubai",
     "local-seo-uae": "Digital Marketing Agency UAE",
     "local-seo-abu-dhabi": "Local SEO Abu Dhabi",

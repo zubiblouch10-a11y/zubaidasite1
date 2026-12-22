@@ -1474,6 +1474,11 @@ const faqs: Record<string, Faq[]> = {
         "Google Business Profile optimization, area-level pages, citations, review generation and monthly reporting — tied to the towns and neighbourhoods you actually serve.",
     },
     {
+      question: "How much do local SEO services in Manchester cost?",
+      answer:
+        "It depends on your market, competition and how much work your presence needs — city-centre packs take more than quieter suburb ones. We review your current Google presence free first, then give a clear quote before you commit to anything. WhatsApp +92 313 0071224 to start.",
+    },
+    {
       question: "Can a Manchester firm also win seo tameside searches?",
       answer:
         "Yes, with honest service areas and town-level signals. Tameside has its own local pack, so we treat it as its own market rather than an afterthought.",
@@ -1722,6 +1727,11 @@ const faqs: Record<string, Faq[]> = {
         "You get audit, direction and honest reporting without agency layers — and managed help if you would rather hand the work over.",
     },
     {
+      question: "What does a digital marketing consultant in Tameside do?",
+      answer:
+        "Connects the pieces in the right order: Google Business Profile and town-level local SEO first, then social content and a clear booking path, with monthly reporting on rankings, calls and enquiries across Ashton-under-Lyne, Hyde, Stalybridge, Denton and the rest of the borough.",
+    },
+    {
       question: "Which Tameside towns should I target first?",
       answer:
         "The towns where you already win work and where competition is lightest. We map that with you before building pages or citations.",
@@ -1774,6 +1784,11 @@ const faqs: Record<string, Faq[]> = {
         "If nobody in-house can do the work, a managed service fits. If you have staff but need direction, a consultant-style audit and plan is enough. We offer both and will say which suits you after a free review.",
     },
     {
+      question: "How do I choose an SEO company in the West Midlands?",
+      answer:
+        "Ask whether they work town by town, what happens each month, and whether they guarantee rankings — an honest provider explains the work and the reporting, and never promises a position or a date. Zubaida Digital starts with a free review of your current Google presence across your West Midlands towns.",
+    },
+    {
       question: "Do town searches like seo tamworth need separate pages?",
       answer:
         "Where a town brings real enquiries, a dedicated page and honest service areas help Google connect you to that town. We prioritise towns by demand, not by volume of pages.",
@@ -1824,6 +1839,11 @@ const faqs: Record<string, Faq[]> = {
       question: "Is Sutton Coldfield separate from Birmingham in local search?",
       answer:
         "Yes — Google answers around the searcher, so the town has its own pack. A profile pinned to Sutton Coldfield with local proof competes there directly.",
+    },
+    {
+      question: "Do you offer local SEO services in Sutton Coldfield?",
+      answer:
+        "Yes — Google Business Profile optimization, town-level pages for Four Oaks, Mere Green, Boldmere and Wylde Green, citations and review management, reported monthly. Message us on WhatsApp at +92 313 0071224 for a free review of your current listing.",
     },
     {
       question: "What does an seo agency sutton coldfield engagement include?",
