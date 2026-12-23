@@ -63,8 +63,8 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
           heading="Local SEO in Our Top Markets"
           links={[
             { label: "Local SEO Birmingham", href: "/local-seo-birmingham" },
-            { label: "Local SEO Manchester", href: "/local-seo-manchester" },
-            { label: "Local SEO Glasgow", href: "/local-seo-glasgow" },
+            { label: "Local SEO Services Manchester", href: "/local-seo-manchester" },
+            { label: "Near Me SEO Glasgow", href: "/local-seo-glasgow" },
             { label: "Local SEO Leeds", href: "/local-seo-leeds" },
             { label: "Local SEO London", href: "/local-seo-london" },
             { label: "Local SEO Dubai", href: "/local-seo-dubai" },
@@ -73,7 +73,7 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
             { label: "SEO West Midlands", href: "/local-seo-west-midlands" },
             { label: "SEO Consultant Tameside", href: "/local-seo-tameside" },
             { label: "Local SEO Walsall", href: "/local-seo-walsall" },
-            { label: "SEO Services Sutton Coldfield", href: "/local-seo-sutton-coldfield" },
+            { label: "SEO Company Sutton Coldfield", href: "/local-seo-sutton-coldfield" },
             { label: "Local SEO Sharjah", href: "/local-seo-sharjah" },
             { label: "Local SEO Abu Dhabi", href: "/local-seo-abu-dhabi" },
             { label: "Local SEO UK", href: "/local-seo-uk" },

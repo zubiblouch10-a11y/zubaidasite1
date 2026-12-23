@@ -110,13 +110,13 @@ export default function TopLocations() {
         </div>
         <p className="mx-auto mt-10 max-w-3xl text-center text-sm leading-relaxed text-text-muted">
           Searching for an SEO consultant near you? Start with our{" "}
-          <a href="/local-seo-west-midlands" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO company in the West Midlands</a>
+          <a href="/local-seo-west-midlands" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO company West Midlands</a>
           ,{" "}
-          <a href="/local-seo-manchester" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">local SEO services in Manchester</a>
-          , an{" "}
-          <a href="/local-seo-glasgow" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO agency in Glasgow</a>
+          <a href="/local-seo-manchester" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">local SEO services Manchester</a>
           , our{" "}
-          <a href="/local-seo-sutton-coldfield" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO company in Sutton Coldfield</a>{" "}
+          <a href="/local-seo-glasgow" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">near me SEO Glasgow</a>
+          , our{" "}
+          <a href="/local-seo-sutton-coldfield" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">SEO company Sutton Coldfield</a>{" "}
           or a{" "}
           <a href="/local-seo-tameside" className="font-semibold text-[var(--color-neon-blue)] underline-offset-4 hover:underline">digital marketing consultant in Tameside</a>{" "}
           plan — each built around Google Maps, reviews and the searches your

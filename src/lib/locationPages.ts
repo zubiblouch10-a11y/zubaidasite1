@@ -261,7 +261,7 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Glasgow",
     region: "Glasgow, United Kingdom",
-    metaTitle: "SEO Agency Glasgow | Local SEO Glasgow Near Me | Zubaida Digital",
+    metaTitle: "SEO Agency Glasgow | Near Me SEO Glasgow | Zubaida Digital",
     metaDescription:
       "SEO agency in Glasgow for near me searches — Zubaida Digital helps businesses in the West End, Southside, East End and across Scotland rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in Glasgow, United Kingdom",
@@ -432,7 +432,7 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "West Midlands",
     region: "West Midlands, United Kingdom",
-    metaTitle: "SEO Company West Midlands | SEO Consultant West Midlands | Zubaida Digital",
+    metaTitle: "SEO West Midlands | SEO Company West Midlands | Zubaida Digital",
     metaDescription:
       "SEO company in the West Midlands — Zubaida Digital helps businesses in Birmingham, Wolverhampton, Coventry, Dudley, Walsall and Sutton Coldfield rank in Google Maps and local search with Google Business Profile optimization.",
     h1: "Local SEO Expert in the West Midlands, United Kingdom",
