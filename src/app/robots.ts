@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { siteUrl } from "@/lib/site";
 
 // AI search crawlers are explicitly allowed so the agency can be cited by
-// ChatGPT, Claude, Perplexity and Google AI Overviews. /admin stays private.
+// ChatGPT, Claude, Perplexity, Meta AI and Google AI Overviews. /admin stays private.
 const aiBots = [
   "GPTBot",
   "ChatGPT-User",
@@ -13,6 +13,10 @@ const aiBots = [
   "Perplexity-User",
   "Google-Extended",
   "Applebot-Extended",
+  "Claude-SearchBot",
+  "Meta-ExternalAgent",
+  "Amazonbot",
+  "cohere-ai",
   "CCBot",
 ];
 

@@ -5,7 +5,7 @@ export const siteUrl =
     : "https://zubaidaambreen.com");
 
 // Bump when page content changes so the sitemap <lastmod> stays truthful.
-export const contentLastModified = new Date("2026-12-16");
+export const contentLastModified = new Date("2026-12-22");
 
 export const ogImage = {
   url: "/opengraph-image",

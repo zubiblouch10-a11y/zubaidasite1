@@ -5,7 +5,7 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["ProfessionalService", "MarketingAgency"],
+        "@type": ["ProfessionalService", "MarketingAgency", "LocalBusiness", "Organization"],
         "@id": `${site.url}/#business`,
         name: site.name,
         legalName: site.legalName,
@@ -22,9 +22,11 @@ export default function StructuredData() {
           telephone: site.phoneHref.replace("tel:", ""),
           contactType: "customer service",
           availableLanguage: ["en", "ur"],
+          url: `https://wa.me/${site.whatsappNumber}`,
         },
         foundingDate: site.foundingDate,
-        priceRange: "$$",
+        slogan: site.tagline,
+        knowsAbout: services.map((service) => service.title),
         sameAs: socialLinks.map((s) => s.href),
         areaServed: serviceAreas.map((area) => ({
           "@type": "Place",
@@ -45,6 +47,7 @@ export default function StructuredData() {
         "@id": `${site.url}/#website`,
         url: site.url,
         name: site.name,
+        alternateName: site.legalName,
         description: site.description,
         publisher: { "@id": `${site.url}/#business` },
         inLanguage: "en",
