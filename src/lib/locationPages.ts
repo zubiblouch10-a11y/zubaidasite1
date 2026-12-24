@@ -67,9 +67,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Birmingham",
     region: "Birmingham, United Kingdom",
-    metaTitle: "Local SEO Birmingham | SEO Services Birmingham | Zubaida Digital",
+    metaTitle: "Local SEO Birmingham | SEO Services | Zubaida Digital",
     metaDescription:
-      "Local SEO Birmingham — Zubaida Digital helps businesses in Birmingham and across the West Midlands rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO Birmingham for Google Maps ranking & more calls. Free review on WhatsApp +92 313 0071224 — Zubaida Digital, serving the West Midlands.",
     h1: "Local SEO Expert in Birmingham, United Kingdom",
     intro:
       "Birmingham is the UK's second city, with one of the country's biggest small-business communities — from the Jewellery Quarter and Digbeth to Edgbaston, Solihull and Sutton Coldfield. Zubaida Digital helps Birmingham businesses get chosen on Google with optimized Business Profiles, area-level local SEO and review strategies built for the West Midlands market.",
@@ -161,9 +161,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Manchester",
     region: "Manchester, United Kingdom",
-    metaTitle: "Local SEO Services Manchester | SEO Services Manchester | Zubaida Digital",
+    metaTitle: "Local SEO Manchester | SEO Services | Zubaida Digital",
     metaDescription:
-      "Local SEO services in Manchester — Zubaida Digital helps businesses in Manchester, Salford, Stockport and Altrincham rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO services in Manchester, Salford & Stockport — Google Maps ranking that brings calls. Free review: WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in Manchester, United Kingdom",
     intro:
       "Manchester is the Northern Powerhouse — thousands of independent shops, clinics, salons, trades and professional services competing across the city center, Salford, Didsbury and Chorlton. Zubaida Digital already supports UK businesses in the motor trade and local services, and we bring that same hands-on local SEO to Manchester: optimized Google Business Profiles, borough-level keyword targeting and reviews that build real trust.",
@@ -434,7 +434,7 @@ export const locationPages: LocationPage[] = [
     region: "West Midlands, United Kingdom",
     metaTitle: "SEO West Midlands | SEO Company West Midlands | Zubaida Digital",
     metaDescription:
-      "SEO company in the West Midlands — Zubaida Digital helps businesses in Birmingham, Wolverhampton, Coventry, Dudley, Walsall and Sutton Coldfield rank in Google Maps and local search with Google Business Profile optimization.",
+      "SEO company in the West Midlands — Birmingham to Wolverhampton & Walsall, we help you rank on Google Maps. Free review: WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in the West Midlands, United Kingdom",
     intro:
       "The West Midlands is one connected economy — Birmingham at its centre, ringed by Wolverhampton, Coventry, Dudley, Walsall, West Bromwich, Solihull and Sutton Coldfield. Its customers think regionally but search locally, town by town. Zubaida Digital is the SEO consultant West Midlands businesses work with to win those searches: optimized Google Business Profiles, town-level local SEO and reviews that turn the region's searches into calls and enquiries.",
@@ -545,7 +545,7 @@ export const locationPages: LocationPage[] = [
     region: "Walsall, West Midlands, United Kingdom",
     metaTitle: "Walsall SEO | SEO Services Walsall | Zubaida Digital",
     metaDescription:
-      "Walsall SEO — Zubaida Digital helps businesses in Walsall, Bloxwich, Aldridge, Brownhills and Willenhall rank in Google Maps and local search with Google Business Profile optimization.",
+      "Walsall SEO for Google Maps ranking & more local calls — Bloxwich to Willenhall. Free review on WhatsApp +92 313 0071224, Zubaida Digital.",
     h1: "Local SEO Expert in Walsall, United Kingdom",
     intro:
       "Walsall is a proud Black Country market town — a centre of shops, trades, clinics and services for Walsall itself plus Bloxwich, Aldridge, Brownhills, Willenhall and Darlaston. Its customers search by town and choose from the Google Maps 3-pack. Zubaida Digital provides Walsall SEO that gets your business into that pack: optimized Google Business Profiles, town-level local SEO and reviews that build real local trust.",
@@ -613,9 +613,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Tameside",
     region: "Tameside, Greater Manchester, United Kingdom",
-    metaTitle: "Digital Marketing Consultant Tameside | SEO Consultant Tameside | Zubaida Digital",
+    metaTitle: "SEO Consultant Tameside | Digital Marketing | Zubaida Digital",
     metaDescription:
-      "Digital marketing consultant in Tameside for local SEO — Zubaida Digital helps businesses in Ashton-under-Lyne, Denton, Hyde, Stalybridge and across Tameside rank in Google Maps and local search with Google Business Profile optimization.",
+      "SEO consultant in Tameside — Ashton, Denton, Hyde & Stalybridge Google Maps ranking. Free review on WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in Tameside, Greater Manchester",
     intro:
       "Tameside is Greater Manchester's eastern borough — a chain of proud market towns including Ashton-under-Lyne, Denton, Hyde, Stalybridge, Dukinfield, Audenshaw, Droylsden and Mossley, each with its own high street and its own customers. Those customers find shops, trades, clinics, salons and services on Google, and the businesses in the Maps 3-pack take the calls. Zubaida Digital is the SEO consultant Tameside businesses work with — optimizing Google Business Profiles and building the local SEO that puts your business in front of searchers in your own town, not just somewhere in Manchester.",
@@ -702,9 +702,9 @@ export const locationPages: LocationPage[] = [
     flag: "🇬🇧",
     city: "Sutton Coldfield",
     region: "Sutton Coldfield, Birmingham, United Kingdom",
-    metaTitle: "SEO Agency Sutton Coldfield | SEO Company Sutton Coldfield | Zubaida Digital",
+    metaTitle: "SEO Agency Sutton Coldfield | Zubaida Digital",
     metaDescription:
-      "SEO agency Sutton Coldfield offering local SEO services in Sutton Coldfield — Zubaida Digital helps businesses in Four Oaks, Mere Green, Boldmere and Wylde Green rank in Google Maps and local search.",
+      "SEO company in Sutton Coldfield — Four Oaks, Mere Green & Boldmere Google Maps ranking. Free review on WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in Sutton Coldfield, United Kingdom",
     intro:
       "Sutton Coldfield is Birmingham's royal town — an affluent market of independent shops, clinics, salons, professional firms and trades across Four Oaks, Mere Green, Boldmere, Wylde Green and Streetly. Its customers search locally and expect a professional standard. Zubaida Digital is the SEO agency Sutton Coldfield businesses work with: we optimize Google Business Profiles and build the local SEO that puts your business in the town's Maps 3-pack, not lost inside generic Birmingham results.",
@@ -837,7 +837,7 @@ export const locationPages: LocationPage[] = [
     region: "Dubai, Abu Dhabi, Sharjah & across the UAE",
     metaTitle: "Local SEO Expert in the UAE | Zubaida Digital",
     metaDescription:
-      "Local SEO expert in United Arab Emirates — Zubaida Digital helps local businesses rank in Google Maps and local search with Google Business Profile optimization.",
+      "Local SEO expert in the UAE — Dubai, Abu Dhabi & Sharjah Google Maps ranking. Free consultation on WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in Dubai, Abu Dhabi, Sharjah & across the UAE",
     intro:
       "The United Arab Emirates is one of the fastest-moving business markets in the world — and Zubaida Digital already works with UAE businesses in transport, tourism and local services. From Dubai and Abu Dhabi to Sharjah and the Northern Emirates, we help companies optimize their Google Business Profile, rank in local search and turn the UAE's bilingual, mobile-first customers into calls and bookings.",
@@ -921,7 +921,7 @@ export const locationPages: LocationPage[] = [
     region: "Dubai, United Arab Emirates",
     metaTitle: "Local SEO Expert in Dubai, UAE | Zubaida Digital",
     metaDescription:
-      "Get found by customers searching in Dubai. Local SEO, GMB optimization and digital marketing for UAE businesses from Zubaida Digital.",
+      "Local SEO in Dubai that gets you found on Google Maps — GMB optimization by Zubaida Digital. Free consultation: WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in Dubai, UAE",
     intro:
       "Dubai's business landscape moves fast, and so does the competition for visibility on Google Maps and local search. Zubaida Digital works with businesses across Dubai to sharpen their Google Business Profile, strengthen local search rankings, and connect with customers actively searching for their services in the UAE. From car lift and transport companies to salons, clinics, car detailing studios and e-commerce brands, we turn Dubai searches into calls, bookings and sales.",
@@ -1125,7 +1125,7 @@ export const locationPages: LocationPage[] = [
     region: "New York, Los Angeles, Chicago & nationwide",
     metaTitle: "Local SEO Expert in the USA | Zubaida Digital",
     metaDescription:
-      "Rank in Google Maps and local search across the USA. Google Business Profile optimization and local SEO for American businesses by Zubaida Digital.",
+      "Local SEO across the USA — Google Maps ranking & GMB optimization by Zubaida Digital. Free consultation on WhatsApp +92 313 0071224.",
     h1: "Local SEO Expert in the United States",
     intro:
       "The United States is the biggest local search market in the world — billions of 'near me' searches every month, and fierce competition for the Google Maps 3-pack in every city. Zubaida Digital helps US businesses optimize their Google Business Profile, build genuine local SEO authority, and turn local searches into calls, bookings and sales. We work fully online with businesses in New York, Los Angeles, Chicago, Houston and every state in between, so distance and time zones never get in the way.",

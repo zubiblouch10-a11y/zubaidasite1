@@ -118,7 +118,9 @@ export default function LocationPageTemplate({ location }: { location: LocationP
         <Contact />
       </main>
       <Footer />
-      <WhatsAppFloat />
+      <WhatsAppFloat
+        message={`Hi Zubaida Digital, I'd like to talk about local SEO for my business in ${location.city}.`}
+      />
     </>
   );
 }

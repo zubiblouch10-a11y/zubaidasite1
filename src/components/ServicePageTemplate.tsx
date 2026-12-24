@@ -84,7 +84,9 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
         <Contact />
       </main>
       <Footer />
-      <WhatsAppFloat />
+      <WhatsAppFloat
+        message={`Hi Zubaida Digital, I'd like to talk about ${service.title.toLowerCase()} for my business.`}
+      />
     </>
   );
 }

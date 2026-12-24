@@ -4,7 +4,7 @@ import { SocialIcon, WhatsAppIcon } from "./Icons";
 
 export default function Footer() {
   return (
-    <footer className="relative border-t border-border pt-16 pb-8">
+    <footer className="relative border-t border-border pt-16 pb-28 sm:pb-8">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4">
           <div>
@@ -34,7 +34,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={social.name}
-                  className="glass flex h-9 w-9 items-center justify-center rounded-full text-text-muted transition hover:-translate-y-1 hover:text-[var(--color-neon-blue)]"
+                  className="glass flex h-11 w-11 items-center justify-center rounded-full text-text-muted transition hover:-translate-y-1 hover:text-[var(--color-neon-blue)]"
                 >
                   <SocialIcon name={social.icon} className="h-4 w-4" />
                 </a>

@@ -1,10 +1,10 @@
 import { site, waLink } from "@/lib/site";
 import { WhatsAppIcon } from "./Icons";
 
-export default function WhatsAppFloat() {
+export default function WhatsAppFloat({ message }: { message?: string }) {
   return (
     <a
-      href={waLink(`Hi ${site.name}, I have a quick question.`)}
+      href={waLink(message ?? `Hi ${site.name}, I have a quick question.`)}
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat on WhatsApp"
