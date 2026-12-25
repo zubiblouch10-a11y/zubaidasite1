@@ -6,7 +6,7 @@ import { site, waLink } from "@/lib/site";
 const trustPoints = [
   "Google Maps 3-Pack Ranking",
   "Local & Global Lead Generation",
-  "UK · UAE · Saudi Arabia · Pakistan",
+  "UK · UAE · USA · Ireland",
 ];
 
 export default function Hero() {
@@ -31,18 +31,16 @@ export default function Hero() {
           </div>
 
           <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
-            Local SEO &amp;{" "}
-            <span className="text-gradient">Digital Marketing</span> That
-            Dominates Google Local Search
+            Local SEO &amp; Google Business Profile Services for{" "}
+            <span className="text-gradient">UK, UAE &amp; USA</span> Businesses
           </h1>
 
           <QuickAnswer>
-            Zubaida Digital is a local SEO and digital marketing agency
-            helping businesses in the UK, UAE, Saudi Arabia, USA, Canada and
-            Pakistan win the Google Maps 3-pack, rank higher in local search
-            and generate qualified leads through Google Business Profile
-            optimization, local SEO and social media marketing. WhatsApp
-            +92 313 0071224 for a free consultation.
+            Zubaida Digital is a remote Local SEO and Google Maps agency
+            for businesses in the UK, UAE, USA and Ireland. We improve
+            Google Business Profiles, service and area pages, citations and
+            genuine reviews so nearby customers find and contact you.
+            WhatsApp +92 313 0071224 for a free GBP audit.
           </QuickAnswer>
 
           <ul className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-x-6">

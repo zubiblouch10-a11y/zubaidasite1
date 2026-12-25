@@ -19,7 +19,7 @@ export const site = {
   legalName: "Zubaida Digital Marketing",
   tagline: "Digital Marketing Specialist & Local SEO Agency",
   description:
-    "Zubaida Digital helps businesses dominate Google Local Search with Google Business Profile optimization, Local SEO, social media marketing, and e-commerce growth, leading with the UK and UAE and also serving Saudi Arabia, the USA, Canada, and Pakistan. Online only; WhatsApp +92 313 0071224.",
+    "Zubaida Digital helps businesses dominate Google Local Search with Google Business Profile optimization, Local SEO, social media marketing, and e-commerce growth, for UK, UAE, USA and Ireland businesses. Online only; WhatsApp +92 313 0071224.",
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   phoneDisplay: "0313 0071224",
@@ -123,7 +123,6 @@ export const serviceAreas: ServiceArea[] = [
   { country: "Netherlands", detail: "Amsterdam · Rotterdam · Utrecht · Eindhoven · The Hague · Groningen", flag: "🇳🇱", slug: "local-seo-netherlands" },
   { country: "Australia", detail: "Sydney · Melbourne · Brisbane · Perth · Adelaide · Gold Coast · Canberra · Hobart", flag: "🇦🇺", slug: "local-seo-australia" },
   { country: "New Zealand", detail: "Auckland · Wellington · Christchurch · Hamilton · Tauranga · Dunedin · Palmerston North", flag: "🇳🇿", slug: "local-seo-new-zealand" },
-  { country: "Pakistan", detail: "Karachi · Lahore · Islamabad · Rawalpindi · Faisalabad · Multan · Peshawar · Hyderabad · Sialkot · Gujranwala · Quetta · Bahawalpur · Sukkur · Abbottabad · Mardan · Rahim Yar Khan · Sheikhupura · Larkana · Kasur · Dera Ghazi Khan", flag: "🇵🇰", slug: "local-seo-pakistan" },
 ];
 
 export type SocialLink = {
@@ -155,7 +154,8 @@ export const socialLinks: SocialLink[] = [
 
 export const navLinks = [
   { label: "Services", href: "/#services" },
-  { label: "Our Work", href: "/#work" },
+  { label: "Portfolio", href: "/portfolio" },
+  { label: "Industries", href: "/local-seo-auto-detailing" },
   { label: "About", href: "/#about" },
   { label: "Locations", href: "/#locations" },
   { label: "Contact", href: "/#contact" },

@@ -14,7 +14,7 @@ const faqs: Record<string, Faq[]> = {
     {
       question: "Which areas does Zubaida Digital serve?",
       answer:
-        "We lead with the UK and the UAE, and also work with businesses in Saudi Arabia, the USA, Canada, Australia, New Zealand, Ireland, Germany, the Netherlands, Singapore and Pakistan (including Karachi, Lahore and Islamabad). All work is done online, so your business can be in any city in these markets. WhatsApp +92 313 0071224 for a free consultation.",
+        "Our main markets are the UK, UAE, USA and Ireland, and we also work online with businesses in Saudi Arabia and Canada. All work is done online, so your business can be in any city in these markets. WhatsApp +92 313 0071224 for a free consultation.",
     },
     {
       question: "How can local SEO help my business get more customers?",
@@ -35,51 +35,6 @@ const faqs: Record<string, Faq[]> = {
       question: "How do I get started with Zubaida Digital?",
       answer:
         "Message us on WhatsApp at 0313 0071224 or book a free consultation on our booking page. We will look at your current Google presence and tell you exactly what to fix first.",
-    },
-    {
-      question: "Who is the best SEO consultant for a local business?",
-      answer:
-        "The best SEO consultant for a local business is one who works on Google Maps ranking, reviews and city searches — not just blog traffic. Zubaida Digital specialises in exactly that for UK and UAE businesses, with a free review first and no ranking guarantees. WhatsApp +92 313 0071224 to start.",
-    },
-    {
-      question: "How do I find an SEO consultant near me?",
-      answer:
-        "Search for your city plus SEO, then check whether the consultant shows local work, reviews and a clear process. We work online with businesses across the UK and UAE — Birmingham, the West Midlands, Tameside, London, Dubai and beyond — so near you means your market, handled town by town.",
-    },
-    {
-      question: "What does the best SEO expert do differently?",
-      answer:
-        "A good SEO expert fixes the fundamentals in order: Google Business Profile, service and area pages, citations, reviews and internal linking, then reports real movement. No stuffing, no fake reviews, nothing Google could penalise.",
-    },
-    {
-      question: "How do I choose an SEO company in the West Midlands?",
-      answer:
-        "Look for a clear process, honest reporting and no ranking guarantees: a proper audit first, then Google Business Profile, service and town pages, citations and reviews worked in order. We start with a free review so you can judge the plan before committing.",
-      link: { href: "/local-seo-west-midlands", label: "SEO company in the West Midlands" },
-    },
-    {
-      question: "What do local SEO services in Manchester include?",
-      answer:
-        "They should cover your Google Business Profile, Manchester service and area pages, local citations, review generation and internal linking, with reporting on calls and enquiries rather than vanity traffic. The exact scope depends on your category and competition, which we assess in a free review.",
-      link: { href: "/local-seo-manchester", label: "local SEO services in Manchester" },
-    },
-    {
-      question: "How does my business show up for near me SEO searches in Glasgow?",
-      answer:
-        "Near me results are driven by proximity, relevance and prominence: a complete Google Business Profile in the right category, Glasgow-focused pages, consistent listings and genuine reviews. We build those signals neighbourhood by neighbourhood so nearby customers find you first.",
-      link: { href: "/local-seo-glasgow", label: "SEO agency in Glasgow for near me searches" },
-    },
-    {
-      question: "Is there an SEO company for Sutton Coldfield businesses?",
-      answer:
-        "Yes — Sutton Coldfield is competitive enough to deserve its own local plan rather than being folded into Birmingham. We optimise your profile, town pages and citations specifically for Sutton Coldfield searches, then expand into neighbouring areas once the home town is strong.",
-      link: { href: "/local-seo-sutton-coldfield", label: "SEO company in Sutton Coldfield" },
-    },
-    {
-      question: "What does a digital marketing consultant in Tameside do?",
-      answer:
-        "A consultant audits your Google presence, maps the Tameside searches worth winning, and directs the fixes — profile, pages, citations, reviews and content — whether we run the work or your team does. You get a clear order of priorities and honest progress reporting, with no guaranteed positions.",
-      link: { href: "/local-seo-tameside", label: "digital marketing consultant in Tameside" },
     },
   ],
   "google-business-profile-optimization": [
@@ -107,11 +62,6 @@ const faqs: Record<string, Faq[]> = {
       question: "What is on a Google Business Profile optimization checklist?",
       answer:
         "Correct primary and secondary categories, services with real coverage areas, accurate hours and attributes, a keyword-aware description, real photos, regular posts, Q&A, review generation and responses, and consistent name, address and phone details across the web. We work through the full checklist for you.",
-    },
-    {
-      question: "What drives google business profile optimization cost?",
-      answer:
-        "Your market's competition and your profile's current state. We quote clearly after a free review, before you commit.",
     },
     {
       question: "Can you just audit my profile against the checklist?",
@@ -154,16 +104,6 @@ const faqs: Record<string, Faq[]> = {
       question: "What do local seo services uk packages include?",
       answer:
         "Profile optimization, local pages, citations, review systems and monthly reporting, scoped to your markets.",
-    },
-    {
-      question: "Who is the best SEO expert near me for local ranking?",
-      answer:
-        "Look for an SEO expert who can show Maps and city-search work in markets like yours. We run local programmes across the UK and UAE — Birmingham, West Midlands, Tameside, London and Dubai included — starting with a free review on WhatsApp +92 313 0071224.",
-    },
-    {
-      question: "How much does an SEO consultant near me cost?",
-      answer:
-        "It depends on your market and competition. We quote clearly after a free review of your Google presence, before you commit — no lock-in pitch and no ranking guarantees.",
     },
   ],
   "social-media-marketing": [
