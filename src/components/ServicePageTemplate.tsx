@@ -1,4 +1,5 @@
 import dynamic from "next/dynamic";
+import { FactsTable, entityFactRows } from "./AiVisibilityBlocks";
 import FaqSection from "./FaqSection";
 import Footer from "./Footer";
 import Header from "./Header";
@@ -29,6 +30,10 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
       <Header />
       <main className="flex-1">
         <ServiceHero service={service} />
+        <FactsTable
+          heading={`${service.title} at a Glance`}
+          rows={entityFactRows({ label: "Service", value: service.title })}
+        />
         {service.extraSections?.map((section) => (
           <section key={section.title} className="relative py-16 sm:py-20">
             <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">

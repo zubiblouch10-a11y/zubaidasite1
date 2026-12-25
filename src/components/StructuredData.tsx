@@ -5,7 +5,9 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["ProfessionalService", "MarketingAgency", "LocalBusiness", "Organization"],
+        // Online-only agency with no walk-in address: ProfessionalService +
+        // Organization, deliberately not LocalBusiness (no address/hours).
+        "@type": ["ProfessionalService", "Organization"],
         "@id": `${site.url}/#business`,
         name: site.name,
         legalName: site.legalName,

@@ -5,7 +5,7 @@ export const siteUrl =
     : "https://zubaidaambreen.com");
 
 // Bump when page content changes so the sitemap <lastmod> stays truthful.
-export const contentLastModified = new Date("2026-12-24");
+export const contentLastModified = new Date("2026-12-25");
 
 export const ogImage = {
   url: "/opengraph-image",
@@ -19,7 +19,7 @@ export const site = {
   legalName: "Zubaida Digital Marketing",
   tagline: "Digital Marketing Specialist & Local SEO Agency",
   description:
-    "Zubaida Digital helps businesses dominate Google Local Search with Google Business Profile optimization, Local SEO, social media marketing, and e-commerce growth across the UK, USA, Canada, UAE, Saudi Arabia, and Pakistan.",
+    "Zubaida Digital helps businesses dominate Google Local Search with Google Business Profile optimization, Local SEO, social media marketing, and e-commerce growth, leading with the UK and UAE and also serving Saudi Arabia, the USA, Canada, and Pakistan. Online only; WhatsApp +92 313 0071224.",
   url: siteUrl,
   logo: `${siteUrl}/logo.png`,
   phoneDisplay: "0313 0071224",
@@ -52,7 +52,7 @@ export const services: Service[] = [
     title: "Google Business Profile (GMB) Optimization",
     description:
       "Rank in the Google Maps 3-pack and dominate local search results so nearby customers find and call you first.",
-    metric: "Top 3 Maps Ranking",
+    metric: "Maps 3-Pack Focus",
     icon: "map-pin",
   },
   {
@@ -88,7 +88,7 @@ export const services: Service[] = [
     title: "Content Marketing & Online Reputation Management",
     description:
       "Consistent, on-brand content plus review and reputation management that keeps your business trusted online.",
-    metric: "5-Star Trust Signals",
+    metric: "Review & Trust Signals",
     icon: "star",
   },
   {

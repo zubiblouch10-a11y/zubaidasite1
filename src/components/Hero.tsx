@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { QuickAnswer } from "./AiVisibilityBlocks";
 import { ArrowRightIcon, CheckIcon, WhatsAppIcon } from "./Icons";
 import { site, waLink } from "@/lib/site";
 
@@ -35,14 +36,14 @@ export default function Hero() {
             Dominates Google Local Search
           </h1>
 
-          <p className="mt-6 max-w-xl text-base leading-relaxed text-text-muted sm:text-lg">
+          <QuickAnswer>
             Zubaida Digital is a local SEO and digital marketing agency
             helping businesses in the UK, UAE, Saudi Arabia, USA, Canada and
             Pakistan win the Google Maps 3-pack, rank higher in local search
             and generate qualified leads through Google Business Profile
             optimization, local SEO and social media marketing. WhatsApp
             +92 313 0071224 for a free consultation.
-          </p>
+          </QuickAnswer>
 
           <ul className="mt-6 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:gap-x-6">
             {trustPoints.map((point) => (
@@ -98,7 +99,7 @@ export default function Hero() {
               <div className="flex items-center justify-between border-b border-border pb-4">
                 <div>
                   <p className="text-xs uppercase tracking-widest text-text-muted">
-                    Local Search Performance
+                    Agency Facts
                   </p>
                   <p className="font-display text-lg font-bold">Zubaida Digital</p>
                 </div>
@@ -115,10 +116,10 @@ export default function Hero() {
 
               <div className="mt-6 grid grid-cols-2 gap-4">
                 {[
-                  { label: "Maps Ranking", value: "#1", sub: "Top 3-Pack" },
-                  { label: "Profile Views", value: "+184%", sub: "Last 90 days" },
-                  { label: "Local Calls", value: "+92%", sub: "Month over month" },
-                  { label: "Avg. Rating", value: "4.9★", sub: "Verified reviews" },
+                  { label: "Lead Markets", value: "UK · UAE", sub: "UK and Emirates first" },
+                  { label: "Core Services", value: "6", sub: "SEO, GMB, social & more" },
+                  { label: "Delivery", value: "Online", sub: "No walk-in office" },
+                  { label: "Consultation", value: "Free", sub: "WhatsApp +92 313 0071224" },
                 ].map((stat) => (
                   <div
                     key={stat.label}
@@ -133,17 +134,9 @@ export default function Hero() {
                 ))}
               </div>
 
-              <div className="mt-6 flex items-end gap-1.5">
-                {[38, 55, 44, 70, 62, 84, 95].map((h, i) => (
-                  <div
-                    key={i}
-                    className="flex-1 rounded-t-md bg-gradient-to-t from-[var(--color-neon-blue)] to-[var(--color-neon-purple)] opacity-80"
-                    style={{ height: `${h}px` }}
-                  />
-                ))}
-              </div>
-              <p className="mt-2 text-center text-[11px] text-text-muted">
-                Weekly Local Search Visibility Growth
+              <p className="mt-6 text-center text-[11px] text-text-muted">
+                Phone {site.phoneDisplay} / {site.phoneDisplay2} · Safe SEO
+                only, no ranking guarantees
               </p>
             </div>
 
@@ -152,8 +145,8 @@ export default function Hero() {
                 <CheckIcon className="h-4 w-4" />
               </span>
               <div>
-                <p className="text-xs font-semibold">GMB Verified</p>
-                <p className="text-[11px] text-text-muted">Optimization Live</p>
+                <p className="text-xs font-semibold">UK &amp; UAE Lead</p>
+                <p className="text-[11px] text-text-muted">Online delivery</p>
               </div>
             </div>
           </div>

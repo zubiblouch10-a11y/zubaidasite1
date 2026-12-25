@@ -1,3 +1,4 @@
+import { QuickAnswer } from "./AiVisibilityBlocks";
 import { CheckIcon, WhatsAppIcon, ServiceIcon } from "./Icons";
 import type { ServicePageData } from "@/lib/servicePages";
 import { site, waLink } from "@/lib/site";
@@ -32,12 +33,10 @@ export default function ServiceHero({ service }: { service: ServicePageData }) {
             <span className="text-gradient">{service.h1}</span>
           </h1>
 
+          <QuickAnswer>{service.aiSummary}</QuickAnswer>
+
           <p className="mt-6 max-w-xl text-base leading-relaxed text-text-muted sm:text-lg">
             {service.intro}
-          </p>
-
-          <p className="glass mt-6 max-w-xl rounded-2xl px-5 py-4 text-sm leading-relaxed text-text-muted">
-            {service.aiSummary}
           </p>
 
           <ul className="mt-6 flex flex-col gap-2.5">

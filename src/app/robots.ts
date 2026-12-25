@@ -18,6 +18,11 @@ const aiBots = [
   "Amazonbot",
   "cohere-ai",
   "CCBot",
+  "anthropic-ai",
+  "Claude-Web",
+  "Applebot",
+  "Meta-ExternalFetcher",
+  "DuckAssistBot",
 ];
 
 export default function robots(): MetadataRoute.Robots {
