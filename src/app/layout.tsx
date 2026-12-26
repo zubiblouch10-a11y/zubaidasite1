@@ -16,9 +16,9 @@ const displayFont = Space_Grotesk({
   subsets: ["latin"],
 });
 
-const title = "Zubaida Digital | Local SEO & Google Maps Agency (UK, UAE & USA)";
+const title = "Zubaida Digital | Local SEO & Google Maps Agency (UK, UAE, USA & Ireland)";
 const description =
-  "Zubaida Digital is a remote Local SEO and Google Business Profile agency for UK, UAE and USA businesses. WhatsApp +92 313 0071224 for a free GBP audit.";
+  "Zubaida Digital is a remote Local SEO and Google Business Profile agency for UK, UAE, USA and Ireland businesses. WhatsApp +92 313 0071224 for a free GBP audit.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

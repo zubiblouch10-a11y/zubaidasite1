@@ -1828,8 +1828,10 @@ export function getLocationPage(slug: string): LocationPage | undefined {
   return locationPages.find((location) => location.slug === slug);
 }
 
+const pakistanSlugs = new Set(["local-seo-pakistan","local-seo-karachi","local-seo-lahore","local-seo-islamabad","local-seo-rawalpindi","local-seo-faisalabad","local-seo-multan","local-seo-peshawar","local-seo-hyderabad-pakistan","local-seo-sialkot","local-seo-gujranwala","local-seo-quetta"]);
 export function locationMetadata(location: LocationPage): Metadata {
   return {
+    ...(pakistanSlugs.has(location.slug) ? { robots: { index: false, follow: true } } : {}),
     title: { absolute: location.metaTitle },
     description: location.metaDescription,
     alternates: {

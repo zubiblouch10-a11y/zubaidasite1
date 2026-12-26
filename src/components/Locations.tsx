@@ -1,14 +1,12 @@
 import { serviceAreas } from "@/lib/site";
-import { locationChildren, locationPages } from "@/lib/locationPages";
 import Reveal from "./Reveal";
 
-const cityLinks = Object.values(locationChildren)
-  .flat()
-  .filter((slug, i, arr) => arr.indexOf(slug) === i)
-  .map((slug) => ({
-    slug,
-    city: locationPages.find((page) => page.slug === slug)?.city ?? slug,
-  }));
+const cityLinks = [
+  { slug: "local-seo-uk", city: "United Kingdom" },
+  { slug: "local-seo-uae", city: "UAE" },
+  { slug: "local-seo-usa", city: "USA" },
+  { slug: "local-seo-ireland", city: "Ireland" },
+];
 
 export default function Locations() {
   return (
@@ -18,11 +16,11 @@ export default function Locations() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--color-neon-blue)]">
-            Global Presence
+            Our Markets
           </span>
           <h2 className="font-display mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
             Serving Businesses{" "}
-            <span className="text-gradient">Across the World</span>
+            <span className="text-gradient">UK, UAE, USA & Ireland</span>
           </h2>
           <p className="mt-4 text-text-muted">
             From bustling local markets to global e-commerce brands, we bring
@@ -57,7 +55,7 @@ export default function Locations() {
 
         <div className="mt-12">
           <h3 className="font-display text-center text-xl font-bold tracking-tight sm:text-2xl">
-            Local SEO Expert in <span className="text-gradient">Popular Cities</span>
+            Local SEO Expert in <span className="text-gradient">Regional Hubs</span>
           </h3>
           <ul className="mt-6 flex flex-wrap justify-center gap-3">
             {cityLinks.map(({ slug, city }) => (
@@ -66,7 +64,7 @@ export default function Locations() {
                   href={`/${slug}`}
                   className="glass inline-block rounded-full px-4 py-2 text-sm text-text-muted transition hover:border-[var(--color-neon-blue)] hover:text-[var(--color-neon-blue)]"
                 >
-                  Local SEO Expert in {city}
+                  Local SEO {city}
                 </a>
               </li>
             ))}

@@ -65,7 +65,7 @@ export default function Contact() {
               <div className="glass rounded-2xl p-4">
                 <p className="text-xs text-text-muted">Service Areas</p>
                 <p className="mt-1 text-sm font-semibold text-text">
-                  London (UK) &middot; Dubai (UAE) &middot; Saudi Arabia &middot; Pakistan
+                  UK &middot; UAE &middot; USA &middot; Ireland
                 </p>
               </div>
 

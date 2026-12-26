@@ -10,7 +10,7 @@ const points = [
   },
   {
     title: "Global Reach, Local Focus",
-    desc: "Campaigns tailored to the UK, UAE, Saudi Arabia and Pakistan markets.",
+    desc: "Campaigns tailored to the UK, UAE, USA and Ireland markets.",
   },
   {
     title: "Transparent Reporting",

@@ -32,7 +32,7 @@ export default function Hero() {
 
           <h1 className="font-display text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl lg:text-6xl">
             Local SEO &amp; Google Business Profile Services for{" "}
-            <span className="text-gradient">UK, UAE &amp; USA</span> Businesses
+            <span className="text-gradient">UK, UAE, USA &amp; Ireland</span> Businesses
           </h1>
 
           <QuickAnswer>

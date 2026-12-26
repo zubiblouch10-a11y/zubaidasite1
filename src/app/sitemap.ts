@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
-    ...locationPages.map((location) => ({
+    ...locationPages.filter((l)=>!["local-seo-pakistan","local-seo-karachi","local-seo-lahore","local-seo-islamabad","local-seo-rawalpindi","local-seo-faisalabad","local-seo-multan","local-seo-peshawar","local-seo-hyderabad-pakistan","local-seo-sialkot","local-seo-gujranwala","local-seo-quetta"].includes(l.slug)).map((location) => ({
       url: `${siteUrl}/${location.slug}`,
       lastModified,
       changeFrequency: "monthly" as const,

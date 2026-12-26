@@ -76,7 +76,7 @@ export function entityFactRows(firstRow?: FactRow): FactRow[] {
     {
       label: "Also serves",
       value:
-        "Saudi Arabia, United States, Canada, Ireland, Singapore, Germany, Netherlands, Australia, New Zealand and Pakistan",
+        "the United Kingdom, United Arab Emirates, United States and Ireland",
     },
     {
       label: "Services",
