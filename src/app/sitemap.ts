@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { locationPages } from "@/lib/locationPages";
+import { locationPages, noindexLocationSlugs } from "@/lib/locationPages";
 import { servicePages } from "@/lib/servicePages";
 import { contentLastModified, siteUrl } from "@/lib/site";
 
@@ -27,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
-    ...locationPages.filter((l)=>!["local-seo-pakistan","local-seo-karachi","local-seo-lahore","local-seo-islamabad","local-seo-rawalpindi","local-seo-faisalabad","local-seo-multan","local-seo-peshawar","local-seo-hyderabad-pakistan","local-seo-sialkot","local-seo-gujranwala","local-seo-quetta"].includes(l.slug)).map((location) => ({
+    ...locationPages.filter((l) => !noindexLocationSlugs.has(l.slug)).map((location) => ({
       url: `${siteUrl}/${location.slug}`,
       lastModified,
       changeFrequency: "monthly" as const,

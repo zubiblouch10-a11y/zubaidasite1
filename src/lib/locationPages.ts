@@ -1828,10 +1828,23 @@ export function getLocationPage(slug: string): LocationPage | undefined {
   return locationPages.find((location) => location.slug === slug);
 }
 
-const pakistanSlugs = new Set(["local-seo-pakistan","local-seo-karachi","local-seo-lahore","local-seo-islamabad","local-seo-rawalpindi","local-seo-faisalabad","local-seo-multan","local-seo-peshawar","local-seo-hyderabad-pakistan","local-seo-sialkot","local-seo-gujranwala","local-seo-quetta"]);
+// Markets are UK/UAE/USA/Ireland only (owner rule). Every Pakistan page and
+// every non-market country/city page stays reachable but noindex,follow and
+// out of the sitemap, so crawl/index focus stays on the four markets.
+export const noindexLocationSlugs = new Set([
+  "local-seo-pakistan","local-seo-karachi","local-seo-lahore","local-seo-islamabad",
+  "local-seo-rawalpindi","local-seo-faisalabad","local-seo-multan","local-seo-peshawar",
+  "local-seo-hyderabad-pakistan","local-seo-sialkot","local-seo-gujranwala","local-seo-quetta",
+  "local-seo-bahawalpur","local-seo-sukkur","local-seo-abbottabad","local-seo-mardan",
+  "local-seo-rahim-yar-khan","local-seo-sheikhupura","local-seo-larkana","local-seo-kasur",
+  "local-seo-dera-ghazi-khan",
+  "local-seo-saudi-arabia","local-seo-canada","local-seo-toronto","local-seo-vancouver",
+  "local-seo-singapore","local-seo-germany","local-seo-netherlands","local-seo-australia",
+  "local-seo-sydney","local-seo-new-zealand",
+]);
 export function locationMetadata(location: LocationPage): Metadata {
   return {
-    ...(pakistanSlugs.has(location.slug) ? { robots: { index: false, follow: true } } : {}),
+    ...(noindexLocationSlugs.has(location.slug) ? { robots: { index: false, follow: true } } : {}),
     title: { absolute: location.metaTitle },
     description: location.metaDescription,
     alternates: {

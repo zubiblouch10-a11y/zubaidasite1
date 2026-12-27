@@ -74,7 +74,7 @@ export default function ServicePageTemplate({ service }: { service: ServicePageD
             { label: "Local SEO London", href: "/local-seo-london" },
             { label: "Local SEO Dubai", href: "/local-seo-dubai" },
             { label: "Local SEO UAE", href: "/local-seo-uae" },
-            { label: "Local SEO Saudi Arabia", href: "/local-seo-saudi-arabia" },
+            { label: "Local SEO Ireland", href: "/local-seo-ireland" },
             { label: "SEO West Midlands", href: "/local-seo-west-midlands" },
             { label: "SEO Consultant Tameside", href: "/local-seo-tameside" },
             { label: "Local SEO Walsall", href: "/local-seo-walsall" },

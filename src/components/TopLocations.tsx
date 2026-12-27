@@ -2,7 +2,7 @@ import Reveal from "./Reveal";
 
 // Ordered by real search demand (Google Search Console, last 28 days
 // to 7 Dec 2026) and the owner's priority markets: UK cities first,
-// then Dubai / UAE / Sharjah, then Saudi Arabia. Pakistan pages are
+// then Dubai / UAE / Sharjah and the Ireland hub. Pakistan pages are
 // deliberately NOT featured here (owner order 2026-12-07) — they stay
 // in the full locations grid below.
 const topLocations = [
@@ -22,9 +22,9 @@ const topLocations = [
     detail: "West End · Southside · City Centre · Scotland",
   },
   {
-    label: "Local SEO Saudi Arabia",
-    href: "/local-seo-saudi-arabia",
-    detail: "Riyadh · Jeddah · Dammam · Khobar",
+    label: "Local SEO Ireland",
+    href: "/local-seo-ireland",
+    detail: "Dublin · Cork · Galway · Limerick",
   },
   {
     label: "Local SEO Leeds",

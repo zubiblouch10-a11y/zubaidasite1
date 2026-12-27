@@ -14,7 +14,7 @@ const faqs: Record<string, Faq[]> = {
     {
       question: "Which areas does Zubaida Digital serve?",
       answer:
-        "Our main markets are the UK, UAE, USA and Ireland, and we also work online with businesses in Saudi Arabia and Canada. All work is done online, so your business can be in any city in these markets. WhatsApp +92 313 0071224 for a free consultation.",
+        "Our markets are the UK, UAE, USA and Ireland. All work is done online, so your business can be in any city in these markets. WhatsApp +92 313 0071224 for a free consultation.",
     },
     {
       question: "How can local SEO help my business get more customers?",
